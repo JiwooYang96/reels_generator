@@ -1,0 +1,246 @@
+{
+  "id": "2026-11-28",
+  "title": "Weekend special: Tesla +15.7% to $400 as SpaceX merger talks put Musk's control in play",
+  "story": "Tesla closed the week at $400, up 15.7%, while reports say Tesla and SpaceX are negotiating a $3.5 trillion merger that could nearly triple Musk's voting control.",
+  "structure": "special edition: timeline (Monday rebound, merger talks, the control math, the deal not close)",
+  "hookFamily": "contradiction / hidden motive (control)",
+  "music": "neutral",
+  "post": {
+    "caption": "Tesla closed Friday at $400, up 15.7% for the week, most of it on Monday's AI rebound.\nThe bigger story: the Financial Times reports special committees at Tesla and SpaceX are negotiating a possible $3.5 trillion all-stock merger. Musk holds about 20% of Tesla's votes; analysts quoted by Reuters say a combined company could give him 57-58%. HSBC: \"We see control as the key motivation for a merger.\" The FT also says a deal is not close, and Bloomberg says one could be announced as early as December.\n\nThis week's five just landed, free → link in bio.\n\n#tesla #tsla #spacex #techstocks #stockmarket\n\nSources: StockAnalysis (TSLA closes, Nov 20-27), Atrani Capital week 48 recap (Nov 28), Yahoo Finance/Investopedia (Nov 27), Financial Times via Electrek/Traders Agency (Nov 24), TheStreet (Nov 27), Wisevoter (Nov 27). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Up"
+        },
+        {
+          "t": "15.7%",
+          "key": true
+        },
+        {
+          "t": "in one week.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a small red electric car strapped to the side of a tall silver rocket on a launch pad at dawn",
+        "style": "riso",
+        "big": "+15.7%",
+        "sub": "Tesla, Nov 20-27 close",
+        "tone": "good",
+        "ticker": "TSLA"
+      },
+      "voice": "Tesla hit $400.",
+      "seconds": 1.6
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Musk's"
+        },
+        {
+          "t": "prize:"
+        },
+        {
+          "t": "control.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Financial Times via Electrek, Nov 24 2026",
+      "props": {
+        "outlet": "Financial Times, via Electrek",
+        "date": "Nov 24, 2026",
+        "text": "Tesla and SpaceX committees negotiate an all-stock merger",
+        "highlight": "all-stock merger"
+      },
+      "voice": "But Musk's prize: control.",
+      "seconds": 2.0
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Most"
+        },
+        {
+          "t": "came"
+        },
+        {
+          "t": "Monday.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "StockAnalysis; Atrani Capital, Nov 28 2026",
+      "props": {
+        "n": 1,
+        "title": "Where the 15.7% came from",
+        "stat": {
+          "value": "+11.5%",
+          "label": "Monday, Nov 23"
+        },
+        "steps": [
+          "Nvidia's CEO came back",
+          "AI stocks rebounded",
+          "Tesla +11.5% in a day"
+        ],
+        "logo": "TSLA"
+      },
+      "voice": "Most came Monday: up 11.5% in a day, as AI stocks rebounded.",
+      "seconds": 3.8
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "A"
+        },
+        {
+          "t": "$3.5T",
+          "key": true
+        },
+        {
+          "t": "merger talk.",
+          "br": true
+        }
+      ],
+      "source": "Financial Times via Electrek, Nov 24 2026",
+      "props": {
+        "label": "Tesla + SpaceX, all-stock (reported)",
+        "from": 0,
+        "to": 3.5,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "T",
+        "tone": "gold",
+        "sub": "Special committees at both boards",
+        "logo": "TSLA"
+      },
+      "voice": "The FT reports talks on a 3.5 trillion dollar merger of both.",
+      "seconds": 3.8
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Control"
+        },
+        {
+          "t": "is"
+        },
+        {
+          "t": "the motive.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "one big brass key turning in a heavy padlock that joins two iron chains",
+        "style": "riso"
+      },
+      "voice": "HSBC says control is the key motivation for a merger.",
+      "seconds": 3.2
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "20%"
+        },
+        {
+          "t": "to"
+        },
+        {
+          "t": "58%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "FT via Electrek; Reuters via TheStreet, Nov 27 2026",
+      "props": {
+        "title": "Musk's share of the votes",
+        "bars": [
+          {
+            "label": "Tesla today",
+            "value": 20,
+            "display": "~20%"
+          },
+          {
+            "label": "Merged (est.)",
+            "value": 58,
+            "display": "up to 58%",
+            "highlight": true
+          }
+        ],
+        "badge": "~3x"
+      },
+      "voice": "Musk holds 20% of Tesla's votes. Merged, up to 58%.",
+      "seconds": 3.8
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Deal"
+        },
+        {
+          "t": "not"
+        },
+        {
+          "t": "close.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "two paper boats tied together by a thin fraying rope on choppy grey water",
+        "style": "riso"
+      },
+      "voice": "Still, the FT says a deal is not close.",
+      "seconds": 3.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next:"
+        },
+        {
+          "t": "December.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "DEC",
+        "date": "December",
+        "event": "A merger deal could be announced (Bloomberg)",
+        "note": "Needs most of all Tesla shares to vote yes"
+      },
+      "voice": "Bloomberg says a Tesla deal could come as early as December.",
+      "seconds": 4.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Tesla, SpaceX and control",
+        "items": [
+          "Tesla +15.7% to $400",
+          "$3.5T merger talks (FT)",
+          "Musk votes 20% to 58%",
+          "Deal not close yet"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
