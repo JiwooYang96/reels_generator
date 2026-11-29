@@ -1,0 +1,239 @@
+{
+  "id": "2026-11-29",
+  "title": "Sunday special: Microsoft's $150M Apple rescue in 1997, sold by 2003 for ~$550M, worth ~$363B today",
+  "story": "In 1997 Microsoft paid $150 million for 7% of a nearly bankrupt Apple to end their patent fights, sold by 2003 for $550 million, and missed about $363 billion.",
+  "structure": "special edition: myth vs fact (the rival who saved Apple, and sold too early)",
+  "hookFamily": "number + stake (then vs now)",
+  "music": "neutral",
+  "post": {
+    "caption": "In August 1997 Apple was close to bankruptcy, and its biggest rival stepped in: Microsoft paid $150 million for non-voting Apple shares, about 7% of the company, as part of a deal that settled their patent fights and kept Office on the Mac for five years.\nBy 2003 Microsoft had sold it all, for about $550 million. After three stock splits, those 18.1 million shares would be about 1.01 billion today: roughly $363 billion at Friday's record close of $358.54.\n\nSunday special. Get this week's five, free every Saturday → link in bio.\n\n#apple #microsoft #investing #stockmarket #history\n\nSources: AppleInsider, Engadget, The Next Web, Neowin (the 1997 deal and the sale), StockAnalysis and 24/7 Wall St. (Apple's Nov 27, 2026 close and $5.21T value). The $363B is our math (18.1M shares × 56 for the 2005, 2014 and 2020 splits × $358.54), ignoring dividends. Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "A rival's"
+        },
+        {
+          "t": "$150M",
+          "key": true
+        },
+        {
+          "t": "rescue.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a small sturdy rowboat throwing a rope to a large sinking wooden sailing ship on a stormy sea",
+        "style": "riso",
+        "big": "$150M",
+        "sub": "Microsoft into Apple, Aug 1997",
+        "tone": "gold",
+        "ticker": "AAPL"
+      },
+      "voice": "Microsoft once saved Apple.",
+      "seconds": 1.6
+    },
+    {
+      "type": "counter",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Now"
+        },
+        {
+          "t": "$363B.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Our math: Neowin, Engadget; StockAnalysis, Nov 27 2026",
+      "props": {
+        "label": "Microsoft's old Apple shares today (est.)",
+        "from": 0,
+        "to": 363,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "gold",
+        "sub": "At Friday's record close, $358.54",
+        "logo": "AAPL"
+      },
+      "voice": "Those shares: $363 billion now.",
+      "seconds": 2.0
+    },
+    {
+      "type": "grid100",
+      "caption": [
+        {
+          "t": "About"
+        },
+        {
+          "t": "7%",
+          "key": true
+        },
+        {
+          "t": "of Apple.",
+          "br": true
+        }
+      ],
+      "source": "Neowin; Engadget, May 20 2014",
+      "props": {
+        "highlight": 7,
+        "label": "of Apple, for $150 million",
+        "sub": "Non-voting shares, August 6, 1997",
+        "tone": "gold"
+      },
+      "voice": "In August 1997, $150 million bought about 7% of Apple.",
+      "seconds": 3.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "It"
+        },
+        {
+          "t": "ended"
+        },
+        {
+          "t": "the fights.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Engadget, May 20 2014; AppleInsider, Aug 6 2018",
+      "props": {
+        "n": 1,
+        "title": "Why a rival paid",
+        "stat": {
+          "value": "5 years",
+          "label": "Office for Mac promise"
+        },
+        "steps": [
+          "Patent fights settled",
+          "Office stays on the Mac"
+        ],
+        "logo": "MSFT"
+      },
+      "voice": "It paid because the deal ended their patent fights.",
+      "seconds": 3.2
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Fans"
+        },
+        {
+          "t": "booed.",
+          "key": true
+        }
+      ],
+      "props": {
+        "subject": "an empty stage podium under one spotlight with crumpled paper balls scattered across the wooden floor",
+        "style": "riso"
+      },
+      "voice": "Some Apple fans booed. Apple was near bankruptcy.",
+      "seconds": 3.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Sold"
+        },
+        {
+          "t": "for"
+        },
+        {
+          "t": "$550M.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Next Web, Aug 25 2020; Neowin",
+      "props": {
+        "label": "Microsoft's Apple stake",
+        "sublabel": "All sold by mid-2003, about +260%",
+        "oldValue": "$150M",
+        "newValue": "$550M",
+        "logo": "MSFT"
+      },
+      "voice": "By 2003, Microsoft sold it all: $550 million, from $150 million.",
+      "seconds": 3.8
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Then"
+        },
+        {
+          "t": "the"
+        },
+        {
+          "t": "splits.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Neowin; Engadget, May 20 2014",
+      "props": {
+        "title": "Same stake, in shares",
+        "bars": [
+          {
+            "label": "Sold, 2003",
+            "value": 18.1,
+            "display": "18.1M"
+          },
+          {
+            "label": "After splits",
+            "value": 1013.6,
+            "display": "1.01B",
+            "highlight": true
+          }
+        ],
+        "badge": "56x"
+      },
+      "voice": "But three stock splits later, that's a billion shares.",
+      "seconds": 3.4
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "$363B",
+          "key": true
+        },
+        {
+          "t": "left behind.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a single small apple seed resting on an open palm-shaped wooden bowl in front of a huge apple tree heavy with red fruit",
+        "style": "riso"
+      },
+      "voice": "At Friday's record close, that's about $363 billion.",
+      "seconds": 3.4
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Microsoft's $150M Apple rescue",
+        "items": [
+          "1997: $150M for ~7%",
+          "Why: ended patent fights",
+          "Sold by 2003: ~$550M",
+          "Worth today: ~$363B"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
