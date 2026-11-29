@@ -1,6 +1,6 @@
 # What works on @fivebeforemonday
 
-_Updated 2026-11-28T20:35+00:00 by `scripts/reelanalyze.py` from Instagram insights. The daily task reads this before writing._
+_Updated 2026-11-29T20:54+00:00 by `scripts/reelanalyze.py` from Instagram insights. The daily task reads this before writing._
 
 ## Rules from our own data
 
@@ -40,3 +40,4 @@ _Updated 2026-11-28T20:35+00:00 by `scripts/reelanalyze.py` from Instagram insig
 | D 37 | [2026-11-20](https://www.instagram.com/reel/Df-0gw_Ey0d/) | 10 | 25% | 3.9s (14%) | 0.0% | MIDDLE problem: hook held (25%) but the average viewer left at 3.9s, scene 3 (priceSlam, 3-6s): "It paid $12 billion for Mailchimp. Sold for $3.68 billion.". |
 | D 21 | [2026-11-25](https://www.instagram.com/reel/DgLqaZ6hPj9/) | 4 | 0% | 3.0s (10%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
 | D 20 | [2026-11-24](https://www.instagram.com/reel/DgJFm-SFTvb/) | 5 | 0% | 2.5s (9%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
+| D 15 | [2026-11-28](https://www.instagram.com/reel/DgTY0UcBY-m/) | 2 | 0% | 1.8s (7%) | 0.0% | still settling (<48 h) HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
