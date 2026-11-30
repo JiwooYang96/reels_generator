@@ -31,7 +31,7 @@
         "tone": "good",
         "ticker": "GOOGL"
       },
-      "voice": "Alphabet jumped to $295.",
+      "voice": "Alphabet jumped seven percent.",
       "seconds": 1.6
     },
     {
@@ -42,10 +42,10 @@
           "t": "Users"
         },
         {
-          "t": "are"
+          "t": "pick"
         },
         {
-          "t": "switching.",
+          "t": "Gemini.",
           "key": true,
           "br": true
         }
@@ -57,7 +57,7 @@
         "text": "Gemini Neon is winning over rival AI users",
         "highlight": "winning over"
       },
-      "voice": "Users switch to Gemini instead.",
+      "voice": "Users quit rivals instead.",
       "seconds": 2.0
     },
     {
