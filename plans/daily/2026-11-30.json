@@ -1,0 +1,260 @@
+{
+  "id": "2026-11-30",
+  "title": "Alphabet +7.35% as Jefferies says users are switching to Gemini Neon",
+  "story": "Alphabet jumped 7.35% on Monday after Jefferies said users are switching to Google's new Gemini Neon AI model, lifting it 12% off last week's low, though it's still 28% below its high.",
+  "structure": "what-happens-next (low, rebound, next test)",
+  "hookFamily": "number + cause (new AI model winning users)",
+  "music": "lift",
+  "post": {
+    "caption": "Alphabet stock jumped 7.35% on Monday to $295.16 after Jefferies said users are switching to Gemini Neon, Google's new AI model.\nIt was the biggest gain in big tech today, five days after the stock hit a 52-week low of $262.73 on worries about Google's huge AI spending. It is still about 28% under its 52-week high of $408.61.\n\nGet this week's five, free every Saturday → link in bio.\n\n#alphabet #googl #googlestock #gemini #techstocks\n\nSources: The Motley Fool (Nov 30), TipRanks (Nov 30), Seeking Alpha via TradingView (Nov 30), Investing.com via Finwire (Nov 30). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Google"
+        },
+        {
+          "t": "+7.35%",
+          "key": true
+        },
+        {
+          "t": "in one day.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a paper kite climbing sharply up out of a deep valley into a bright open sky, its string taut",
+        "big": "+7.35%",
+        "sub": "Alphabet close, $295.16, Nov 30",
+        "tone": "good",
+        "ticker": "GOOGL"
+      },
+      "voice": "Alphabet jumped to $295.",
+      "seconds": 1.6
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Users"
+        },
+        {
+          "t": "are"
+        },
+        {
+          "t": "switching.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Jefferies via TipRanks, Nov 30 2026",
+      "props": {
+        "outlet": "Jefferies note via TipRanks",
+        "date": "Nov 30, 2026",
+        "text": "Gemini Neon is winning over rival AI users",
+        "highlight": "winning over"
+      },
+      "voice": "Users switch to Gemini instead.",
+      "seconds": 2.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "About"
+        },
+        {
+          "t": "$230B",
+          "key": true
+        },
+        {
+          "t": "added.",
+          "br": true
+        }
+      ],
+      "source": "Motley Fool, Nov 30 2026; value added is our estimate",
+      "props": {
+        "label": "Alphabet close, Monday",
+        "sublabel": "+7.35%, ~$230B of value added (est.)",
+        "oldValue": "$274.96",
+        "newValue": "$295.16",
+        "logo": "GOOGL"
+      },
+      "voice": "Shares closed up 7.35%, about 230 billion dollars of value added.",
+      "seconds": 3.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Neon"
+        },
+        {
+          "t": "queries"
+        },
+        {
+          "t": "+15%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Jefferies via TipRanks; Seeking Alpha, Nov 30 2026",
+      "props": {
+        "n": 1,
+        "title": "Why it rose",
+        "stat": {
+          "value": "+15%",
+          "label": "Neon queries in a day, on Perplexity"
+        },
+        "steps": [
+          "Rival users switch to Neon",
+          "Jefferies keeps Buy, $400"
+        ],
+        "logo": "GOOGL"
+      },
+      "voice": "Because Jefferies says rival users are switching to its Neon model.",
+      "seconds": 4.0
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "A"
+        },
+        {
+          "t": "low",
+          "key": true
+        },
+        {
+          "t": "on"
+        },
+        {
+          "t": "Nov 25.",
+          "br": true
+        }
+      ],
+      "source": "Motley Fool, Nov 30 2026",
+      "props": {
+        "items": [
+          {
+            "label": "11/25",
+            "value": "$262.73"
+          },
+          {
+            "label": "11/30",
+            "value": "$295.16"
+          }
+        ],
+        "note": "52-week low on fears over huge AI spending",
+        "noteHighlight": "AI spending"
+      },
+      "voice": "Last Wednesday it hit a one-year low, on fears over AI spending.",
+      "seconds": 3.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "+12%",
+          "key": true
+        },
+        {
+          "t": "off"
+        },
+        {
+          "t": "the low.",
+          "br": true
+        }
+      ],
+      "source": "Motley Fool, Nov 30 2026 (our math)",
+      "props": {
+        "label": "Above its Nov 25 low of $262.73",
+        "from": 0,
+        "to": 12,
+        "sign": "+",
+        "suffix": "%",
+        "tone": "good",
+        "sub": "in five days",
+        "logo": "GOOGL"
+      },
+      "voice": "Five days later, it is 12% above that low.",
+      "seconds": 3.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Still"
+        },
+        {
+          "t": "−28%",
+          "key": true
+        },
+        {
+          "t": "from",
+          "br": true
+        },
+        {
+          "t": "its high."
+        }
+      ],
+      "source": "Motley Fool, Nov 30 2026 (our math)",
+      "props": {
+        "label": "Below its 52-week high of $408.61",
+        "from": 0,
+        "to": 28,
+        "sign": "−",
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "close $295.16",
+        "logo": "GOOGL"
+      },
+      "voice": "Still, it sits 28% under its one-year high of 408 dollars.",
+      "seconds": 3.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next:"
+        },
+        {
+          "t": "the Fed,",
+          "key": true
+        },
+        {
+          "t": "Dec 9.",
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "WED",
+        "date": "Dec 9",
+        "event": "Fed rate decision: a hike widely expected",
+        "note": "Alphabet's 7% rebound meets its first test"
+      },
+      "voice": "Alphabet's first test since this 7% jump: the Fed, December 9.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Google's Gemini rebound",
+        "items": [
+          "GOOGL +7.35% Monday",
+          "Users switch to Neon",
+          "+12% off Nov 25 low",
+          "Next: Fed on Dec 9"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
