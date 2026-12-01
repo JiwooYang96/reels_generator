@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-01",
+  "title": "Microsoft −2.41% as Amazon unveils AI rivals to Word, Excel and PowerPoint",
+  "story": "Microsoft fell 2.4% while the Nasdaq rose, after Amazon unveiled AI rivals to Word, Excel and PowerPoint, though the apps stay previews until January.",
+  "structure": "countdown (1 the launch, 2 the price, 3 the test)",
+  "hookFamily": "versus flip (Amazon versus your Excel)",
+  "music": "tense",
+  "post": {
+    "caption": "Microsoft stock fell 2.41% on Tuesday to $475.46 after Amazon unveiled Quick Docs, Quick Sheets and Quick Slides, AI rivals to Word, Excel and PowerPoint.\nThe Nasdaq rose 1.31% the same day. Companies can give the apps to workers who already pay for Amazon's AI plan at no extra cost, which could pressure what Microsoft charges for Copilot (GuruFocus). They are still previews: Quick Docs this month, Sheets and Slides in January.\n\nGet this week's five, free every Saturday → link in bio.\n\n#microsoft #msft #microsoftstock #amazon #techstocks\n\nSources: Investing.com (Dec 1), Parameter (Dec 1), GuruFocus (Dec 1), Tickeron (Dec 1), The Motley Fool (Dec 1). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Microsoft"
+        },
+        {
+          "t": "−2.4%",
+          "key": true
+        },
+        {
+          "t": "on a green day.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a carved wooden chess knight stepping onto the square right beside a tall old chess king on a worn wooden chessboard",
+        "big": "−2.41%",
+        "sub": "Microsoft close, $475.46, Dec 1",
+        "tone": "bad",
+        "ticker": "MSFT"
+      },
+      "voice": "Microsoft lost 2.4%.",
+      "seconds": 1.6
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Amazon"
+        },
+        {
+          "t": "vs"
+        },
+        {
+          "t": "your Excel.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Parameter, Dec 1 2026",
+      "props": {
+        "outlet": "AWS re:Invent, via Parameter",
+        "date": "Nov 30, 2026",
+        "text": "Amazon unveils Quick Docs, Sheets and Slides",
+        "highlight": "Quick Docs, Sheets and Slides"
+      },
+      "voice": "Amazon versus your Excel.",
+      "seconds": 2.0
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Down"
+        },
+        {
+          "t": "as tech"
+        },
+        {
+          "t": "rose.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Investing.com, Motley Fool, Dec 1 2026",
+      "props": {
+        "left": {
+          "name": "Microsoft",
+          "value": "−2.41%",
+          "caption": "close $475.46",
+          "logo": "MSFT"
+        },
+        "right": {
+          "name": "Nasdaq",
+          "value": "+1.31%",
+          "caption": "Tuesday close"
+        },
+        "winner": "right"
+      },
+      "voice": "It closed 2.4% lower, among the Dow's worst, as tech rose.",
+      "seconds": 3.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Rivals"
+        },
+        {
+          "t": "to"
+        },
+        {
+          "t": "Word, Excel.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Parameter; GuruFocus, Dec 1 2026",
+      "props": {
+        "n": 1,
+        "title": "The launch",
+        "stat": {
+          "value": "3",
+          "label": "AI apps aimed at Word, Excel, PowerPoint"
+        },
+        "steps": [
+          "Amazon unveils Quick apps",
+          "They open Office files"
+        ],
+        "logo": "AMZN"
+      },
+      "voice": "Because on Monday, Amazon unveiled AI rivals to Word, Excel and PowerPoint.",
+      "seconds": 4.0
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "$0",
+          "key": true
+        },
+        {
+          "t": "extra"
+        },
+        {
+          "t": "for Quick users.",
+          "br": true
+        }
+      ],
+      "source": "Parameter; GuruFocus, Dec 1 2026",
+      "props": {
+        "n": 2,
+        "title": "The price",
+        "stat": {
+          "value": "$0",
+          "label": "extra, for Amazon Quick subscribers"
+        },
+        "steps": [
+          "Apps come with Quick plan",
+          "Pressure on Copilot prices"
+        ],
+        "logo": "MSFT"
+      },
+      "voice": "Free with Amazon's Quick plan, they could pressure Copilot prices, GuruFocus says.",
+      "seconds": 4.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "−15%",
+          "key": true
+        },
+        {
+          "t": "from"
+        },
+        {
+          "t": "its record.",
+          "br": true
+        }
+      ],
+      "source": "Tickeron, Dec 1 2026 (our math)",
+      "props": {
+        "label": "Below its Nov 4 record of $559.15",
+        "from": 0,
+        "to": 15,
+        "sign": "−",
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "close $475.46",
+        "logo": "MSFT"
+      },
+      "voice": "That leaves Microsoft 15% under its November 4 record.",
+      "seconds": 3.4
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Still"
+        },
+        {
+          "t": "only"
+        },
+        {
+          "t": "previews.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "GuruFocus, Dec 1 2026",
+      "props": {
+        "outlet": "GuruFocus",
+        "date": "Dec 1, 2026",
+        "text": "The threat is long-dated: the apps are still previews",
+        "highlight": "long-dated"
+      },
+      "voice": "Still, these are previews, and Google Docs never dislodged Office.",
+      "seconds": 3.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next:"
+        },
+        {
+          "t": "Quick Sheets,",
+          "key": true
+        },
+        {
+          "t": "January.",
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "JAN",
+        "date": "2027",
+        "event": "Amazon's Quick Sheets and Slides previews begin",
+        "note": "Quick Docs preview starts this month"
+      },
+      "voice": "The first test of Microsoft's 2.4% drop: Quick Sheets, in January.",
+      "seconds": 4.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Amazon vs Microsoft Office",
+        "items": [
+          "MSFT −2.4%, Nasdaq up",
+          "Amazon's Office rivals",
+          "15% under Nov 4 record",
+          "Next: Quick Sheets, Jan"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
