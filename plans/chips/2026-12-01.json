@@ -1,0 +1,251 @@
+{
+  "id": "chips-2026-12-01",
+  "handle": "@5beforemonday",
+  "title": "AMD +8.4%: the robotaxi deal nobody priced",
+  "story": "AMD jumped 8.4%, about $55 billion, after Waymo picked its chips for robotaxis, though nobody disclosed the deal's price and the stock is still 30% under its high.",
+  "structure": "versus (the $55B jump vs the deal nobody priced)",
+  "hookFamily": "number + stake (the price nobody disclosed)",
+  "music": "lift",
+  "post": {
+    "caption": "AMD stock jumped 8.40% on Tuesday to $463.70 after Waymo picked AMD's embedded processors for the onboard computers in its robotaxis, a multiyear deal.\nNeither company disclosed what it is worth, embedded chips were about 8% of AMD's sales, and the stock still sits about 30% under its 52-week high. Next stage: AMD's CES keynote on January 5.\n\nGet this week's five, free every Saturday → link in bio.\n\n#amd #amdstock #waymo #semiconductors #robotaxi\n\nSources: JKN (Dec 1), Investing.com (Dec 1), The Motley Fool (Dec 1), Parameter (Dec 1), TipRanks citing Semafor (Dec 1), Club386 (Nov 18). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "+8.4%",
+          "key": true
+        },
+        {
+          "t": "on a"
+        },
+        {
+          "t": "robotaxi",
+          "br": true
+        },
+        {
+          "t": "deal."
+        }
+      ],
+      "props": {
+        "subject": "a small white driverless car on a winding country road at dusk, a glowing square silicon chip rising behind the hills like the sun",
+        "big": "+8.4%",
+        "sub": "AMD close, Dec 1",
+        "tone": "good",
+        "ticker": "AMD"
+      },
+      "voice": "AMD jumped 8.4%.",
+      "seconds": 1.6
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Deal"
+        },
+        {
+          "t": "price:"
+        },
+        {
+          "t": "undisclosed.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Investing.com, Dec 1 2026",
+      "props": {
+        "outlet": "Investing.com",
+        "date": "Dec 1, 2026",
+        "text": "AMD shares surge 8% as Waymo taps chipmaker for autonomous driving platform",
+        "highlight": "Waymo taps chipmaker"
+      },
+      "voice": "The price: still not disclosed.",
+      "seconds": 2.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "About"
+        },
+        {
+          "t": "+$55B",
+          "key": true
+        },
+        {
+          "t": "in a day.",
+          "br": true
+        }
+      ],
+      "source": "JKN (close); Parameter (market value), Dec 1 2026; $55B our estimate",
+      "props": {
+        "label": "AMD close, Dec 1",
+        "sublabel": "about +$55B in market value (our est.)",
+        "oldValue": "$427.78",
+        "newValue": "$463.70",
+        "logo": "AMD"
+      },
+      "voice": "That added about fifty-five billion dollars to AMD in one day.",
+      "seconds": 3.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Waymo"
+        },
+        {
+          "t": "picked"
+        },
+        {
+          "t": "AMD.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Investing.com; Motley Fool, Dec 1 2026",
+      "props": {
+        "n": 1,
+        "title": "Why it jumped",
+        "stat": {
+          "value": "15",
+          "label": "US cities with Waymo driverless rides"
+        },
+        "steps": [
+          "Waymo picks AMD processors",
+          "They run its robotaxi computers"
+        ],
+        "logo": "AMD"
+      },
+      "voice": "Because Waymo will put AMD processors in its robotaxis' onboard computers.",
+      "seconds": 3.9
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Fleet:"
+        },
+        {
+          "t": "8,000",
+          "key": true
+        },
+        {
+          "t": "cars.",
+          "br": true
+        }
+      ],
+      "source": "TipRanks citing Semafor, Dec 1 2026",
+      "props": {
+        "subject": "a long line of small white driverless cars on an open highway at dawn, the line splitting into two lanes of cars"
+      },
+      "voice": "Semafor reports Waymo's fleet doubles to eight thousand cars by year end.",
+      "seconds": 3.9
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Only"
+        },
+        {
+          "t": "8%",
+          "key": true
+        },
+        {
+          "t": "of"
+        },
+        {
+          "t": "sales.",
+          "br": true
+        }
+      ],
+      "source": "Motley Fool, Dec 1 2026",
+      "props": {
+        "label": "Embedded chips' share of AMD sales",
+        "to": 8,
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "Q3 2026; deal value not disclosed"
+      },
+      "voice": "Still, embedded chips like these are only 8% of AMD's sales.",
+      "seconds": 3.8
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Still"
+        },
+        {
+          "t": "−30%",
+          "key": true
+        },
+        {
+          "t": "from",
+          "br": true
+        },
+        {
+          "t": "its high."
+        }
+      ],
+      "source": "JKN, Dec 1 2026",
+      "props": {
+        "label": "Below AMD's 52-week high",
+        "to": 30,
+        "decimals": 0,
+        "suffix": "%",
+        "sign": "−",
+        "tone": "bad",
+        "sub": "29.6% under the $658.52 high",
+        "logo": "AMD"
+      },
+      "voice": "Even after the jump, AMD closed thirty percent under its high.",
+      "seconds": 3.7
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next"
+        },
+        {
+          "t": "stage:"
+        },
+        {
+          "t": "Jan 5.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "TUE",
+        "date": "Jan 5",
+        "event": "AMD's CES 2027 keynote",
+        "note": "Teased as \"the next era of computing\"",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "AMD's 8.4% jump from Monday's close faces CES, January fifth.",
+      "seconds": 3.7
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "AMD's Waymo jump",
+        "items": [
+          "AMD +8.4% to $463.70",
+          "Waymo picks AMD chips",
+          "Deal price: undisclosed",
+          "Still −30% from its high"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
