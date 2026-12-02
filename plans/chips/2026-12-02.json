@@ -32,7 +32,7 @@
         "tone": "bad",
         "ticker": "NVDA"
       },
-      "voice": "Nvidia lost $120 billion.",
+      "voice": "Nvidia lost 3.2%.",
       "seconds": 1.6
     },
     {
@@ -58,39 +58,35 @@
         "text": "Some Nvidia chips were rerouted to China, Jensen Huang said, reversing previous stance",
         "highlight": "reversing previous stance"
       },
-      "voice": "Its CEO's denial is over.",
+      "voice": "Huang's denial: no more.",
       "seconds": 2.0
     },
     {
       "type": "counter",
       "caption": [
         {
-          "t": "Down"
+          "t": "About"
         },
         {
-          "t": "3.2%,",
+          "t": "−$120B",
           "key": true
         },
         {
-          "t": "streak",
+          "t": "erased.",
           "br": true
-        },
-        {
-          "t": "over."
         }
       ],
       "source": "StockTitan (close); Yahoo Finance, Dec 2 2026; $120B our estimate",
       "props": {
-        "label": "Nvidia at Wednesday's close",
-        "to": 3.16,
-        "decimals": 2,
-        "suffix": "%",
-        "sign": "−",
+        "label": "Nvidia market value lost, Dec 2",
+        "to": 120,
+        "prefix": "−$",
+        "suffix": "B",
         "tone": "bad",
-        "sub": "ends its first 3-day win streak since October",
+        "sub": "−3.16% close; ends its first 3-day win streak since October (our est.)",
         "logo": "NVDA"
       },
-      "voice": "Shares fell 3.2%, ending its first three-day win streak since October.",
+      "voice": "That erased about $120 billion since Tuesday's close.",
       "seconds": 3.9
     },
     {
