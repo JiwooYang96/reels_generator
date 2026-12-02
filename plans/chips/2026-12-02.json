@@ -1,0 +1,259 @@
+{
+  "id": "chips-2026-12-02",
+  "handle": "@5beforemonday",
+  "title": "Nvidia −3.2%: the China chip admission",
+  "story": "Nvidia fell 3.2%, about $120 billion, after lawmakers said Jensen Huang admitted under oath that some of its chips reached China, before his public Senate hearing Thursday.",
+  "structure": "myth vs fact (2025 'no evidence' vs Dec 1 'some diverted')",
+  "hookFamily": "belief break (the denial is over)",
+  "music": "tense",
+  "post": {
+    "caption": "Nvidia stock fell 3.16% on Wednesday after lawmakers said CEO Jensen Huang admitted under oath that some Nvidia chips had been diverted to China, reversing his 2025 \"no evidence\" stance.\nBloomberg reports the Justice Department subpoenaed Nvidia as a witness, not a target, in chip-smuggling probes. Huang testifies in public before the Senate Banking Committee on Thursday, Dec 3.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvidia #nvda #nvdastock #semiconductors #chipstocks\n\nSources: StockTitan (Dec 2), The Motley Fool (Dec 2), StockAnalysis (Dec 2), Yahoo Finance (Dec 2), Finwire (Dec 2). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "−$120B",
+          "key": true
+        },
+        {
+          "t": "in one"
+        },
+        {
+          "t": "day.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a large cargo ship slipping at night through a gap in a long floating harbour barrier, calm dark water, moonlight on the hull",
+        "big": "−$120B",
+        "sub": "Nvidia, Dec 2 (our est.)",
+        "tone": "bad",
+        "ticker": "NVDA"
+      },
+      "voice": "Nvidia lost $120 billion.",
+      "seconds": 1.6
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "The"
+        },
+        {
+          "t": "denial",
+          "key": true
+        },
+        {
+          "t": "is over.",
+          "br": true
+        }
+      ],
+      "source": "StockAnalysis, Dec 2 2026",
+      "props": {
+        "outlet": "StockAnalysis",
+        "date": "Dec 2, 2026",
+        "text": "Some Nvidia chips were rerouted to China, Jensen Huang said, reversing previous stance",
+        "highlight": "reversing previous stance"
+      },
+      "voice": "Its CEO's denial is over.",
+      "seconds": 2.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Down"
+        },
+        {
+          "t": "3.2%,",
+          "key": true
+        },
+        {
+          "t": "streak",
+          "br": true
+        },
+        {
+          "t": "over."
+        }
+      ],
+      "source": "StockTitan (close); Yahoo Finance, Dec 2 2026; $120B our estimate",
+      "props": {
+        "label": "Nvidia at Wednesday's close",
+        "to": 3.16,
+        "decimals": 2,
+        "suffix": "%",
+        "sign": "−",
+        "tone": "bad",
+        "sub": "ends its first 3-day win streak since October",
+        "logo": "NVDA"
+      },
+      "voice": "Shares fell 3.2%, ending its first three-day win streak since October.",
+      "seconds": 3.9
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Some"
+        },
+        {
+          "t": "chips"
+        },
+        {
+          "t": "reached",
+          "br": true
+        },
+        {
+          "t": "China.",
+          "key": true
+        }
+      ],
+      "source": "Motley Fool; StockAnalysis, Dec 2 2026",
+      "props": {
+        "n": 1,
+        "title": "Why it fell",
+        "stat": {
+          "value": "11+ hrs",
+          "label": "closed-door House questioning, Dec 1"
+        },
+        "steps": [
+          "Huang questioned under oath",
+          "Lawmakers: chips reached China"
+        ],
+        "logo": "NVDA"
+      },
+      "voice": "Because lawmakers say Huang admitted under oath some chips reached China.",
+      "seconds": 4.0
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Then:"
+        },
+        {
+          "t": "\"no",
+          "key": true
+        },
+        {
+          "t": "evidence.\"",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "StockAnalysis; Motley Fool, Dec 2 2026",
+      "props": {
+        "left": {
+          "name": "2025",
+          "value": "None",
+          "caption": "evidence of chip diversion, he said"
+        },
+        "right": {
+          "name": "Dec 1, 2026",
+          "value": "Some",
+          "caption": "chips diverted, per Rep. Meeks"
+        },
+        "winner": "none"
+      },
+      "voice": "In 2025, he said there was no evidence of chip diversion.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "DOJ"
+        },
+        {
+          "t": "subpoena:",
+          "key": true
+        },
+        {
+          "t": "a witness.",
+          "br": true
+        }
+      ],
+      "source": "Bloomberg via Motley Fool; Yahoo Finance, Dec 2 2026",
+      "props": {
+        "subject": "a heavy iron chain and padlock wrapped around a stack of wooden shipping crates on a quiet dock at dawn"
+      },
+      "voice": "Bloomberg reports the Justice Department subpoenaed Nvidia as a witness.",
+      "seconds": 3.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "China"
+        },
+        {
+          "t": "already"
+        },
+        {
+          "t": "$0",
+          "key": true,
+          "br": true
+        },
+        {
+          "t": "in forecast."
+        }
+      ],
+      "source": "Motley Fool, Dec 2 2026",
+      "props": {
+        "label": "China data-center sales in Nvidia's guidance",
+        "to": 0,
+        "prefix": "$",
+        "tone": "gold",
+        "sub": "the forecast already leaves China out",
+        "logo": "NVDA"
+      },
+      "voice": "Still, Nvidia's forecast already counts zero data-center sales from China.",
+      "seconds": 3.9
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Senate"
+        },
+        {
+          "t": "hearing:"
+        },
+        {
+          "t": "Dec 3.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "THU",
+        "date": "Dec 3",
+        "event": "Huang's public Senate hearing",
+        "note": "Tuesday's transcript expected this week",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Nvidia's $120 billion drop since Tuesday faces Huang's Senate hearing Thursday.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Nvidia's China admission",
+        "items": [
+          "Nvidia −3.2%, ~$120B",
+          "Chips reached China",
+          "DOJ subpoena: witness",
+          "Senate hearing: Dec 3"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
