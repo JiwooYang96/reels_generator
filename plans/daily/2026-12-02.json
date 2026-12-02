@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-02",
+  "title": "Salesforce −10.5% after hours as its Q4 forecast misses despite a Q3 beat",
+  "story": "Salesforce beat on last quarter but forecast next quarter below estimates, with booked growth slowing from 14% to 9%, so shares sank 10% after hours, deepening a 27% slide on AI fears.",
+  "structure": "timeline (the close, the results, the forecast, the drop, Thursday)",
+  "hookFamily": "number + cause (beat, but the forecast missed)",
+  "music": "tense",
+  "post": {
+    "caption": "Salesforce stock sank about 10.5% after hours on Wednesday, to $172.12 from a $192.37 close, after its fourth-quarter forecast came in below Wall Street estimates.\nThe quarter itself beat: sales rose 13% to $11.63 billion. But Salesforce guided next quarter to $12.14-12.29 billion (analysts expected $12.34 billion) and booked sales growth (cRPO) to about 9%, down from 14%. Shares were already down about 27% this year on worries that AI could hurt software sellers. It did raise its full-year profit forecast.\n\nThe full why, with charts, lands Sunday for members → link in bio.\n\n#salesforce #crm #salesforcestock #earnings #techstocks\n\nSources: Yahoo Finance (Dec 2), StockAnalysis (Dec 2), Salesforce Q3 FY27 results release (Dec 2), Unusual Whales (Dec 2). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Beat,"
+        },
+        {
+          "t": "then"
+        },
+        {
+          "t": "−10%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a cloud-shaped hot air balloon sinking low toward a choppy grey sea at dusk",
+        "big": "−10.5%",
+        "sub": "Salesforce after hours, $172.12, Dec 2",
+        "tone": "bad",
+        "ticker": "CRM"
+      },
+      "voice": "Salesforce sank 10% after-hours.",
+      "seconds": 1.6
+    },
+    {
+      "type": "versus",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Beat now."
+        },
+        {
+          "t": "Miss next.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 2 2026",
+      "props": {
+        "left": {
+          "name": "Last quarter",
+          "value": "BEAT",
+          "caption": "sales and profit",
+          "logo": "CRM"
+        },
+        "right": {
+          "name": "Next quarter",
+          "value": "MISS",
+          "caption": "the forecast"
+        },
+        "winner": "left"
+      },
+      "voice": "It beat. The forecast didn't.",
+      "seconds": 2.0
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "$192"
+        },
+        {
+          "t": "to"
+        },
+        {
+          "t": "$172.",
+          "key": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 2 2026",
+      "props": {
+        "items": [
+          {
+            "label": "4PM",
+            "value": "$192.37"
+          },
+          {
+            "label": "AFTER",
+            "value": "$172.12"
+          }
+        ],
+        "note": "Results came out after the close: −10.5% after hours",
+        "noteHighlight": "−10.5%"
+      },
+      "voice": "Shares went from $192 at the close to $172 after results.",
+      "seconds": 3.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "The"
+        },
+        {
+          "t": "forecast",
+          "key": true
+        },
+        {
+          "t": "missed.",
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; Salesforce release, Dec 2 2026",
+      "props": {
+        "n": 1,
+        "title": "Why it fell",
+        "stat": {
+          "value": "$12.29B",
+          "label": "top of Q4 sales forecast; Street expected $12.34B"
+        },
+        "steps": [
+          "Q3 sales +13%, a beat",
+          "Q4 forecast below Street"
+        ],
+        "logo": "CRM"
+      },
+      "voice": "It fell because next quarter's sales forecast came in below estimates.",
+      "seconds": 3.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Growth"
+        },
+        {
+          "t": "14% → 9%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Salesforce release; StockAnalysis, Dec 2 2026",
+      "props": {
+        "label": "Booked sales growth (cRPO)",
+        "from": 14,
+        "to": 9,
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "Q4 forecast; 14% now, ~11% expected",
+        "logo": "CRM"
+      },
+      "voice": "It now expects contracted sales growth of 9%, down from 14%.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Already"
+        },
+        {
+          "t": "−27%",
+          "key": true
+        },
+        {
+          "t": "this year.",
+          "br": true
+        }
+      ],
+      "source": "StockAnalysis; Yahoo Finance, Dec 2 2026",
+      "props": {
+        "subject": "a small brass wind-up robot pulling a loose thread that unravels a knitted woolen cloud"
+      },
+      "voice": "Shares were down 27% this year on fears AI could hurt software.",
+      "seconds": 3.6
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Still,"
+        },
+        {
+          "t": "profit",
+          "br": false
+        },
+        {
+          "t": "outlook up.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Salesforce release; Yahoo Finance, Dec 2 2026",
+      "props": {
+        "label": "Full-year profit forecast",
+        "sublabel": "adjusted, per share, raised",
+        "oldValue": "$16.71",
+        "newValue": "$17.33",
+        "logo": "CRM"
+      },
+      "voice": "Still, it raised its full-year profit forecast to $17.33, from $16.71.",
+      "seconds": 3.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "−10%"
+        },
+        {
+          "t": "meets"
+        },
+        {
+          "t": "Thursday.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "THU",
+        "date": "Dec 3",
+        "event": "First full trading day after the forecast",
+        "note": "After hours $172.12 vs $192.37 close"
+      },
+      "voice": "The 10% drop faces its first full trading day on Thursday.",
+      "seconds": 3.6
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Salesforce: beat, then −10%",
+        "items": [
+          "Q3 sales +13%, a beat",
+          "Q4 forecast under Street",
+          "Booked growth 14% → 9%",
+          "Next test: Thu, Dec 3"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
