@@ -1,0 +1,244 @@
+{
+  "id": "chips-2026-12-03",
+  "handle": "@5beforemonday",
+  "title": "Micron +7%: Goldman says buy",
+  "story": "Micron jumped about 7% after Goldman Sachs upgraded it to buy, saying AI keeps memory scarce through 2027, though Goldman cut its target and December 17 earnings are the test.",
+  "structure": "what-happens-next (the call, the catch, the earnings test)",
+  "hookFamily": "number + stake (the upgrade)",
+  "music": "lift",
+  "post": {
+    "caption": "Micron stock jumped about 7% on Thursday after Goldman Sachs upgraded the memory chipmaker to Buy from Neutral, calling it mispriced after a roughly 40% slide from its high.\nGoldman expects AI servers to keep DRAM supply tight through 2027, but cut its price target to $1,100 from $1,250 and flagged 2028 demand as a risk. Micron reports earnings Dec 17.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #memorychips #semiconductors #chipstocks\n\nSources: The Motley Fool (Dec 3), Yahoo Finance (Dec 3), Parameter (Dec 3), TipRanks (Dec 3). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "+7%",
+          "key": true
+        },
+        {
+          "t": "on one"
+        },
+        {
+          "t": "call.",
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "+7%",
+        "tone": "good",
+        "ticker": "MU"
+      },
+      "voice": "Micron jumped 7%.",
+      "seconds": 1.6
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Goldman"
+        },
+        {
+          "t": "says"
+        },
+        {
+          "t": "buy.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 3 2026",
+      "props": {
+        "outlet": "Yahoo Finance",
+        "date": "Dec 3, 2026",
+        "text": "Micron upgraded at Goldman Sachs on 'favorable' risk-reward after pullback",
+        "highlight": "upgraded"
+      },
+      "voice": "Goldman: buy. But risk remains.",
+      "seconds": 2.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "After"
+        },
+        {
+          "t": "a"
+        },
+        {
+          "t": "−40%",
+          "key": true,
+          "br": true
+        },
+        {
+          "t": "slide."
+        }
+      ],
+      "source": "Parameter; Motley Fool, Dec 3 2026",
+      "props": {
+        "label": "Micron below its $1,255 52-week high",
+        "to": 40,
+        "prefix": "−",
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "before Thursday's session; still up 152% this year",
+        "logo": "MU"
+      },
+      "voice": "That came after a 40% slide from its June high.",
+      "seconds": 3.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Memory"
+        },
+        {
+          "t": "stays"
+        },
+        {
+          "t": "scarce.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; TipRanks, Dec 3 2026",
+      "props": {
+        "n": 1,
+        "title": "Why Goldman flipped",
+        "stat": {
+          "value": "2027",
+          "label": "tight DRAM supply expected through"
+        },
+        "steps": [
+          "AI servers need memory",
+          "Supply stays tight"
+        ],
+        "logo": "MU"
+      },
+      "voice": "Goldman expects AI servers to keep memory scarce through 2027.",
+      "seconds": 3.8
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Target:"
+        },
+        {
+          "t": "+53%",
+          "key": true
+        },
+        {
+          "t": "away.",
+          "br": true
+        }
+      ],
+      "source": "Parameter, Dec 3 2026; Wed close from Motley Fool",
+      "props": {
+        "label": "Goldman's $1,100 target vs Wednesday's ~$720 close",
+        "to": 53,
+        "prefix": "+",
+        "suffix": "%",
+        "tone": "good",
+        "sub": "12-month price target, Goldman Sachs",
+        "logo": "MU"
+      },
+      "voice": "Its $1,100 target sits 53% above Wednesday's close.",
+      "seconds": 3.4
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "But"
+        },
+        {
+          "t": "the"
+        },
+        {
+          "t": "target",
+          "br": true
+        },
+        {
+          "t": "fell.",
+          "key": true
+        }
+      ],
+      "source": "Parameter; TipRanks, Dec 3 2026",
+      "props": {
+        "label": "Goldman's Micron price target",
+        "sublabel": "12-month target, cut even as it upgraded",
+        "oldValue": "$1,250",
+        "newValue": "$1,100",
+        "logo": "MU"
+      },
+      "voice": "Still, Goldman cut that target from $1,250.",
+      "seconds": 3.0
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "The"
+        },
+        {
+          "t": "risk:"
+        },
+        {
+          "t": "2028.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Goldman Sachs via Yahoo Finance, Dec 3 2026",
+      "props": {
+        "subject": "rows of freshly built factory buildings rising on a wide empty plain under gathering storm clouds"
+      },
+      "voice": "It warns new factories and uncertain 2028 demand remain a risk.",
+      "seconds": 3.8
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Earnings:"
+        },
+        {
+          "t": "Dec 17.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "THU",
+        "date": "Dec 17",
+        "event": "Micron earnings",
+        "note": "the first test of Goldman's call",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Micron's 7% bounce since Wednesday faces earnings, December 17.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Micron's Goldman upgrade",
+        "items": [
+          "Goldman buy: +7%",
+          "−40% from June high",
+          "Target cut to $1,100",
+          "Earnings: Dec 17"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
