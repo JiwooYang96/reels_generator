@@ -1,0 +1,279 @@
+{
+  "id": "2026-12-03",
+  "title": "CrowdStrike +13.5% and bitcoin at a two-year low after a US warning that AI found encryption weak spots",
+  "story": "After US security agencies warned that AI had found weak spots in some encryption, CrowdStrike jumped 13.5% on bets for years of upgrades while bitcoin hit a two-year low.",
+  "structure": "escalation -> rehook -> open loop (one warning, two markets, the catch, the Fed test)",
+  "hookFamily": "versus flip (security stocks up, bitcoin down on the same warning)",
+  "music": "lift",
+  "post": {
+    "caption": "CrowdStrike stock jumped 13.5% on Thursday to $271.62, and bitcoin fell to a two-year low, after the NSA, CISA and the White House cyber office said AI companies had found weaknesses in some encryption in use today.\nEight tech companies, including Apple, Microsoft, Google and Amazon, urged a move to quantum-safe encryption as soon as possible, and investors bet security firms will be paid for years of upgrades. Palo Alto, Zscaler and Cloudflare rose 13-14%. The agencies said there is no immediate, widespread threat.\n\nGet this week's five, free every Saturday → link in bio.\n\n#crowdstrike #crwd #cybersecurity #bitcoin #encryption\n\nSources: The Motley Fool (Dec 3), 24/7 Wall St. (Dec 3), JKN (Dec 3), GuruFocus (Dec 3), CBS News (Dec 3), FinanceFeeds (Dec 3). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "+13.5%",
+          "key": true
+        },
+        {
+          "t": "in"
+        },
+        {
+          "t": "one",
+          "br": true
+        },
+        {
+          "t": "day."
+        }
+      ],
+      "props": {
+        "big": "+13.5%",
+        "sub": "CrowdStrike close, $271.62, Dec 3",
+        "tone": "good",
+        "ticker": "CRWD"
+      },
+      "voice": "CrowdStrike jumped 13.5%.",
+      "seconds": 1.6
+    },
+    {
+      "type": "counter",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Bitcoin:"
+        },
+        {
+          "t": "2-year low.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Motley Fool; CBS News (CoinDesk data), Dec 3 2026",
+      "props": {
+        "label": "Bitcoin, 24 hours to Dec 3",
+        "from": 0,
+        "to": 12,
+        "suffix": "%",
+        "sign": "−",
+        "tone": "bad",
+        "sub": "about $52,100, its lowest in two years"
+      },
+      "voice": "One warning cost bitcoin 12%.",
+      "seconds": 2.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "+$33B",
+          "key": true
+        },
+        {
+          "t": "in"
+        },
+        {
+          "t": "a day.",
+          "br": true
+        }
+      ],
+      "source": "JKN; GuruFocus market value, Dec 3 2026 (our est.)",
+      "props": {
+        "label": "CrowdStrike value added Thursday",
+        "from": 0,
+        "to": 33,
+        "prefix": "$",
+        "suffix": "B",
+        "sign": "+",
+        "tone": "good",
+        "sub": "our estimate: $239.25 to $271.62 a share",
+        "logo": "CRWD"
+      },
+      "voice": "CrowdStrike added about $33 billion of value in one day.",
+      "seconds": 3.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "AI"
+        },
+        {
+          "t": "found"
+        },
+        {
+          "t": "weak spots.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "NSA, CISA, ONCD statement via Motley Fool, Dec 2 2026",
+      "props": {
+        "n": 1,
+        "title": "The warning",
+        "stat": {
+          "value": "Dec 2",
+          "label": "NSA, CISA and White House cyber office"
+        },
+        "steps": [
+          "AI found encryption weak spots",
+          "Agencies: upgrade faster"
+        ]
+      },
+      "voice": "Both moved after US agencies said AI found weak spots in encryption.",
+      "seconds": 3.8
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "8"
+        },
+        {
+          "t": "tech giants:"
+        },
+        {
+          "t": "upgrade.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Motley Fool, Dec 3 2026",
+      "props": {
+        "outlet": "The Motley Fool",
+        "date": "Dec 3, 2026",
+        "text": "Apple, Microsoft, Google, Amazon and four others urge a move to quantum-safe encryption as soon as possible",
+        "highlight": "as soon as possible"
+      },
+      "voice": "Eight tech giants, including Apple and Microsoft, urged everyone to upgrade fast.",
+      "seconds": 3.8
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Years"
+        },
+        {
+          "t": "of"
+        },
+        {
+          "t": "upgrades.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "24/7 Wall St. (TD Cowen); Motley Fool, Dec 3 2026",
+      "props": {
+        "n": 2,
+        "title": "Why security stocks rose",
+        "stat": {
+          "value": "Years",
+          "label": "of upgrades ahead, TD Cowen says"
+        },
+        "steps": [
+          "Everyone must upgrade",
+          "Security firms get paid"
+        ],
+        "logo": "CRWD"
+      },
+      "voice": "Investors bet security firms get paid for years of upgrades.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Crypto"
+        },
+        {
+          "t": "feared"
+        },
+        {
+          "t": "for its locks.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "CBS News; CoinDesk, Dec 3 2026",
+      "props": {
+        "subject": "an old iron padlock with thin hairline cracks hanging on a heavy wooden treasure chest, candlelight"
+      },
+      "voice": "Bitcoin fell on fears its own digital locks could be next.",
+      "seconds": 3.4
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Still,"
+        },
+        {
+          "t": "no"
+        },
+        {
+          "t": "immediate threat.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Motley Fool (Cloudflare research); CISA, Dec 2-3 2026",
+      "props": {
+        "left": {
+          "name": "Needed to crack it",
+          "value": "Billions",
+          "caption": "of quantum bits"
+        },
+        "right": {
+          "name": "Today's machines",
+          "value": "Thousands",
+          "caption": "of quantum bits"
+        },
+        "winner": "none"
+      },
+      "voice": "Still, cracking it needs billions of quantum bits; today's machines have thousands.",
+      "seconds": 4.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "+13.5%"
+        },
+        {
+          "t": "meets"
+        },
+        {
+          "t": "Dec 9.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "WED",
+        "date": "Dec 9",
+        "event": "Fed rate decision",
+        "note": "A hike is priced in (24/7 Wall St.)"
+      },
+      "voice": "The 13.5% jump faces its first test: the Fed's December 9 decision.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "One warning, two markets",
+        "items": [
+          "CrowdStrike +13.5%",
+          "Bitcoin: 2-year low",
+          "Why: AI found weak spots",
+          "Next: Fed, Dec 9"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
