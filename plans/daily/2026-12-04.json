@@ -1,0 +1,276 @@
+{
+  "id": "2026-12-04",
+  "title": "Oracle −9.5%, under $100, after a report that OpenAI's revenue is 20% short of its plan",
+  "story": "Oracle fell 9.5%, under $100 for the first time since 2023, after the Wall Street Journal reported OpenAI, the customer behind its $300 billion deal, is 20% short of its sales plan.",
+  "structure": "single number (the $300 billion bet: the drop, the shortfall, the math, the catch, earnings)",
+  "hookFamily": "number + cause (the customer stumbled)",
+  "music": "tense",
+  "post": {
+    "caption": "Oracle stock fell 9.5% on Friday and closed under $100 for the first time since 2023, after the Wall Street Journal reported OpenAI's revenue is running about $50 billion a year, nearly 20% below its own plan.\nOpenAI is the customer behind Oracle's $300 billion, five-year computing deal, about $60 billion a year on average, and Oracle has borrowed more than $125 billion to build for it. The report doesn't say OpenAI will walk away. Earnings are expected December 14.\n\nThe full why, with charts, lands Sunday for members → link in bio.\n\n#oracle #orcl #openai #aistocks #stockmarket\n\nSources: The Motley Fool (Dec 4), 24/7 Wall St. (Dec 4), Stock Titan (Dec 4), The Wall Street Journal via The Motley Fool (Dec 4), ifyouspent (Oracle earnings date). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "−9.5%,",
+          "key": true
+        },
+        {
+          "t": "under"
+        },
+        {
+          "t": "$100.",
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "−9.5%",
+        "sub": "Oracle close, $97.43, Dec 4",
+        "tone": "bad",
+        "ticker": "ORCL"
+      },
+      "voice": "Oracle lost 9.5%.",
+      "seconds": 1.6
+    },
+    {
+      "type": "counter",
+      "hook": true,
+      "caption": [
+        {
+          "t": "OpenAI:"
+        },
+        {
+          "t": "20% short.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Wall Street Journal via Motley Fool, Dec 4 2026",
+      "props": {
+        "label": "OpenAI revenue vs its own plan",
+        "from": 0,
+        "to": 20,
+        "suffix": "%",
+        "sign": "−",
+        "tone": "bad",
+        "sub": "about $50B a year, the WSJ reports"
+      },
+      "voice": "Its $300 billion customer stumbled.",
+      "seconds": 2.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "First"
+        },
+        {
+          "t": "close under"
+        },
+        {
+          "t": "$100",
+          "key": true,
+          "br": true
+        },
+        {
+          "t": "since 2023."
+        }
+      ],
+      "source": "Motley Fool close, Dec 4 2026",
+      "props": {
+        "label": "Oracle share price",
+        "sublabel": "first close under $100 since 2023",
+        "oldValue": "$107.69",
+        "newValue": "$97.43",
+        "logo": "ORCL"
+      },
+      "voice": "Shares closed at $97, the first close under $100 since 2023.",
+      "seconds": 3.8
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "OpenAI"
+        },
+        {
+          "t": "missed"
+        },
+        {
+          "t": "its plan.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Wall Street Journal via Motley Fool, Dec 4 2026",
+      "props": {
+        "n": 1,
+        "title": "The why",
+        "stat": {
+          "value": "$50B",
+          "label": "OpenAI yearly revenue, WSJ reports"
+        },
+        "steps": [
+          "Nearly 20% under its goal",
+          "Oracle's big buyer looks weaker"
+        ],
+        "logo": "ORCL"
+      },
+      "voice": "Because the Journal says OpenAI earns $50 billion a year, under plan.",
+      "seconds": 3.8
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "$300B",
+          "key": true
+        },
+        {
+          "t": "over"
+        },
+        {
+          "t": "five years.",
+          "br": true
+        }
+      ],
+      "source": "Motley Fool, Dec 4 2026 (deal from Sept 2025)",
+      "props": {
+        "label": "OpenAI's computing deal with Oracle",
+        "from": 0,
+        "to": 300,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "gold",
+        "sub": "signed September 2025, about five years",
+        "logo": "ORCL"
+      },
+      "voice": "In 2025, OpenAI agreed to buy $300 billion of Oracle computing.",
+      "seconds": 3.6
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Owes"
+        },
+        {
+          "t": "more"
+        },
+        {
+          "t": "than it earns.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Motley Fool math, Dec 4 2026",
+      "props": {
+        "title": "OpenAI, per year",
+        "bars": [
+          {
+            "label": "Owed to Oracle (avg.)",
+            "value": 60,
+            "display": "$60B",
+            "highlight": true
+          },
+          {
+            "label": "Revenue now",
+            "value": 50,
+            "display": "$50B"
+          }
+        ]
+      },
+      "voice": "That averages $60 billion a year, more than OpenAI now earns.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "$125B",
+          "key": true
+        },
+        {
+          "t": "borrowed"
+        },
+        {
+          "t": "to build.",
+          "br": true
+        }
+      ],
+      "source": "Motley Fool, Dec 4 2026",
+      "props": {
+        "subject": "a tall tower of heavy stone blocks balanced on one thin wooden stilt over deep water, grey sky"
+      },
+      "voice": "Oracle has borrowed over $125 billion to build that capacity.",
+      "seconds": 3.6
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Still,"
+        },
+        {
+          "t": "no"
+        },
+        {
+          "t": "walkout.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Motley Fool, Dec 4 2026",
+      "props": {
+        "outlet": "The Motley Fool",
+        "date": "Dec 4, 2026",
+        "text": "The report doesn't say OpenAI will walk away from its Oracle deal",
+        "highlight": "doesn't say OpenAI will walk away"
+      },
+      "voice": "Still, the report doesn't say OpenAI will walk away from the deal.",
+      "seconds": 3.8
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "−9.5%"
+        },
+        {
+          "t": "meets"
+        },
+        {
+          "t": "Dec 14.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "MON",
+        "date": "Dec 14",
+        "event": "Oracle earnings (expected)",
+        "note": "Date given on Oracle's Sept call"
+      },
+      "voice": "Oracle's 9.5% drop meets its first test: earnings, expected December 14.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Oracle's $300B customer",
+        "items": [
+          "Oracle −9.5%, under $100",
+          "OpenAI 20% short of plan",
+          "Owes ~$60B/yr, earns $50B",
+          "Next: earnings, Dec 14"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
