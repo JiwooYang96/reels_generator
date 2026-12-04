@@ -1,0 +1,304 @@
+{
+  "id": "chips-2026-12-04",
+  "handle": "@5beforemonday",
+  "title": "Nvidia −7.8%: the late filing",
+  "story": "Nvidia lost about $300 billion after it said its quarterly report will be late for the first time since 2006, citing a board probe and failed financial controls.",
+  "structure": "build-up (why it's late, what it admitted, what's next)",
+  "hookFamily": "number + record (first missed deadline since 2006)",
+  "music": "tense",
+  "post": {
+    "caption": "Nvidia stock fell 7.8% on Friday to $138.81 after reports, confirmed after the close, that it will miss its quarterly 10-Q filing deadline for the first time since 2006.\nNvidia says a board probe begun Nov 8 and a re-review of disclosures delayed it, and that its financial reporting controls had material weaknesses. It found no errors in past results and expects to file within the 5-day extension.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvidia #nvda #nvidiastock #semiconductors #chipstocks\n\nSources: The Motley Fool (Dec 4), Bloomberg (Dec 4), Forbes (Dec 4), Stock Titan (Dec 4), Unbiased Headlines (Dec 4), Finimize (Dec 4). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.breaking",
+      "caption": [
+        {
+          "t": "−$300B",
+          "key": true
+        },
+        {
+          "t": "in"
+        },
+        {
+          "t": "one",
+          "br": true
+        },
+        {
+          "t": "day."
+        }
+      ],
+      "props": {
+        "big": "−$300B",
+        "sub": "Nvidia, Friday",
+        "tone": "bad",
+        "label": "LATE FILING"
+      },
+      "voice": "Nvidia lost $300 billion.",
+      "seconds": 1.6
+    },
+    {
+      "type": "stampList",
+      "hook": true,
+      "caption": [
+        {
+          "t": "First"
+        },
+        {
+          "t": "since"
+        },
+        {
+          "t": "2006.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Unbiased Headlines; Motley Fool, Dec 4 2026",
+      "props": {
+        "windowTitle": "Nvidia SEC filings",
+        "rows": [
+          {
+            "name": "10-K, fiscal 2026",
+            "value": "on time",
+            "logo": "NVDA",
+            "stamped": false
+          },
+          {
+            "name": "10-Q, Q3, due Dec 4",
+            "value": "late",
+            "stamped": true,
+            "logo": "NVDA"
+          }
+        ],
+        "stamp": "LATE",
+        "footnote": "first missed quarterly deadline since September 2006"
+      },
+      "voice": "First missed deadline since 2006.",
+      "seconds": 2.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Shares"
+        },
+        {
+          "t": "−7.8%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Motley Fool, Dec 4 2026 close",
+      "props": {
+        "label": "Nvidia shares, Friday close",
+        "to": 7.8,
+        "decimals": 1,
+        "sign": "−",
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "to $138.81; about $300B of value (our estimate)",
+        "logo": "NVDA"
+      },
+      "voice": "Shares fell 7.8% after reports of a delayed quarterly filing.",
+      "seconds": 3.8
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "Three"
+        },
+        {
+          "t": "parts.",
+          "key": true
+        }
+      ],
+      "props": {
+        "items": [
+          "Why it's late",
+          "What it admitted",
+          "What comes next"
+        ],
+        "unlocked": 0
+      },
+      "voice": "The drop came in three parts.",
+      "seconds": 2.0
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "A"
+        },
+        {
+          "t": "board"
+        },
+        {
+          "t": "probe.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Unbiased Headlines; Motley Fool, Dec 4 2026",
+      "props": {
+        "n": 1,
+        "title": "Why the report is late",
+        "stat": {
+          "value": "Nov 8",
+          "label": "board probe of the CEO began"
+        },
+        "steps": [
+          "Board probes its CEO",
+          "Disclosures need review"
+        ],
+        "logo": "NVDA"
+      },
+      "voice": "Nvidia says a board probe since November 8 means disclosures need review.",
+      "seconds": 3.9
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "Then"
+        },
+        {
+          "t": "the"
+        },
+        {
+          "t": "admission.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "Why it's late",
+          "What it admitted",
+          "What comes next"
+        ],
+        "unlocked": 1
+      },
+      "voice": "Then came the admission.",
+      "seconds": 1.8
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Its"
+        },
+        {
+          "t": "checks"
+        },
+        {
+          "t": "failed.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Bloomberg, Dec 4 2026",
+      "props": {
+        "subject": "a heavy steel bank vault door standing slightly open in a dim marble hall, its brass locking bolts snapped and bent"
+      },
+      "voice": "After the close, it said checks on its own reporting had failed.",
+      "seconds": 3.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Still:"
+        },
+        {
+          "t": "sales"
+        },
+        {
+          "t": "+103%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Unbiased Headlines, Dec 4 2026; Nvidia Q3 results",
+      "props": {
+        "label": "Nvidia Q3 revenue growth, to $115.8B",
+        "to": 103,
+        "sign": "+",
+        "suffix": "%",
+        "tone": "good",
+        "sub": "no errors found in past results, Nvidia says",
+        "logo": "NVDA"
+      },
+      "voice": "Still, it found no errors in past results, and sales doubled.",
+      "seconds": 3.6
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "What"
+        },
+        {
+          "t": "comes"
+        },
+        {
+          "t": "next.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "Why it's late",
+          "What it admitted",
+          "What comes next"
+        ],
+        "unlocked": 2
+      },
+      "voice": "Now, the clock.",
+      "seconds": 1.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Due"
+        },
+        {
+          "t": "by"
+        },
+        {
+          "t": "Dec 9.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "WED",
+        "date": "Dec 9",
+        "event": "Nvidia's late 10-Q",
+        "note": "end of the 5-day SEC extension, per reports",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "The $300 billion filing is due by December 9, under SEC rules.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Nvidia's late filing",
+        "items": [
+          "−7.8%, about $300B lost",
+          "1st late 10-Q since 2006",
+          "Weak controls, no errors",
+          "Due by Dec 9"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
