@@ -14,7 +14,7 @@
       "type": "open.breaking",
       "caption": [
         {
-          "t": "−$300B",
+          "t": "−7.8%",
           "key": true
         },
         {
@@ -29,12 +29,12 @@
         }
       ],
       "props": {
-        "big": "−$300B",
-        "sub": "Nvidia, Friday",
+        "big": "−7.8%",
+        "sub": "Nvidia, Friday close",
         "tone": "bad",
         "label": "LATE FILING"
       },
-      "voice": "Nvidia lost $300 billion.",
+      "voice": "Nvidia lost 7.8%.",
       "seconds": 1.6
     },
     {
@@ -80,26 +80,30 @@
       "type": "counter",
       "caption": [
         {
-          "t": "Shares"
+          "t": "−$300B",
+          "key": true
         },
         {
-          "t": "−7.8%.",
-          "key": true,
+          "t": "of"
+        },
+        {
+          "t": "value.",
           "br": true
         }
       ],
-      "source": "Motley Fool, Dec 4 2026 close",
+      "source": "Motley Fool, Dec 4 2026 close ($3.63T value); our estimate",
       "props": {
-        "label": "Nvidia shares, Friday close",
-        "to": 7.8,
-        "decimals": 1,
+        "label": "Nvidia market value lost Friday (our estimate)",
+        "to": 300,
+        "decimals": 0,
         "sign": "−",
-        "suffix": "%",
+        "suffix": "B",
         "tone": "bad",
-        "sub": "to $138.81; about $300B of value (our estimate)",
-        "logo": "NVDA"
+        "sub": "shares −7.8% to $138.81, from a $3.94T value",
+        "logo": "NVDA",
+        "prefix": "$"
       },
-      "voice": "Shares fell 7.8% after reports of a delayed quarterly filing.",
+      "voice": "That erased about $300 billion, after reports of a delayed filing.",
       "seconds": 3.8
     },
     {
@@ -280,7 +284,7 @@
         "note": "end of the 5-day SEC extension, per reports",
         "cta": "Follow @5beforemonday →"
       },
-      "voice": "The $300 billion filing is due by December 9, under SEC rules.",
+      "voice": "Nvidia's first late filing since 2006 is due by December 9.",
       "seconds": 3.8
     },
     {
