@@ -29,7 +29,7 @@
         "sub": "Microsoft market value, week to Dec 4",
         "tone": "bad"
       },
-      "voice": "Microsoft lost $320 billion.",
+      "voice": "Microsoft lost 8.7%.",
       "seconds": 1.6
     },
     {
@@ -56,7 +56,7 @@
         "sub": "nearly $500M in lost sales",
         "logo": "MSFT"
       },
-      "voice": "Its outage cost far less.",
+      "voice": "Not mainly from its outage.",
       "seconds": 2.0
     },
     {
@@ -74,7 +74,7 @@
           "br": true
         }
       ],
-      "source": "StockAnalysis closes, Nov 27 and Dec 4 2026",
+      "source": "StockAnalysis closes, Nov 27 and Dec 4; Crypto Briefing, Dec 5 2026",
       "props": {
         "label": "Microsoft share price",
         "sublabel": "down 8.7% for the week",
@@ -82,7 +82,7 @@
         "newValue": "$450.00",
         "logo": "MSFT"
       },
-      "voice": "Shares fell 8.7% in five days, closing Friday at $450.",
+      "voice": "That's about $320 billion of value, gone in five days.",
       "seconds": 3.4
     },
     {
