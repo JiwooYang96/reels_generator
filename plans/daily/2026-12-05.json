@@ -1,0 +1,265 @@
+{
+  "id": "2026-12-05",
+  "title": "Weekend special: Microsoft −8.7% for the week, about $320B, while its $500M Outlook outage was the small part",
+  "story": "Microsoft lost about $320 billion in value this week; its Outlook outage, from a bug hidden since July, will cost nearly $500 million, but the bigger blow was a report that OpenAI's sales stalled.",
+  "structure": "special edition: versus (the $500M bug vs the $320B week)",
+  "hookFamily": "belief break (the outage wasn't the big loss)",
+  "music": "tense",
+  "post": {
+    "caption": "Microsoft closed Friday at $450, down 8.7% for the week, about $320 billion of market value gone.\nThe headline problem was its own: a bug hidden since July froze Outlook worldwide on Nov 12, and on Tuesday a Microsoft executive said it could cost nearly $500 million in sales as customers get service credits. But the worst day came Friday, after the Wall Street Journal reported OpenAI's sales stalled near $50 billion a year, about 20% under its goal. Microsoft owns about 27% of OpenAI.\n\nThis week's five just landed, free → link in bio.\n\n#microsoft #msft #openai #outlook #stockmarket\n\nSources: StockAnalysis (MSFT closes, Nov 27-Dec 4), CNBC via Wealth Professional (Dec 1), Channel Dive (Nov 16), gHacks (Nov 24), Crypto Briefing (Dec 5), GuruFocus via TradingView (Dec 4). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.cashRain",
+      "caption": [
+        {
+          "t": "−$320B",
+          "key": true
+        },
+        {
+          "t": "in"
+        },
+        {
+          "t": "five days.",
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "−$320B",
+        "sub": "Microsoft market value, week to Dec 4",
+        "tone": "bad"
+      },
+      "voice": "Microsoft lost $320 billion.",
+      "seconds": 1.6
+    },
+    {
+      "type": "counter",
+      "hook": true,
+      "caption": [
+        {
+          "t": "The outage:"
+        },
+        {
+          "t": "$500M.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "CNBC via Wealth Professional, Dec 1 2026",
+      "props": {
+        "label": "Outlook outage, Microsoft's estimate",
+        "from": 0,
+        "to": 500,
+        "prefix": "$",
+        "suffix": "M",
+        "tone": "bad",
+        "sub": "nearly $500M in lost sales",
+        "logo": "MSFT"
+      },
+      "voice": "Its outage cost far less.",
+      "seconds": 2.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "−8.7%",
+          "key": true
+        },
+        {
+          "t": "this"
+        },
+        {
+          "t": "week.",
+          "br": true
+        }
+      ],
+      "source": "StockAnalysis closes, Nov 27 and Dec 4 2026",
+      "props": {
+        "label": "Microsoft share price",
+        "sublabel": "down 8.7% for the week",
+        "oldValue": "$492.85",
+        "newValue": "$450.00",
+        "logo": "MSFT"
+      },
+      "voice": "Shares fell 8.7% in five days, closing Friday at $450.",
+      "seconds": 3.4
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "A bug"
+        },
+        {
+          "t": "hidden"
+        },
+        {
+          "t": "since July.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Channel Dive, Nov 16; gHacks, Nov 24 2026",
+      "props": {
+        "subject": "a small beetle wedged between the teeth of huge brass gears inside an old clock, the gears jammed",
+        "style": "riso"
+      },
+      "voice": "On November 12, a bug hidden since July froze Outlook worldwide.",
+      "seconds": 3.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Customers"
+        },
+        {
+          "t": "get"
+        },
+        {
+          "t": "paid back.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "CNBC via Wealth Professional, Dec 1 2026",
+      "props": {
+        "n": 1,
+        "title": "The outage's bill",
+        "stat": {
+          "value": "$500M",
+          "label": "lost sales, Microsoft's estimate"
+        },
+        "steps": [
+          "Outlook down nearly a day",
+          "Customers get service credits"
+        ],
+        "logo": "MSFT"
+      },
+      "voice": "Tuesday, shares slid after Microsoft estimated a bill of nearly $500 million.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "But"
+        },
+        {
+          "t": "Friday:"
+        },
+        {
+          "t": "OpenAI.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Wall Street Journal via Crypto Briefing, Dec 5 2026",
+      "props": {
+        "subject": "a large hot air balloon hanging motionless low over flat empty fields, its burner flame nearly out",
+        "style": "riso"
+      },
+      "voice": "But Friday's drop, the week's worst, followed a report OpenAI's sales stalled.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "It"
+        },
+        {
+          "t": "owns"
+        },
+        {
+          "t": "about 27%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "GuruFocus via TradingView, Dec 4 2026",
+      "props": {
+        "subject": "a small wooden rowboat tied by a long rope to a drifting hot air balloon above a calm lake",
+        "style": "riso"
+      },
+      "voice": "Microsoft owns about 27% of OpenAI, its biggest AI bet.",
+      "seconds": 3.2
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "640",
+          "key": true
+        },
+        {
+          "t": "times"
+        },
+        {
+          "t": "the outage.",
+          "br": true
+        }
+      ],
+      "source": "Our math from StockAnalysis and CNBC, Dec 2026",
+      "props": {
+        "title": "Microsoft's week",
+        "bars": [
+          {
+            "label": "Outage bill",
+            "value": 0.5,
+            "display": "$0.5B"
+          },
+          {
+            "label": "Value lost",
+            "value": 320,
+            "display": "$320B",
+            "highlight": true,
+            "logo": "MSFT"
+          }
+        ],
+        "badge": "640x"
+      },
+      "voice": "So the week's $320 billion loss was 640 times the outage bill.",
+      "seconds": 3.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next:"
+        },
+        {
+          "t": "late January.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "JAN",
+        "date": "Late Jan",
+        "event": "Microsoft earnings: Azure growth",
+        "note": "Date not set yet; last year Jan 28"
+      },
+      "voice": "Next test: Azure growth, in Microsoft's earnings due late January.",
+      "seconds": 3.4
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Microsoft's $320B week",
+        "items": [
+          "Week: −8.7%, to $450",
+          "Outage bill: ~$500M",
+          "OpenAI sales stall (WSJ)",
+          "Loss: 640x the outage"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
