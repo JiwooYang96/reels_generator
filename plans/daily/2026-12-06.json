@@ -1,0 +1,239 @@
+{
+  "id": "2026-12-06",
+  "title": "Sunday special: Excite passed on Google for $750,000 in 1999; Alphabet is worth ~$3.5T today",
+  "story": "In 1999 Google's founders offered it to Excite for $1 million, then $750,000; Excite said no, went bankrupt by 2001, and Google's parent is now worth $3.5 trillion.",
+  "structure": "special edition: timeline (the 1999 offer, the 2001 collapse, the 2026 value)",
+  "hookFamily": "number + stake (then vs now)",
+  "music": "neutral",
+  "post": {
+    "caption": "In 1999 Larry Page and Sergey Brin offered Google to Excite, then one of the biggest search portals, for $1 million. Investor Vinod Khosla talked them down to $750,000. Excite still said no; its CEO later said Google wanted Excite's own search ripped out and replaced.\nExcite had just merged with @Home in a $6.7 billion stock deal. Excite@Home filed for bankruptcy in October 2001, and the Excite portal sold for $10 million. Google's parent Alphabet is worth about $3.5 trillion today.\n\nSunday special. Get this week's five, free every Saturday -> link in bio.\n\n#google #alphabet #investing #stockmarket #history\n\nSources: Fortune and TechCrunch (Sept 29, 2010) and CNBC (Mar 2, 2015) on the 1999 offer; Wikipedia on the @Home merger, bankruptcy and $10M sale; MarketBeat ($3.51T market cap) and FinanceFeeds (GOOGL $285.39 close, Dec 4, 2026). The 4.7 million times is our math ($3.51T / $750K). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "Google"
+        },
+        {
+          "t": "for"
+        },
+        {
+          "t": "$750K.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "$750K",
+        "sub": "Google's asking price, 1999",
+        "tone": "gold",
+        "ticker": "GOOGL"
+      },
+      "voice": "Excite never bought Google.",
+      "seconds": 1.6
+    },
+    {
+      "type": "counter",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Now"
+        },
+        {
+          "t": "$3.5T.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "MarketBeat, Dec 4 2026",
+      "props": {
+        "label": "Alphabet's market value today",
+        "from": 0,
+        "to": 3.5,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "T",
+        "tone": "gold",
+        "sub": "Google's parent, Friday Dec 4",
+        "logo": "GOOGL"
+      },
+      "voice": "It's now worth $3.5 trillion.",
+      "seconds": 2.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Asking"
+        },
+        {
+          "t": "$1M",
+          "key": true
+        },
+        {
+          "t": "in 1999.",
+          "br": true
+        }
+      ],
+      "source": "Fortune, Sep 29 2010; Wikipedia",
+      "props": {
+        "label": "Google's price, 1999",
+        "sublabel": "Investor Vinod Khosla cut it by a quarter",
+        "oldValue": "$1M",
+        "newValue": "$750K",
+        "logo": "GOOGL"
+      },
+      "voice": "In 1999, its founders offered Google to Excite for $1 million.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Cut"
+        },
+        {
+          "t": "to"
+        },
+        {
+          "t": "$750K.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a tiny green seedling in a clay pot being slid across a long polished wooden boardroom table toward an empty chair",
+        "style": "riso"
+      },
+      "voice": "An investor cut the price to $750,000. Excite still said no.",
+      "seconds": 3.8
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Google"
+        },
+        {
+          "t": "wanted"
+        },
+        {
+          "t": "its search out.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "CNBC, Mar 2 2015",
+      "props": {
+        "n": 1,
+        "title": "Why Excite said no",
+        "stat": {
+          "value": "100%",
+          "label": "of Excite's search replaced"
+        },
+        "steps": [
+          "Rip out Excite search",
+          "Put Google in instead"
+        ]
+      },
+      "voice": "Excite's CEO says he refused because Google wanted Excite's search replaced.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "A"
+        },
+        {
+          "t": "$6.7B",
+          "key": true
+        },
+        {
+          "t": "merger.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "two large wooden sailing ships lashed together with thick ropes, their sails billowing on a calm sea",
+        "style": "riso"
+      },
+      "voice": "Excite had just merged with @Home for $6.7 billion of stock.",
+      "seconds": 3.6
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "Sold"
+        },
+        {
+          "t": "for"
+        },
+        {
+          "t": "$10M.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Wikipedia (Excite, Excite@Home)",
+      "props": {
+        "items": [
+          {
+            "label": "1999",
+            "value": "$6.7B"
+          },
+          {
+            "label": "2001",
+            "value": "Bankrupt"
+          },
+          {
+            "label": "DEC01",
+            "value": "$10M"
+          }
+        ],
+        "note": "Excite@Home filed for bankruptcy Oct 1, 2001; Excite sold for $10M",
+        "noteHighlight": "$10M"
+      },
+      "voice": "But by 2001 it was bankrupt, and sold for only $10 million.",
+      "seconds": 3.8
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "4.7 million",
+          "key": true
+        },
+        {
+          "t": "times more.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a single small acorn resting on a mossy stone at the foot of an enormous ancient oak tree spreading across the sky",
+        "style": "riso"
+      },
+      "voice": "Google's parent is now worth 4.7 million times that $750,000.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Excite passed on Google",
+        "items": [
+          "1999 ask: $1M, then $750K",
+          "Why no: Google's search",
+          "2001: bankrupt, sold $10M",
+          "Alphabet today: ~$3.5T"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
