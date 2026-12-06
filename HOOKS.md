@@ -39,139 +39,85 @@ person's private life beyond what major outlets report. Never say the content is
 <!-- hookmine:start -->
 ## Winning hooks in our niche (auto, weekly)
 
-_Updated 2026-11-22 by `scripts/hookmine.py`: the stock/finance reels that beat their own account's normal views most in the last 14 days (34 reels checked), hooks read by claude (frames + transcript). Adapt the formulas; never copy a line, a claim or a number._
+_Updated 2026-12-06 by `scripts/hookmine.py`: the stock/finance reels that beat their own account's normal views most in the last 14 days (12 reels checked), hooks read by claude (frames + transcript). Adapt the formulas; never copy a line, a claim or a number._
 
-Techniques this week: contrarian x4, number-shock x4, relatable-pain x3, story-tease x2, bold-claim x2, direct-address x2, visual-shock x1, question x1, list x1.
+Techniques this week: bold-claim x4, list x2, story-tease x1, curiosity-gap x1, question x1, direct-address x1, contrarian x1.
 
-Frame 0 already shows text or a number in 16 of 20.
+Frame 0 already shows text or a number in 5 of 11.
 
-- **story-tease**, 2,170,184 views (11.99x its account), [@marianaiparrea](https://www.instagram.com/p/DfiFyOxCiWG/)
-  - On screen: "Con las manos en la masa"
-  - Said: "Imagínate tener que confesar públicamente que le fuiste infiel a tu esposa."
-  - Frame 0: Talking-head creator over a large photo of the CEO, label 'Con las manos en la masa', a news headline card with outlet name, and the first caption word, all on screen
-  - Formula: Imagine having to [awkward thing the person in the news did]. Then [the market fallout]. And now [the new twist].
-  - Why: Second-person 'imagine' puts the viewer inside the week's scandal, and a real headline card at 0 s proves it is news. (Uses a real person's photo, which we don't do.)
-- **bold-claim**, 1,906,949 views (10.54x its account), [@lifegoalinvestments](https://www.instagram.com/p/Df-Q0mrCbcR/)
-  - On screen: "The Market is F*cking Collapsing"
-  - Said: "The market is collapsing, the NASDAQ is now negative for the year and there are three massive..."
-  - Frame 0: Selfie outdoors, big white box with 'The Market is F*cking Collapsing' (last word red) already on screen
-  - Formula: The market is [blunt verb]. [Index] is now [milestone number] for the year, and [N] forces are colliding.
-  - Why: A blunt alarm at 0 s, then a concrete milestone and a numbered promise ('three pressures') that makes you stay for the list. (Profanity and alarm tone are not ours.)
-- **contrarian**, 1,640,465 views (9.07x its account), [@itsfinancialeducation](https://www.instagram.com/p/DgAJUqruqyJ/)
-  - On screen: "CRASHING ON PURPOSE?"
-  - Said: "[Politician] is crashing the stock market on purpose to prevent the government from paying $1 trillion..."
-  - Frame 0: Dark chart card 'CRASHING ON PURPOSE?' with a rising green line, and a stick figure labelled with a politician's name pulling a lever, 'MY OPINION' tag
-  - Formula: Is [the sell-off] happening on purpose? [Who] gains [$X] if [rates/prices] fall.
-  - Why: A hidden-motive question with a big dollar figure turns a sell-off into a puzzle; the animated lever-and-chart is understood instantly. (Speculative political claim; we only report sourced reasons.)
-- **relatable-pain**, 1,593,689 views (8.81x its account), [@carswjonah](https://www.instagram.com/p/Df-fg3szSI6/)
-  - On screen: "The dip wasn't the dip"
-  - Said: "My bad, I thought the dip was the dip."
-  - Frame 0: Creator holding his head over a broker app screenshot: NVIDIA $127.34, red -12.77% today, caption 'The dip wasn't the dip'
-  - Formula: The dip wasn't the dip: [company] [-X%] today.
-  - Why: A self-deprecating line every dip-buyer recognises, with the real red price and % visible at 0 s as the punchline's proof.
-- **contrarian**, 724,497 views (4.0x its account), [@mikes.ai](https://www.instagram.com/p/DfxIaf-CzXC/)
-  - On screen: "Everyone wanted it at $243"
-  - Said: "Everyone wanted it at 243, and now no one wants it at 163."
-  - Frame 0: Talking head under the company logo and serif headline 'Everyone wanted it at $243', small price card already counting ($188)
-  - Formula: Everyone wanted [company] at $[peak]. Now no one wants it at $[now].
-  - Why: A then-vs-now price pair puts the whole fall in two numbers and flips crowd sentiment; the counting price card moves from frame 0.
-- **bold-claim**, 642,319 views (3.55x its account), [@capitallgrowth](https://www.instagram.com/p/DgAoUl9I3RP/)
-  - On screen: "TRUMP IS FORCING THIS MARKET CRASH"
-  - Said: "Donald Trump is purposely forcing this stock market crash and the reason has everything to do with the $11 trillion in American debt..."
-  - Frame 0: Dim White House photo; the headline, heatmap and speaker cut-out arrive by 0.5 s (frame 0 is nearly empty)
-  - Formula: [Actor] is [verb]ing this [market move]. The reason: $[big number] in [thing].
-  - Why: A loud motive claim stacked on a red heatmap with a date stamp; it works despite a nearly empty frame 0. (Speculative political claim and a real politician's image, which we don't do.)
-- **contrarian**, 611,634 views (3.38x its account), [@thebriandecker](https://www.instagram.com/p/Df8iKbwR5Nz/)
-  - On screen: "Trump is crashing the market on purpose"
-  - Said: "Donald Trump is crashing a stock market on purpose to prevent the government from paying one trillion dollars..."
-  - Frame 0: Silhouette over a red stock-board background on top half, creator talking below, caption 'Donald Trump is'
-  - Formula: [Actor] is [doing X] on purpose to avoid paying $[N]. Here are the facts.
-  - Why: Hidden-motive claim plus 'let me show you the facts' promises proof; a third reel with the same take this week, so the narrative itself was the hook. (Speculative; not for us.)
-- **visual-shock**, 356,808 views (1.97x its account), [@geopolitica.in](https://www.instagram.com/p/Df_iG3Fyid0/)
-  - On screen: "Bloodbath in US"
-  - Said: "(sound only)"
-  - Frame 0: Black frame, red-and-white headline 'Bloodbath in US', a market heatmap still mostly green, and a subtitle line
-  - Formula: [Market] went from green to red in one session: watch [N]% of stocks flip.
-  - Why: A heatmap that visibly turns from green to red in 3 s is the whole story with sound off; the headline tells you what you're watching.
-- **number-shock**, 319,142 views (1.76x its account), [@jd_durkin](https://www.instagram.com/p/Df-vFMVuIzx/)
-  - On screen: "The S&P 500 lost $2.4 trillion, worst week in over a year"
-  - Said: "Stock market got throttled again today. Here's everything you need to know that happened on Wall Street in 60-ish seconds."
-  - Frame 0: Motion-blurred creator on the exchange floor with an empty white title box and a date tag 'Fri 11/20' (headline fills by 0.5 s)
-  - Formula: [Index] lost $[X], its worst week in [period]: everything that happened in [N] seconds.
-  - Why: A dated headline with a red dollar figure plus a 60-second promise; the exchange setting signals real news. Its blank title box at 0 s is the weak spot.
-- **number-shock**, 315,168 views (1.74x its account), [@anthony_daloise](https://www.instagram.com/p/DgAts2uTteo/)
-  - On screen: "Then / Now: $243.37, Down 48.4%"
-  - Said: "Everybody wanted Nvidia at 243, but nobody wanted it at 126."
-  - Frame 0: 'Then' / 'Now' red and green pills, a ticker card NVDA $243.37 'Previous High', red 'Down: 48.4%', and 'Biggest Stocks on Discount' box, all at 0 s
-  - Formula: Then $[peak] / Now $[current]: [company] down [X]%. [N] more like it.
-  - Why: Then-vs-now cards with a red percentage give the drop in one glance, and a list promise ('biggest stocks') holds for the next ticker. (Buy-the-dip angle is advice; we only report.)
-- **contrarian**, 274,720 views (1.52x its account), [@notyourdad.co](https://www.instagram.com/p/Df76fiOSHAr/)
-  - On screen: "Generational opportunity (Stocks are crashing)"
-  - Said: "Nvidia is down 36% from its high, the lowest it's been this year."
-  - Frame 0: Talking head under a big serif headline 'Generational opportunity (Stocks are crashing)'
-  - Formula: [Positive frame] ([what everyone else sees]). [Company] is down [X]% from its high.
-  - Why: Headline contradicts the mood (opportunity vs crash), then a precise drawdown number grounds it. (Advice framing; we'd keep the contradiction, drop the call.)
-- **story-tease**, 265,162 views (1.47x its account), [@sammystockz](https://www.instagram.com/p/Df24VIih8LV/)
-  - On screen: "Situational Awareness lost everything AGAIN"
-  - Said: "The same hedge fund that got liquidated for $40 billion back in July just blew up again, and you will not believe how this happened."
-  - Frame 0: Black frame with a photo card of a fund manager, caption 'Situational Awareness lost everything AGAIN', creator talking below
-  - Formula: The same [fund/company] that [lost $X] in [month] just [did it again]. Here's how.
-  - Why: A sequel story ('again') with a dollar loss and 'you won't believe how' opens a loop that only the reel closes.
-- **number-shock**, 199,313 views (1.1x its account), [@sammystockz](https://www.instagram.com/p/Df-dmbShNuR/)
-  - On screen: "$2 trillion crash in the US stock market today"
-  - Said: "Over $2 trillion has been wiped out of the US stock market today, with the Nasdaq down over 13% this month and in correction territory."
-  - Frame 0: Black frame, X-post screenshot 'MASSIVE WIPEOUT: $2 trillion crash in the US stock market today' over a red heatmap with big-tech logos and % moves
-  - Formula: $[X] wiped out of [market] today. [Index] down [Y]% this [period]: [milestone].
-  - Why: Dollar wipeout headline plus a logo heatmap at 0 s, then a second number (13%) and a named milestone (correction) in the first sentence.
-- **direct-address**, 162,544 views (0.9x its account), [@invest.withsaurabh](https://www.instagram.com/p/DgAPC67PuDe/)
-  - On screen: "MONDAY 9:15 AM ALERT"
-  - Said: "(transcript unreadable: Hindi/Urdu about the US sell-off and Nvidia's fall)"
-  - Frame 0: Talking head at a desk under a white box 'MONDAY 9:15 AM ALERT' with a siren
-  - Formula: [Day + time the viewer's market opens] alert: what [last night's move] means for you.
-  - Why: A time-stamped alert tied to the viewer's own market open (India) makes overseas news feel urgent and local.
-- **direct-address**, 141,624 views (0.78x its account), [@dominiquebroadway](https://www.instagram.com/p/Df-uBP2y0iZ/)
-  - On screen: "The Worst Week in the Market Since Covid, But Don't Panic Sell!"
-  - Said: "Do not sell anything until you watch this. So yes, the market just had its worst week since COVID."
-  - Frame 0: Talking head under a serif headline 'The Worst Week in the Market Since Covid / But Don't Panic Sale!' with siren icons
-  - Formula: [Market] just had its worst [period] since [famous event]. Here's what actually happened.
-  - Why: Names the viewer's fear and a historic comparison at 0 s, then promises calm context. (We'd keep the comparison, never the 'don't sell' advice.)
-- **relatable-pain**, 109,062 views (0.6x its account), [@thatdesiaryan](https://www.instagram.com/p/Df-0zzrB04z/)
-  - On screen: "When you lose motivation to work but then you look at your stock portfolio"
-  - Said: "(no speech)"
-  - Frame 0: Office worker on his phone, caption 'When you lose motivation to work but then you look at your stock portfolio' already on screen; a red stocks app appears at 2 s
-  - Formula: When you [everyday feeling] but then you check [the red market].
-  - Why: A relatable office moment that every investor in a red week recognises; readable at 0 s with sound off.
-- **question**, 103,174 views (0.57x its account), [@daylotrading](https://www.instagram.com/p/Df25Nt6O1fk/)
-  - On screen: "How do you know sellers are in control of NVIDIA earnings?"
-  - Said: "(music)"
-  - Frame 0: Close-up in a dark hoodie, quoted question 'How do you know sellers are in control of NVIDIA earnings?'
-  - Formula: "How do you know [who] is in control of [company]'s [event]?"
-  - Why: A quoted viewer-style question promises an insider tell; the face holds a frozen 'look' that sets up an answer.
-- **relatable-pain**, 94,176 views (0.52x its account), [@daytrading](https://www.instagram.com/p/DgDEa6rv9dm/)
-  - On screen: "When your family and friends ask why you trade"
-  - Said: "(news clip audio)"
-  - Frame 0: Letterboxed news clip of a politician gesturing, caption 'When your family and friends ask why you trade'
-  - Formula: When [people around you] ask why you [invest/trade] this week.
-  - Why: Meme caption on a recognisable clip; instant in-group joke for traders. (Footage of a real politician; not for us.)
-- **number-shock**, 89,507 views (0.49x its account), [@ceowatchlist](https://www.instagram.com/p/DgDkD_0pg2T/)
-  - On screen: "Buffett's company buys $930,000,000 of this $44 stock"
-  - Said: "Warren Buffett's company just bought 930 million dollars of this $44 stock and I might have to copy him."
-  - Frame 0: Green box in caps 'WATCH OUT!!! WARREN BUFFETT'S COMPANY BUYS $930,000,000 OF THIS $44 STOCK!!!' over a famous investor photo, creator reacting below
-  - Formula: [Famous investor/fund] just bought $[big number] of this $[price] stock. Which one?
-  - Why: A huge dollar figure next to a small share price plus a hidden ticker is a curiosity gap with two numbers. (Hype caps and 'copy him' are not our voice.)
-- **list**, 81,070 views (0.45x its account), [@killua_invests](https://www.instagram.com/p/DgAioobR4K_/)
-  - On screen: "NVIDIA, now $125.53, my level hidden then revealed"
-  - Said: "If Nvidia drops to this price, if Apple drops to this price..."
-  - Frame 0: Plain talking head with a mic; no text at 0 s (the price card with a blurred target appears at 0.5 s, with a 1/5 progress bar)
-  - Formula: [Company] now $[price]. The level to watch: [reveal]. 1 of [N].
-  - Why: A blurred number that unblurs plus a '1/5' progress bar is a visible open loop. (Price targets are advice; we'd use the reveal for a sourced number.)
+- **bold-claim**, 8,261,247 views (60.52x its account), [@r0ck3t23](https://www.instagram.com/p/DgTuAIENt9F/)
+  - On screen: "This copper outruns the internet"
+  - Said: "This is the world's fastest switch."
+  - Frame 0: Real footage of a CEO on stage leaning over an opened server rack full of copper cabling; no text at 0 s (two-line caption appears at 0.5 s)
+  - Formula: This [ordinary-looking object] [beats something huge]. It's [company]'s [product], doing [number + unit].
+  - Why: An ordinary object paired with an absurd comparison (copper vs the whole internet) makes a gap the viewer has to close. (Built on real keynote footage of a person; for us the object would be a drawing.)
+- **story-tease**, 4,345,769 views (31.84x its account), [@josue_trade](https://www.instagram.com/p/DgIySCPgRPS/)
+  - On screen: "Reacción del mercado al regreso del CEO de Nvidia"
+  - Said: "One more time! One more time! One more time!"
+  - Frame 0: Black headline box 'Market reaction to the Nvidia CEO's return' over a candid clip of the CEO crouching, Nvidia logo tile pinned low
+  - Formula: How the market reacted to [event]. (caption: [N] days ago [what happened]. Today [reversal], worth $[number].)
+  - Why: A one-line headline names an event everyone already heard about and promises the reaction; the logo tile makes the subject readable at a glance. (Footage of a real person; not for us.)
+- **bold-claim**, 1,268,548 views (9.29x its account), [@noticiastelemundo](https://www.instagram.com/p/Dgfzy0OCd8Y/)
+  - On screen: "CEO de Nvidia declara en audiencia sobre infidelidad e IA"
+  - Said: "Regrettably, I do believe that computers are being smuggled with our chips in it."
+  - Frame 0: Testimony footage of a CEO at a hearing microphone, no text at 0 s; a red rule and white news headline with a highlighted keyword wipe in by 1 s
+  - Formula: [Company]'s CEO admits [surprising concession] under oath. (news lower third + highlighted keyword)
+  - Why: A real admission against interest is rare and quotable; the broadcast-style lower third signals hard news. (We'd quote it as text with attribution, no footage.)
+- **curiosity-gap**, 319,461 views (2.34x its account), [@networth_y](https://www.instagram.com/p/DgmluJTyxrL/)
+  - On screen: "THE BIGGEST MARKET WEEK of the year starts"
+  - Said: "The biggest market week of the year starts tomorrow, and it all comes down to Wednesday."
+  - Frame 0: Nearly black stage, only 'THE BIGGEST' in white condensed caps top-left; by 0.5 s 3D day blocks Mon 7 - Fri 11 rise, 'MARKET WEEK' turns yellow by 1 s
+  - Formula: The biggest [market moment] of the year starts [day]. It all comes down to [one dated event]. Day by day:
+  - Why: A calendar built block by block with one raised day gives a visible map and a promised payoff date; faceless and motion-graphic, so it is the closest format to ours.
+- **list**, 200,976 views (1.47x its account), [@cryptokenzie](https://www.instagram.com/p/DgGC3HUoDca/)
+  - On screen: "Top 3 Stocks That'll make Millionaires"
+  - Said: "Here are three stocks I'm holding over the next three years because I truly believe they will make a lot of people rich."
+  - Frame 0: Talking head with mic, white rounded title box 'Top 3 Stocks That'll make Millionaires (In The Next 3 Year)' and a strip of three price charts
+  - Formula: [N] [stocks/things] that [outcome] in the next [timeframe]. Number one: [name].
+  - Why: A numbered list with a big promised outcome and three charts as visual proof. (The 'millionaires' promise is advice and hype; not for us.)
+- **bold-claim**, 143,938 views (1.05x its account), [@thekevinebra](https://www.instagram.com/p/DglroXRMkgV/)
+  - On screen: "Stock Market Goes 23/5 Tomorrow!"
+  - Said: "Starting tomorrow, the Nasdaq's going to be trading 23 hours a day, five days a week, and here's everything you need to know."
+  - Frame 0: Screenshot of an NYSE trader looking up, red box 'Stock Market Goes 23/5 Tomorrow!' and an orange headline 'U.S. stock markets will begin trading 23 hours a day, 5 days a week', creator's face cut in bottom-left
+  - Formula: Starting [day], [market rule] changes: [number]. Here's what that means for [viewer].
+  - Why: A dated rule change that touches every trader, compressed into '23/5' and a date. A number shorthand on frame 0 plus 'tomorrow' gives news value and urgency that is real.
+- **bold-claim**, 129,058 views (0.95x its account), [@kashishahuja_1](https://www.instagram.com/p/DgnE4N3y9Mi/)
+  - On screen: "India Stock Market Rocket Soon"
+  - Said: "(Urdu/Hindi) Big news for anyone who trades the Indian stock market: new data shows call buying increasing at higher strikes."
+  - Frame 0: Talking head in a cap, red-on-white title 'India Stock Market Rocket Soon', an options-chain table bottom-left and a red sticker 'CE buying increased Sensex and Nifty both'
+  - Formula: [Market] data just flipped: [indicator] rose in [both indexes]. Here's what the data shows.
+  - Why: A data table as proof under a bold directional headline; the claim is a forecast. (Prediction framing is not our voice; the data-table-as-evidence is.)
+- **question**, 118,123 views (0.87x its account), [@investwvinay](https://www.instagram.com/p/Dgmzx-JP7K5/)
+  - On screen: "NIFTY 29000 SOON?"
+  - Said: "(Urdu/Hindi) The Nifty could see a rally: the finance minister says the government is reviewing capital-gains tax suggestions."
+  - Frame 0: Wide-eyed creator face, red pill 'NIFTY 29000 SOON?', yellow bar 'NIFTY RALLY TOMORROW?' and a pasted news card 'Govt considering industry demands on capital gains tax'
+  - Formula: [Index] [target number]? Because [policy news card]. What it could mean.
+  - Why: A round target number as a question plus a real news card as the cause; the question form lets a creator hint at a move without claiming it.
+- **direct-address**, 111,820 views (0.82x its account), [@george_investiert](https://www.instagram.com/p/DgaNnHrIp0U/)
+  - On screen: "Aktionäre von Nvidia, beachtet das!! 2. Dezember?"
+  - Said: "You won't believe me, but listen for a second, because someone just bought $5.8 million in call options on Nvidia."
+  - Frame 0: Talking head, red warning banner 'Nvidia shareholders, pay attention!!', white chip '2 December ??' and a scrolling red BREAKING ticker at the bottom
+  - Formula: [Company] shareholders: [date]. Someone just [unusual trade, $number].
+  - Why: Names the exact viewer (holders of one stock) and adds a date chip and a BREAKING bar; the big unusual-trade number lands in the first line.
+- **contrarian**, 89,001 views (0.65x its account), [@jonerlichman](https://www.instagram.com/p/DglimqduPXd/)
+  - On screen: "Nvidia will bounce back: analyst"
+  - Said: "Jensen, there it's a $250 dollar stock."
+  - Frame 0: Split screen: analyst on a webcam top, purple box 'Nvidia will bounce back: analyst' over a two-host podcast set below
+  - Formula: [Company] will [reverse recent move]: [named analyst]. [Their target number].
+  - Why: A named expert's contrarian call after a bad stretch, attributed in the headline itself; the number arrives in line one.
+- **list**, 2,140 views (0.02x its account), [@cryptokenzie](https://www.instagram.com/p/Dgn11l4oXhW/)
+  - On screen: "Stock: When to buy"
+  - Said: "Tesla. The easy money's gone and Cybercab is here, and with a PE ratio of 328 it's already priced in."
+  - Frame 0: Talking head with mic pointing up, no text at 0 s; three coloured labels 'Too Late / Early / Right now' and a Tesla logo tile appear by 0.5 s
+  - Formula: [Company]: too late, early or right now? [One valuation number] says [verdict].
+  - Why: A traffic-light scale is an instant visual verdict, but this one underperformed its account (0.02x): a buy-timing verdict with no news to anchor it did not travel.
 
 ### This week's takeaways for us
 
-- **Two prices beat one percentage.** Two of the stock-specific winners (8.8x and 1.7x their accounts) frame the fall as then-vs-now prices ("wanted it at [peak], no one wants it at [now]", a Then/Now card pair). Ours lead with a single % or $ figure. For the next big drawdown story, try an opening that shows peak price and current price side by side with the % as the small proof, so the drop reads without doing maths.
-- **Frame 0 is a headline plus the evidence.** 16 of 20 show text at 0 s, and the market-wide winners pair a dated headline with a red heatmap or price card (the proof is visible, not promised). Our 3-s hold is still 17-45% (LEARNINGS.md) and our weakest reels flag HOOK problems: keep the number big, but put a concrete proof object (logo price card, red/green board) in the same first frame and add the trading date.
-- **Name the milestone, not just the move.** The best number-shock first lines add a second fact in the same sentence: a milestone ("negative for the year", "correction territory", "worst week since [event]"). That is exactly our lead block; make the scene-2 number a milestone from the sources when one exists.
-- **Story sequels and 'why' puzzles held this week, but only with real reasons.** The "on purpose" takes (3 reels) and "lost it all AGAIN" show viewers stay for a hidden cause. Our causeChain reasons fit this: frame open loop 1 as the puzzle ("The odd part: it wasn't the earnings.") and answer it with a sourced reason. Never borrow their speculative motives.
-- **Visible open loops:** a "1/5" progress bar and a blurred number that resolves kept people watching a list. Our `chapters` card is the same tool; the next build-up trial is a good fit for a multi-stock sell-off day.
+- **Build frame 0 in, don't slam it.** The one faceless motion-graphic winner (2.3x) opens on a near-black stage with only "THE BIGGEST" and assembles the rest by 1 s, and our own data agrees: reels with a near-blank frame 0 score 67 vs 46 for a full hook on frame 0 (LEARNINGS.md, n=4 vs 16). Next trial reel: A/B a "headline types in over 1 s" opening against our full-frame `open.illustration`, keeping the number on screen by 1 s.
+- **Compress the news into a shorthand number plus a date.** "23/5 Tomorrow!" and "2. Dezember?" put a rule change or a date on frame 0, and the first spoken line then unpacks it ("23 hours a day, five days a week"). Our hooks say the number but rarely the day; add the trading day or the next dated event to the on-screen hook when the story has one.
+- **A dated week ahead is a format we don't make yet.** The calendar-blocks reel (Mon-Fri, one day raised) promises a payoff date and a day-by-day map. It fits a weekend special or a Monday "what's next" reel: `timeline` or the `chapters` build-up with the day as each beat, every event sourced.
+- **Headline names the event, the reel delivers the reaction or reason.** The top two on-topic winners (31.8x, 9.3x) state an event everyone half-knows (the CEO's return, an admission under oath) and promise the reaction. That is our spine; our weak spot is scene 3, where viewers leave at 3-3.5 s (2026-11-29, 12-02, 12-05). Put the "because" in scene 3, not a second price.
+- **Verdicts without news don't travel.** The Tesla "too late / early / right now" reel did 0.02x its account and the millionaire list only 1.5x: buy-timing and get-rich framing lose to dated news here too. Stay with the sourced event; never borrow their price targets or predictions.
 
 <!-- hookmine:end -->

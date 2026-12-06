@@ -98,5 +98,194 @@
    "caption": "When to buy stocks COMMENT “TRADE” for the platform I learn all about trades. \n\n#stocknews #spacex #cryptotrading #daytrader #catalystpartner"
   }
  ],
- "analysed": []
+ "analysed": [
+  {
+   "username": "r0ck3t23",
+   "url": "https://www.instagram.com/p/DgTuAIENt9F/",
+   "views": 8261247,
+   "_multiple": 60.52,
+   "seconds": 49.0,
+   "analysis": {
+    "hook": {
+     "technique": "bold-claim",
+     "replicable_formula": "This [ordinary-looking object] [beats something huge]. It's [company]'s [product], doing [number + unit]."
+    },
+    "first_frame": "Real footage of a CEO on stage leaning over an opened server rack full of copper cabling; no text at 0 s (two-line caption appears at 0.5 s)",
+    "onscreen_hook": "This copper outruns the internet",
+    "spoken_first_line": "This is the world's fastest switch.",
+    "why_it_works": "An ordinary object paired with an absurd comparison (copper vs the whole internet) makes a gap the viewer has to close. (Built on real keynote footage of a person; for us the object would be a drawing.)"
+   }
+  },
+  {
+   "username": "josue_trade",
+   "url": "https://www.instagram.com/p/DgIySCPgRPS/",
+   "views": 4345769,
+   "_multiple": 31.84,
+   "seconds": 15.0,
+   "analysis": {
+    "hook": {
+     "technique": "story-tease",
+     "replicable_formula": "How the market reacted to [event]. (caption: [N] days ago [what happened]. Today [reversal], worth $[number].)"
+    },
+    "first_frame": "Black headline box 'Market reaction to the Nvidia CEO's return' over a candid clip of the CEO crouching, Nvidia logo tile pinned low",
+    "onscreen_hook": "Reacción del mercado al regreso del CEO de Nvidia",
+    "spoken_first_line": "One more time! One more time! One more time!",
+    "why_it_works": "A one-line headline names an event everyone already heard about and promises the reaction; the logo tile makes the subject readable at a glance. (Footage of a real person; not for us.)"
+   }
+  },
+  {
+   "username": "noticiastelemundo",
+   "url": "https://www.instagram.com/p/Dgfzy0OCd8Y/",
+   "views": 1268548,
+   "_multiple": 9.29,
+   "seconds": 51.9,
+   "analysis": {
+    "hook": {
+     "technique": "bold-claim",
+     "replicable_formula": "[Company]'s CEO admits [surprising concession] under oath. (news lower third + highlighted keyword)"
+    },
+    "first_frame": "Testimony footage of a CEO at a hearing microphone, no text at 0 s; a red rule and white news headline with a highlighted keyword wipe in by 1 s",
+    "onscreen_hook": "CEO de Nvidia declara en audiencia sobre infidelidad e IA",
+    "spoken_first_line": "Regrettably, I do believe that computers are being smuggled with our chips in it.",
+    "why_it_works": "A real admission against interest is rare and quotable; the broadcast-style lower third signals hard news. (We'd quote it as text with attribution, no footage.)"
+   }
+  },
+  {
+   "username": "networth_y",
+   "url": "https://www.instagram.com/p/DgmluJTyxrL/",
+   "views": 319461,
+   "_multiple": 2.34,
+   "seconds": 109.5,
+   "analysis": {
+    "hook": {
+     "technique": "curiosity-gap",
+     "replicable_formula": "The biggest [market moment] of the year starts [day]. It all comes down to [one dated event]. Day by day:"
+    },
+    "first_frame": "Nearly black stage, only 'THE BIGGEST' in white condensed caps top-left; by 0.5 s 3D day blocks Mon 7 - Fri 11 rise, 'MARKET WEEK' turns yellow by 1 s",
+    "onscreen_hook": "THE BIGGEST MARKET WEEK of the year starts",
+    "spoken_first_line": "The biggest market week of the year starts tomorrow, and it all comes down to Wednesday.",
+    "why_it_works": "A calendar built block by block with one raised day gives a visible map and a promised payoff date; faceless and motion-graphic, so it is the closest format to ours."
+   }
+  },
+  {
+   "username": "cryptokenzie",
+   "url": "https://www.instagram.com/p/DgGC3HUoDca/",
+   "views": 200976,
+   "_multiple": 1.47,
+   "seconds": 82.1,
+   "analysis": {
+    "hook": {
+     "technique": "list",
+     "replicable_formula": "[N] [stocks/things] that [outcome] in the next [timeframe]. Number one: [name]."
+    },
+    "first_frame": "Talking head with mic, white rounded title box 'Top 3 Stocks That'll make Millionaires (In The Next 3 Year)' and a strip of three price charts",
+    "onscreen_hook": "Top 3 Stocks That'll make Millionaires",
+    "spoken_first_line": "Here are three stocks I'm holding over the next three years because I truly believe they will make a lot of people rich.",
+    "why_it_works": "A numbered list with a big promised outcome and three charts as visual proof. (The 'millionaires' promise is advice and hype; not for us.)"
+   }
+  },
+  {
+   "username": "thekevinebra",
+   "url": "https://www.instagram.com/p/DglroXRMkgV/",
+   "views": 143938,
+   "_multiple": 1.05,
+   "seconds": 35.1,
+   "analysis": {
+    "hook": {
+     "technique": "bold-claim",
+     "replicable_formula": "Starting [day], [market rule] changes: [number]. Here's what that means for [viewer]."
+    },
+    "first_frame": "Screenshot of an NYSE trader looking up, red box 'Stock Market Goes 23/5 Tomorrow!' and an orange headline 'U.S. stock markets will begin trading 23 hours a day, 5 days a week', creator's face cut in bottom-left",
+    "onscreen_hook": "Stock Market Goes 23/5 Tomorrow!",
+    "spoken_first_line": "Starting tomorrow, the Nasdaq's going to be trading 23 hours a day, five days a week, and here's everything you need to know.",
+    "why_it_works": "A dated rule change that touches every trader, compressed into '23/5' and a date. A number shorthand on frame 0 plus 'tomorrow' gives news value and urgency that is real."
+   }
+  },
+  {
+   "username": "kashishahuja_1",
+   "url": "https://www.instagram.com/p/DgnE4N3y9Mi/",
+   "views": 129058,
+   "_multiple": 0.95,
+   "seconds": 34.7,
+   "analysis": {
+    "hook": {
+     "technique": "bold-claim",
+     "replicable_formula": "[Market] data just flipped: [indicator] rose in [both indexes]. Here's what the data shows."
+    },
+    "first_frame": "Talking head in a cap, red-on-white title 'India Stock Market Rocket Soon', an options-chain table bottom-left and a red sticker 'CE buying increased Sensex and Nifty both'",
+    "onscreen_hook": "India Stock Market Rocket Soon",
+    "spoken_first_line": "(Urdu/Hindi) Big news for anyone who trades the Indian stock market: new data shows call buying increasing at higher strikes.",
+    "why_it_works": "A data table as proof under a bold directional headline; the claim is a forecast. (Prediction framing is not our voice; the data-table-as-evidence is.)"
+   }
+  },
+  {
+   "username": "investwvinay",
+   "url": "https://www.instagram.com/p/Dgmzx-JP7K5/",
+   "views": 118123,
+   "_multiple": 0.87,
+   "seconds": 18.4,
+   "analysis": {
+    "hook": {
+     "technique": "question",
+     "replicable_formula": "[Index] [target number]? Because [policy news card]. What it could mean."
+    },
+    "first_frame": "Wide-eyed creator face, red pill 'NIFTY 29000 SOON?', yellow bar 'NIFTY RALLY TOMORROW?' and a pasted news card 'Govt considering industry demands on capital gains tax'",
+    "onscreen_hook": "NIFTY 29000 SOON?",
+    "spoken_first_line": "(Urdu/Hindi) The Nifty could see a rally: the finance minister says the government is reviewing capital-gains tax suggestions.",
+    "why_it_works": "A round target number as a question plus a real news card as the cause; the question form lets a creator hint at a move without claiming it."
+   }
+  },
+  {
+   "username": "george_investiert",
+   "url": "https://www.instagram.com/p/DgaNnHrIp0U/",
+   "views": 111820,
+   "_multiple": 0.82,
+   "seconds": 24.3,
+   "analysis": {
+    "hook": {
+     "technique": "direct-address",
+     "replicable_formula": "[Company] shareholders: [date]. Someone just [unusual trade, $number]."
+    },
+    "first_frame": "Talking head, red warning banner 'Nvidia shareholders, pay attention!!', white chip '2 December ??' and a scrolling red BREAKING ticker at the bottom",
+    "onscreen_hook": "Aktionäre von Nvidia, beachtet das!! 2. Dezember?",
+    "spoken_first_line": "You won't believe me, but listen for a second, because someone just bought $5.8 million in call options on Nvidia.",
+    "why_it_works": "Names the exact viewer (holders of one stock) and adds a date chip and a BREAKING bar; the big unusual-trade number lands in the first line."
+   }
+  },
+  {
+   "username": "jonerlichman",
+   "url": "https://www.instagram.com/p/DglimqduPXd/",
+   "views": 89001,
+   "_multiple": 0.65,
+   "seconds": 60.0,
+   "analysis": {
+    "hook": {
+     "technique": "contrarian",
+     "replicable_formula": "[Company] will [reverse recent move]: [named analyst]. [Their target number]."
+    },
+    "first_frame": "Split screen: analyst on a webcam top, purple box 'Nvidia will bounce back: analyst' over a two-host podcast set below",
+    "onscreen_hook": "Nvidia will bounce back: analyst",
+    "spoken_first_line": "Jensen, there it's a $250 dollar stock.",
+    "why_it_works": "A named expert's contrarian call after a bad stretch, attributed in the headline itself; the number arrives in line one."
+   }
+  },
+  {
+   "username": "cryptokenzie",
+   "url": "https://www.instagram.com/p/Dgn11l4oXhW/",
+   "views": 2140,
+   "_multiple": 0.02,
+   "seconds": 60.9,
+   "analysis": {
+    "hook": {
+     "technique": "list",
+     "replicable_formula": "[Company]: too late, early or right now? [One valuation number] says [verdict]."
+    },
+    "first_frame": "Talking head with mic pointing up, no text at 0 s; three coloured labels 'Too Late / Early / Right now' and a Tesla logo tile appear by 0.5 s",
+    "onscreen_hook": "Stock: When to buy",
+    "spoken_first_line": "Tesla. The easy money's gone and Cybercab is here, and with a PE ratio of 328 it's already priced in.",
+    "why_it_works": "A traffic-light scale is an instant visual verdict, but this one underperformed its account (0.02x): a buy-timing verdict with no news to anchor it did not travel."
+   }
+  }
+ ],
+ "reader": "claude (frames + transcript)"
 }
