@@ -1,0 +1,289 @@
+{
+  "id": "2026-12-07",
+  "title": "Tesla −10.4%, a record $168B lost, as SpaceX merger talks end",
+  "story": "Tesla lost about $168 billion on Monday, its biggest one-day loss ever, after it and SpaceX ended merger talks because they could not agree on a price, wiping out the deal's whole rally.",
+  "structure": "escalation -> rehook -> open loop (the deal rally, the collapse, the price gap, the door left open)",
+  "hookFamily": "number + cause (the deal died)",
+  "music": "tense",
+  "post": {
+    "caption": "Tesla stock fell 10.4% on Monday after Tesla and SpaceX ended their merger talks, a loss of about $168 billion in market value, Tesla's biggest one-day dollar drop ever by Yahoo Finance's count.\nFilings say the two companies' special committees could not agree on terms, including valuation. The drop wiped out the whole rally since talks were reported in November, while SpaceX shares slipped only about 2%. Analyst Dan Ives says a deal could still happen someday, but it is clearly off for now.\n\nGet this week's five, free every Saturday → link in bio.\n\n#tesla #tsla #spacex #elonmusk #stockmarket\n\nSources: Yahoo Finance (Dec 7), Fortune (Dec 7), Stock Titan (Dec 7), JournalArta (Dec 7), The Motley Fool (Dec 7). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.ticker",
+      "caption": [
+        {
+          "t": "−$168B",
+          "key": true
+        },
+        {
+          "t": "in one",
+          "br": true
+        },
+        {
+          "t": "day."
+        }
+      ],
+      "props": {
+        "big": "−10.4%",
+        "sub": "Tesla close, Monday Dec 7",
+        "tone": "bad",
+        "tickers": [
+          {
+            "s": "TSLA",
+            "v": "−10.4%"
+          },
+          {
+            "s": "SPCX",
+            "v": "−2%"
+          },
+          {
+            "s": "QQQ",
+            "v": "−1.6%"
+          },
+          {
+            "s": "TSLA",
+            "v": "−10.4%"
+          },
+          {
+            "s": "NVDA",
+            "v": "−6%"
+          },
+          {
+            "s": "TSLA",
+            "v": "−10.4%"
+          }
+        ]
+      },
+      "voice": "Tesla lost 10%.",
+      "seconds": 1.6
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Merger"
+        },
+        {
+          "t": "off.",
+          "key": true
+        }
+      ],
+      "source": "Tesla filing via Fortune, Dec 7 2026",
+      "props": {
+        "outlet": "Fortune",
+        "date": "Dec 7, 2026",
+        "text": "Tesla and SpaceX abandon $3.5 trillion merger talks",
+        "highlight": "abandon"
+      },
+      "voice": "The SpaceX deal failed.",
+      "seconds": 2.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Biggest"
+        },
+        {
+          "t": "one-day"
+        },
+        {
+          "t": "loss ever.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance calculation, Dec 7 2026",
+      "props": {
+        "label": "Tesla market value lost, Monday",
+        "from": 0,
+        "to": 168,
+        "prefix": "$",
+        "suffix": "B",
+        "sign": "−",
+        "tone": "bad",
+        "sub": "old record: about $164B, Nov 5",
+        "logo": "TSLA"
+      },
+      "voice": "About $168 billion gone, Tesla's biggest one-day loss ever.",
+      "seconds": 3.8
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "No"
+        },
+        {
+          "t": "deal"
+        },
+        {
+          "t": "on price.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Tesla SEC filing via Fortune, Dec 7 2026",
+      "props": {
+        "n": 1,
+        "title": "The why",
+        "stat": {
+          "value": "$3.5T",
+          "label": "the merger under talks"
+        },
+        "steps": [
+          "Committees split on valuation",
+          "Both committees dissolved"
+        ],
+        "logo": "TSLA"
+      },
+      "voice": "Because the two sides couldn't agree on price, filings say.",
+      "seconds": 3.8
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Needed"
+        },
+        {
+          "t": "$475",
+          "key": true
+        },
+        {
+          "t": "a share.",
+          "br": true
+        }
+      ],
+      "source": "Dan Ives (Yorkville) via Fortune, Yahoo Finance, Dec 7 2026",
+      "props": {
+        "label": "Deal price, per Ives",
+        "sublabel": "nearly 30% above Monday's close",
+        "oldValue": "$368",
+        "newValue": "$475+",
+        "logo": "TSLA"
+      },
+      "voice": "Analyst Dan Ives says a deal needed Tesla above $475 a share.",
+      "seconds": 3.8
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Every"
+        },
+        {
+          "t": "deal gain",
+          "key": true
+        },
+        {
+          "t": "gone.",
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 7 2026",
+      "props": {
+        "subject": "a red sports car tied to a silver rocket by a rope that has snapped, the car rolling back down a launch ramp"
+      },
+      "voice": "The drop erased every gain since talks were reported November 23.",
+      "seconds": 3.8
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Yet"
+        },
+        {
+          "t": "SpaceX"
+        },
+        {
+          "t": "barely fell.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Stock Titan close; Fortune, Dec 7 2026 (SpaceX intraday)",
+      "props": {
+        "left": {
+          "name": "Tesla",
+          "value": "−10.4%",
+          "caption": "lost the deal premium",
+          "logo": "TSLA"
+        },
+        "right": {
+          "name": "SpaceX",
+          "value": "about −2%",
+          "caption": "plans to go it alone"
+        },
+        "winner": "right"
+      },
+      "voice": "Yet SpaceX shares slipped only about 2%. Tesla took the hit.",
+      "seconds": 3.6
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Off"
+        },
+        {
+          "t": "for now.",
+          "key": true
+        }
+      ],
+      "source": "Dan Ives via Yahoo Finance, Dec 7 2026",
+      "props": {
+        "outlet": "Yahoo Finance",
+        "date": "Dec 7, 2026",
+        "text": "Ives: a deal could still happen at one point but is clearly off for now",
+        "highlight": "clearly off for now"
+      },
+      "voice": "Ives says the deal could return someday, but it's off for now.",
+      "seconds": 3.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "−10.4%"
+        },
+        {
+          "t": "meets"
+        },
+        {
+          "t": "Dec 9.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "WED",
+        "date": "Dec 9",
+        "event": "Fed rate decision",
+        "note": "Hike widely expected (Motley Fool)"
+      },
+      "voice": "After its record loss, Tesla's next test is Wednesday's Fed decision.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Tesla's $168B lost deal",
+        "items": [
+          "Tesla −10.4%, −$168B",
+          "SpaceX talks end on price",
+          "Deal needed $475+ a share",
+          "Next test: Fed, Dec 9"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
