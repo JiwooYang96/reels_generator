@@ -1,0 +1,248 @@
+{
+  "id": "chips-2026-12-07",
+  "handle": "@5beforemonday",
+  "title": "Micron −6.7%: Bernstein's 42% target cut",
+  "story": "Micron fell 6.7% after Bernstein cut its rating and slashed its target 42%, saying Chinese cloud buyers are cutting orders and memory prices will peak within a year.",
+  "structure": "what-happens-next (the cut, the reason, the split, the earnings test)",
+  "hookFamily": "number + analyst cut (the target fell 42%)",
+  "music": "tense",
+  "post": {
+    "caption": "Micron stock fell 6.7% on Monday to $678.12 after Bernstein downgraded it to Market Perform and cut its price target 42%, to $760 from $1,300.\nBernstein's Mark Li says Chinese cloud providers have been cutting orders under tighter export controls, and expects memory prices to peak within six to twelve months. Four days earlier, Goldman Sachs upgraded it to Buy. Micron reports earnings Dec 17.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #memorychips #semiconductors #chipstocks\n\nSources: The Motley Fool (Dec 7), TipRanks (Dec 7), Crypto Briefing (Dec 7), Yahoo Finance (Dec 7), Stock Titan (Dec 7). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "−6.7%",
+          "key": true
+        },
+        {
+          "t": "on one"
+        },
+        {
+          "t": "note.",
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "−6.7%",
+        "tone": "bad",
+        "ticker": "MU"
+      },
+      "voice": "Micron lost 6.7%.",
+      "seconds": 1.6
+    },
+    {
+      "type": "priceSlam",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Target"
+        },
+        {
+          "t": "cut"
+        },
+        {
+          "t": "42%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "TipRanks; Crypto Briefing, Dec 7 2026",
+      "props": {
+        "label": "Bernstein target",
+        "sublabel": "rating cut to Market Perform",
+        "oldValue": "$1,300",
+        "newValue": "$760",
+        "logo": "MU"
+      },
+      "voice": "Bernstein cut its target 42%.",
+      "seconds": 2.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "About"
+        },
+        {
+          "t": "−$67B",
+          "key": true,
+          "br": true
+        },
+        {
+          "t": "in a day."
+        }
+      ],
+      "source": "Motley Fool, Dec 7 2026 close ($931B value); our estimate",
+      "props": {
+        "label": "Micron market value lost Monday (our estimate)",
+        "to": 67,
+        "prefix": "$",
+        "sign": "−",
+        "suffix": "B",
+        "tone": "bad",
+        "sub": "shares −6.7% to $678.12",
+        "logo": "MU"
+      },
+      "voice": "That erased about 67 billion dollars of value in one day.",
+      "seconds": 3.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "China's"
+        },
+        {
+          "t": "clouds"
+        },
+        {
+          "t": "cut orders.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "TipRanks; Yahoo Finance, Dec 7 2026",
+      "props": {
+        "n": 1,
+        "title": "Why Bernstein turned",
+        "steps": [
+          "Export rules tighten",
+          "China's clouds cut orders"
+        ],
+        "stat": {
+          "value": "2-3 mo",
+          "label": "of softer memory spot prices"
+        },
+        "logo": "MU"
+      },
+      "voice": "Bernstein says Chinese cloud buyers cut orders as export rules tightened.",
+      "seconds": 3.8
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "A peak"
+        },
+        {
+          "t": "within"
+        },
+        {
+          "t": "a year.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Motley Fool; TipRanks, Dec 7 2026",
+      "props": {
+        "subject": "a small roller coaster car paused at the very top of its highest hill at dusk, the long drop ahead"
+      },
+      "voice": "It expects memory prices to peak within six to twelve months.",
+      "seconds": 3.6
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Four"
+        },
+        {
+          "t": "days,"
+        },
+        {
+          "t": "two calls.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Crypto Briefing, Dec 7 2026",
+      "props": {
+        "left": {
+          "name": "Goldman, Dec 3",
+          "value": "$1,100",
+          "caption": "upgraded to Buy",
+          "logo": "MU"
+        },
+        "right": {
+          "name": "Bernstein, Dec 7",
+          "value": "$760",
+          "caption": "cut to Market Perform",
+          "logo": "MU"
+        },
+        "winner": "none"
+      },
+      "voice": "Four days earlier, Goldman upgraded it, with an 1,100 dollar target.",
+      "seconds": 3.8
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Still"
+        },
+        {
+          "t": "+155%",
+          "key": true,
+          "br": true
+        },
+        {
+          "t": "this year."
+        }
+      ],
+      "source": "TipRanks, Dec 7 2026",
+      "props": {
+        "label": "Micron shares, year to date",
+        "to": 155,
+        "sign": "+",
+        "suffix": "%",
+        "tone": "good",
+        "sub": "28 of 29 analysts on TipRanks still rate it Buy",
+        "logo": "MU"
+      },
+      "voice": "Still, the stock is up 155% this year, per TipRanks.",
+      "seconds": 3.4
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "The test:"
+        },
+        {
+          "t": "Dec 17.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "THU",
+        "date": "Dec 17",
+        "event": "Micron earnings",
+        "note": "pricing guidance is the number to watch",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Micron's 6.7% drop faces its first test: earnings, December 17.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Micron's 42% target cut",
+        "items": [
+          "−6.7%, about $67B lost",
+          "Target $1,300 → $760",
+          "China clouds cut orders",
+          "Earnings Dec 17"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
