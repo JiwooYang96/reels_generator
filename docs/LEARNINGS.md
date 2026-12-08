@@ -1,20 +1,18 @@
 # What works on @fivebeforemonday
 
-_Updated 2026-12-08T02:36+00:00 by `scripts/reelanalyze.py` from Instagram insights. The daily task reads this before writing._
+_Updated 2026-12-08T23:47+00:00 by `scripts/reelanalyze.py` from Instagram insights. The daily task reads this before writing._
 
 ## Rules from our own data
 
-- DO MORE: first frame = blank frame 0: score 67 vs 46 for the rest, 3-s hold 34% vs 31% (n=4 vs 18, medium confidence)
-- DO MORE: kind = special: score 64 vs 48 for the rest, 3-s hold 28% vs 32% (n=3 vs 19, medium confidence)
-- DO MORE: opening = open.logo: score 63 vs 48 for the rest, 3-s hold 31% vs 32% (n=3 vs 19, medium confidence)
-- AVOID: first frame = hook on frame 0: score 46 vs 67 for the rest, 3-s hold 31% vs 34% (n=18 vs 4, medium confidence)
-- AVOID: end card = save: score 46 vs 63 for the rest, 3-s hold 33% vs 27% (n=17 vs 5, high confidence)
-- AVOID: kind = daily: score 48 vs 64 for the rest, 3-s hold 32% vs 28% (n=19 vs 3, medium confidence)
-- AVOID: hook family = contradiction: score 37 vs 52 for the rest, 3-s hold 33% vs 31% (n=3 vs 19, medium confidence)
+- DO MORE: first frame = blank frame 0: score 68 vs 46 for the rest, 3-s hold 34% vs 29% (n=4 vs 19, medium confidence)
+- DO MORE: kind = special: score 65 vs 48 for the rest, 3-s hold 28% vs 30% (n=3 vs 20, medium confidence)
+- AVOID: first frame = hook on frame 0: score 46 vs 68 for the rest, 3-s hold 29% vs 34% (n=19 vs 4, medium confidence)
+- AVOID: end card = save: score 46 vs 64 for the rest, 3-s hold 31% vs 27% (n=18 vs 5, high confidence)
+- AVOID: kind = daily: score 48 vs 65 for the rest, 3-s hold 30% vs 28% (n=20 vs 3, medium confidence)
 
 ## Notes
 
-- Hook score barely predicts 3-second hold (rho -0.08); tighten the rubric toward what held.
+- Hook score barely predicts 3-second hold (rho -0.05); tighten the rubric toward what held.
 
 ## Next experiments (A/B as trial reels, see docs/LEARNING.md)
 
@@ -26,27 +24,28 @@ _Updated 2026-12-08T02:36+00:00 by `scripts/reelanalyze.py` from Instagram insig
 
 | Grade | Reel | Views | 3-s hold | Avg watch | Shares/reach | Diagnosis |
 | --- | --- | --- | --- | --- | --- | --- |
-| B 73 | [special-2026-11-15-wayne](https://www.instagram.com/reel/DfvC3bpiEao/) | 93 | 40% | 6.1s (20%) | 1.2% | Winner: high reach and shared. |
-| B 71 | [special-2026-11-15-buffett](https://www.instagram.com/reel/Dfu-OfNFTHY/) | 128 | 45% | 7.6s (24%) | 0.0% | Watched but not shared: the payoff or the reason to send it is weak. |
+| B 74 | [special-2026-11-15-wayne](https://www.instagram.com/reel/DfvC3bpiEao/) | 93 | 40% | 6.1s (20%) | 1.2% | Winner: high reach and shared. |
+| B 72 | [special-2026-11-15-buffett](https://www.instagram.com/reel/Dfu-OfNFTHY/) | 128 | 45% | 7.6s (24%) | 0.0% | Watched but not shared: the payoff or the reason to send it is weak. |
 | B 70 | [2026-12-03](https://www.instagram.com/reel/DggQ3i1hnVe/) | 3 | 50% | 8.1s (25%) | 0.0% | Watched but not shared: the payoff or the reason to send it is weak. Held well but low reach: distribution (topic, cover, timing), not the hook. |
 | B 65 | [2026-11-16](https://www.instagram.com/reel/Df0-19MCpd4/) | 3 | 33% | 33.9s (100%) | 0.0% | Watched but not shared: the payoff or the reason to send it is weak. |
+| B 65 | [2026-11-17](https://www.instagram.com/reel/Df3L0vXj7bY/) | 4 | 100% | 5.5s (15%) | 0.0% | middle of the pack |
 | B 65 | [2026-11-27](https://www.instagram.com/reel/DgQz_aEhz_d/) | 2 | 100% | 5.9s (20%) | 0.0% | Watched but not shared: the payoff or the reason to send it is weak. Held well but low reach: distribution (topic, cover, timing), not the hook. |
-| B 64 | [2026-11-17](https://www.instagram.com/reel/Df3L0vXj7bY/) | 4 | 100% | 5.5s (15%) | 0.0% | middle of the pack |
-| B 62 | [2026-11-14b](https://www.instagram.com/reel/DfuyzhSCE0A/) | 115 | 32% | 6.9s (21%) | 0.0% | Watched but not shared: the payoff or the reason to send it is weak. |
-| B 61 | [2026-11-14](https://www.instagram.com/reel/Dfut4Y9FHOz/) | 52 | 17% | 9.6s (27%) | 0.0% | HOOK problem: only 17% stayed past 3 s. Check the first frame, the cover and line 1. Watched but not shared: the payoff or the reason to send it is weak. |
-| B 59 | [2026-11-23](https://www.instagram.com/reel/DgGg55PiUvo/) | 2 | 50% | 5.4s (18%) | 0.0% | Held well but low reach: distribution (topic, cover, timing), not the hook. |
-| B 55 | [2026-11-18](https://www.instagram.com/reel/Df5wpo8CpXc/) | 28 | 41% | 6.0s (15%) | 0.0% | middle of the pack |
-| B 55 | [2026-12-04](https://www.instagram.com/reel/Dgi1kGGtCzd/) | 25 | 10% | 5.1s (15%) | 5.3% | HOOK problem: only 10% stayed past 3 s. Check the first frame, the cover and line 1. Winner: high reach and shared. |
-| C 51 | [2026-11-19](https://www.instagram.com/reel/Df8Uoc6j2Qn/) | 51 | 22% | 5.6s (17%) | 0.0% | middle of the pack |
-| C 49 | [2026-12-02](https://www.instagram.com/reel/DgdsFGkhzWY/) | 2 | 50% | 3.5s (12%) | 0.0% | MIDDLE problem: hook held (50%) but the average viewer left at 3.5s, scene 3 (timeline, 3-7s): "Shares fell from $192 at the close to $172 after hours.". Held well but low reach: distribution (topic, cover, timing), not the hook. |
-| C 48 | [special-2026-11-16-netflix](https://www.instagram.com/reel/Dfza0XTnBBG/) | 6 | 0% | 6.5s (21%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. Watched but not shared: the payoff or the reason to send it is weak. |
-| C 45 | [2026-11-20](https://www.instagram.com/reel/Df-0gw_Ey0d/) | 10 | 25% | 3.9s (14%) | 0.0% | middle of the pack |
-| C 45 | [2026-11-29](https://www.instagram.com/reel/DgV9lc3obzU/) | 20 | 26% | 3.5s (13%) | 0.0% | MIDDLE problem: hook held (26%) but the average viewer left at 3.5s, scene 3 (grid100, 3-7s): "In August 1997, $150 million bought about 7% of Apple.". |
+| B 63 | [2026-11-14b](https://www.instagram.com/reel/DfuyzhSCE0A/) | 115 | 32% | 6.9s (21%) | 0.0% | Watched but not shared: the payoff or the reason to send it is weak. |
+| B 62 | [2026-11-14](https://www.instagram.com/reel/Dfut4Y9FHOz/) | 52 | 17% | 9.6s (27%) | 0.0% | Watched but not shared: the payoff or the reason to send it is weak. |
+| B 60 | [2026-11-23](https://www.instagram.com/reel/DgGg55PiUvo/) | 2 | 50% | 5.4s (18%) | 0.0% | Held well but low reach: distribution (topic, cover, timing), not the hook. |
+| B 57 | [2026-12-04](https://www.instagram.com/reel/Dgi1kGGtCzd/) | 25 | 10% | 5.1s (15%) | 5.3% | HOOK problem: only 10% stayed past 3 s. Check the first frame, the cover and line 1. Winner: high reach and shared. |
+| B 56 | [2026-11-18](https://www.instagram.com/reel/Df5wpo8CpXc/) | 28 | 41% | 6.0s (15%) | 0.0% | middle of the pack |
+| C 52 | [2026-11-19](https://www.instagram.com/reel/Df8Uoc6j2Qn/) | 51 | 22% | 5.6s (17%) | 0.0% | middle of the pack |
+| C 50 | [2026-12-02](https://www.instagram.com/reel/DgdsFGkhzWY/) | 2 | 50% | 3.5s (12%) | 0.0% | MIDDLE problem: hook held (50%) but the average viewer left at 3.5s, scene 3 (timeline, 3-7s): "Shares fell from $192 at the close to $172 after hours.". Held well but low reach: distribution (topic, cover, timing), not the hook. |
+| C 49 | [special-2026-11-16-netflix](https://www.instagram.com/reel/Dfza0XTnBBG/) | 6 | 0% | 6.5s (21%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. Watched but not shared: the payoff or the reason to send it is weak. |
+| C 47 | [2026-11-29](https://www.instagram.com/reel/DgV9lc3obzU/) | 20 | 26% | 3.5s (13%) | 0.0% | middle of the pack |
+| C 46 | [2026-11-20](https://www.instagram.com/reel/Df-0gw_Ey0d/) | 10 | 25% | 3.9s (14%) | 0.0% | middle of the pack |
 | C 45 | [2026-12-05](https://www.instagram.com/reel/DglagnMMlhS/) | 2 | 50% | 3.0s (9%) | 0.0% | MIDDLE problem: hook held (50%) but the average viewer left at 3.0s, scene 3 (priceSlam, 3-6s): "That's about $320 billion of value, gone in five days.". Held well but low reach: distribution (topic, cover, timing), not the hook. |
-| D 38 | [2026-12-07](https://www.instagram.com/reel/Dgqj-MABMgC/) | 12 | 17% | 3.0s (10%) | 0.0% | still settling (<48 h) HOOK problem: only 17% stayed past 3 s. Check the first frame, the cover and line 1. |
-| D 29 | [2026-11-25](https://www.instagram.com/reel/DgLqaZ6hPj9/) | 4 | 0% | 3.0s (10%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
-| D 29 | [2026-12-06](https://www.instagram.com/reel/DgoAf3mSFjn/) | 3 | 0% | 3.4s (12%) | 0.0% | still settling (<48 h) HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
+| C 41 | [2026-12-08](https://www.instagram.com/reel/DgtIwnEOSzo/) | 0 | 100% | 0.0s (0%) | - | still settling (<48 h) MIDDLE problem: hook held (100%) but the average viewer left at 0.0s, scene 1 (open.logo, 0-1s): "Microsoft rose 4%.". Held well but low reach: distribution (topic, cover, timing), not the hook. |
+| D 36 | [2026-12-07](https://www.instagram.com/reel/Dgqj-MABMgC/) | 17 | 18% | 2.6s (9%) | 0.0% | still settling (<48 h) MIDDLE problem: hook held (18%) but the average viewer left at 2.6s, scene 3 (counter, 2-6s): "About $168 billion gone, Tesla's biggest one-day loss ever.". |
+| D 30 | [2026-11-25](https://www.instagram.com/reel/DgLqaZ6hPj9/) | 4 | 0% | 3.0s (10%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
+| D 30 | [2026-12-06](https://www.instagram.com/reel/DgoAf3mSFjn/) | 3 | 0% | 3.4s (12%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
 | D 27 | [2026-12-01](https://www.instagram.com/reel/DgbHSyRBTKV/) | 3 | 0% | 2.5s (9%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
 | D 26 | [2026-11-24](https://www.instagram.com/reel/DgJFm-SFTvb/) | 5 | 0% | 2.5s (9%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
-| D 20 | [2026-11-28](https://www.instagram.com/reel/DgTY0UcBY-m/) | 2 | 0% | 1.8s (7%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
+| D 21 | [2026-11-28](https://www.instagram.com/reel/DgTY0UcBY-m/) | 2 | 0% | 1.8s (7%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
 | D 19 | [2026-11-30](https://www.instagram.com/reel/DgYiZoqJXGH/) | 2 | 0% | 1.6s (6%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
