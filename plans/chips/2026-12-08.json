@@ -1,0 +1,247 @@
+{
+  "id": "chips-2026-12-08",
+  "handle": "@5beforemonday",
+  "title": "Supermicro −10% intraday: a third man charged",
+  "story": "Supermicro briefly fell 10% after prosecutors added a third man to a $2.5 billion case over Nvidia servers smuggled to China, then recovered most of it, saying it isn't charged.",
+  "structure": "single number (the $2.5B case: who, how, the company's answer, the next date)",
+  "hookFamily": "number + cause (a third man charged)",
+  "music": "tense",
+  "post": {
+    "caption": "Supermicro stock fell as much as 10% on Tuesday after federal prosecutors added a third man to the case over $2.5 billion of Nvidia-chip servers allegedly smuggled to China.\nThe company says the accused are rogue individuals, that it blocked the buyer, Megaspeed, in early 2025, and that it is not charged. Shares closed down 3.2% at $22.34. Nvidia's delayed quarterly report is due Wednesday, Dec 9.\n\nGet this week's five, free every Saturday → link in bio.\n\n#supermicro #smci #semiconductors #exportcontrols #aiservers\n\nSources: The Motley Fool (Dec 8), The Company Chronicle (Dec 8), MarketScreener/Dow Jones (Dec 8), Crypto Briefing (Dec 8), The Register (Dec 8). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "−10%",
+          "key": true
+        },
+        {
+          "t": "at Tuesday's"
+        },
+        {
+          "t": "low.",
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "−10%",
+        "tone": "bad",
+        "ticker": "SMCI"
+      },
+      "voice": "Supermicro briefly lost 10%.",
+      "seconds": 1.6
+    },
+    {
+      "type": "stampList",
+      "hook": true,
+      "caption": [
+        {
+          "t": "A third"
+        },
+        {
+          "t": "man charged.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Register; MarketScreener (Dow Jones), Dec 8 2026",
+      "props": {
+        "windowTitle": "US export case vs ex-Supermicro staff",
+        "rows": [
+          {
+            "name": "Co-founder",
+            "value": "charged Mar",
+            "stamped": false
+          },
+          {
+            "name": "Ex-manager",
+            "value": "charged Mar",
+            "stamped": false
+          },
+          {
+            "name": "Financier",
+            "value": "new, Dec 8",
+            "stamped": true
+          }
+        ],
+        "stamp": "CHARGED",
+        "footnote": "Allegations; all are presumed innocent"
+      },
+      "voice": "Prosecutors charged a third man.",
+      "seconds": 2.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "$2.5B",
+          "key": true
+        },
+        {
+          "t": "of servers,"
+        },
+        {
+          "t": "to China.",
+          "br": true
+        }
+      ],
+      "source": "The Company Chronicle; Crypto Briefing, Dec 8 2026",
+      "props": {
+        "label": "Nvidia-chip servers allegedly diverted to China",
+        "to": 2.5,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "bad",
+        "sub": "about 13% of Supermicro's September-quarter sales",
+        "logo": "SMCI"
+      },
+      "voice": "Shares fell after prosecutors alleged $2.5 billion of Nvidia servers reached China.",
+      "seconds": 4.0
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Fake"
+        },
+        {
+          "t": "labels,"
+        },
+        {
+          "t": "front firms.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Crypto Briefing; The Register, Dec 8 2026",
+      "props": {
+        "n": 1,
+        "title": "How prosecutors say it worked",
+        "steps": [
+          "Servers sold to a middleman",
+          "Labels altered, fronts used",
+          "Shipped on to China"
+        ],
+        "stat": {
+          "value": "2024",
+          "label": "sales began, per prosecutors"
+        },
+        "logo": "SMCI"
+      },
+      "voice": "Prosecutors say altered labels and front companies hid the real buyers.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "2 of 3:",
+          "key": true
+        },
+        {
+          "t": "ex-staff.",
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 8 2026",
+      "props": {
+        "subject": "a ring of brass keys left hanging in the half-open steel door of a dark warehouse at night, wooden crates stacked inside"
+      },
+      "voice": "Two of the three accused once worked at Supermicro, including a co-founder.",
+      "seconds": 3.8
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Closed"
+        },
+        {
+          "t": "−3.2%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 8 2026 close",
+      "props": {
+        "label": "SMCI, Tuesday",
+        "sublabel": "closed at $22.34",
+        "oldValue": "−10% low",
+        "newValue": "−3.2% close",
+        "logo": "SMCI"
+      },
+      "voice": "Still, Supermicro says it isn't charged, and shares closed down just 3.2%.",
+      "seconds": 3.8
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "−56%",
+          "key": true
+        },
+        {
+          "t": "from its"
+        },
+        {
+          "t": "June peak.",
+          "br": true
+        }
+      ],
+      "source": "The Company Chronicle; Motley Fool, Dec 8 2026",
+      "props": {
+        "label": "Supermicro shares vs their June 2 peak close",
+        "to": 56,
+        "sign": "−",
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "52-week low: $19.48",
+        "logo": "SMCI"
+      },
+      "voice": "The stock now sits 56% below its June peak.",
+      "seconds": 3.2
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next:"
+        },
+        {
+          "t": "Dec 9.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "WED",
+        "date": "Dec 9",
+        "event": "Nvidia's delayed quarterly report",
+        "note": "it re-checks controlled shipments, per filings",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Supermicro's 10% scare from Tuesday meets Nvidia's delayed report, December 9.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Supermicro's $2.5B case",
+        "items": [
+          "−10% low, −3.2% close",
+          "$2.5B of servers alleged",
+          "3rd man charged Dec 8",
+          "Next: Nvidia, Dec 9"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
