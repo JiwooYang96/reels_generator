@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-08",
+  "title": "Microsoft +4%, about $136B added, as it asks Congress for AI limits",
+  "story": "Microsoft added about $136 billion on Tuesday as software stocks bounced, the same day it asked Congress for power to halt dangerous AI, yet it still sits 15% under its high.",
+  "structure": "what-happens-next (the bounce, the why, the ask, the gap, the Fed test)",
+  "hookFamily": "versus flip (+$136B vs asking for limits)",
+  "music": "lift",
+  "post": {
+    "caption": "Microsoft stock rose 4% on Tuesday to $476.88, adding about $136 billion of market value, as software stocks led a tech rebound after two days of selling.\nThe same day, Microsoft president Brad Smith urged Congress to pass an AI safety law in the first half of 2027, including power to halt dangerous AI models. Tigress Financial also raised its price target to $710. Shares are still about 15% below their 52-week high of $559.15.\n\nGet this week's five, free every Saturday → link in bio.\n\n#microsoft #msft #techstocks #aisafety #stockmarket\n\nSources: The Motley Fool (Dec 8), Yahoo Finance (Dec 8), JKN (Dec 8), GuruFocus (Dec 8), Vista Partners (Dec 8). Market value added is our estimate from GuruFocus's share count. Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "+$136B",
+          "key": true
+        },
+        {
+          "t": "in one",
+          "br": true
+        },
+        {
+          "t": "day."
+        }
+      ],
+      "props": {
+        "big": "+4%",
+        "sub": "Microsoft close, $476.88, Dec 8",
+        "tone": "good",
+        "ticker": "MSFT"
+      },
+      "voice": "Microsoft added $136 billion.",
+      "seconds": 1.6
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Then:"
+        },
+        {
+          "t": "AI"
+        },
+        {
+          "t": "brakes.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 8 2026",
+      "props": {
+        "outlet": "Yahoo Finance",
+        "date": "Dec 8, 2026",
+        "text": "Microsoft urges Congress to pass a bipartisan AI safety law",
+        "highlight": "AI safety law"
+      },
+      "voice": "It asked: stop dangerous AI.",
+      "seconds": 2.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "8x",
+          "key": true
+        },
+        {
+          "t": "the"
+        },
+        {
+          "t": "S&P 500.",
+          "br": true
+        }
+      ],
+      "source": "JKN; Vista Partners, Dec 8 2026",
+      "props": {
+        "label": "Microsoft close, Tuesday",
+        "sublabel": "+3.99% vs S&P 500 +0.48%",
+        "oldValue": "$458.57",
+        "newValue": "$476.88",
+        "logo": "MSFT"
+      },
+      "voice": "Shares jumped 4%, eight times the S&P 500's gain.",
+      "seconds": 3.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Software"
+        },
+        {
+          "t": "bounced.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; Motley Fool, Dec 8 2026",
+      "props": {
+        "n": 1,
+        "title": "The why",
+        "stat": {
+          "value": "2 days",
+          "label": "of tech selling before Tuesday"
+        },
+        "steps": [
+          "Software stocks led the rally",
+          "Microsoft led big tech up"
+        ],
+        "logo": "MSFT"
+      },
+      "voice": "It rose as software stocks bounced after two days of selling.",
+      "seconds": 3.8
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Halt"
+        },
+        {
+          "t": "unsafe",
+          "key": true
+        },
+        {
+          "t": "AI.",
+          "br": true
+        }
+      ],
+      "source": "JKN; Yahoo Finance, Dec 8 2026",
+      "props": {
+        "subject": "a large polished brass emergency brake lever on the side of a gleaming steam locomotive in a sunlit rail yard"
+      },
+      "voice": "Brad Smith wants regulators able to halt dangerous AI releases.",
+      "seconds": 3.8
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Law"
+        },
+        {
+          "t": "by"
+        },
+        {
+          "t": "mid-2027.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "JKN; Yahoo Finance, Dec 8 2026",
+      "props": {
+        "n": 2,
+        "title": "The ask",
+        "stat": {
+          "value": "Mid-2027",
+          "label": "when Microsoft wants the law"
+        },
+        "steps": [
+          "Halt unsafe AI releases",
+          "Curb AI that breaks encryption"
+        ],
+        "logo": "MSFT"
+      },
+      "voice": "He wants that law by mid-2027, covering AI that breaks encryption.",
+      "seconds": 3.9
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Still"
+        },
+        {
+          "t": "−15%",
+          "key": true
+        },
+        {
+          "t": "from",
+          "br": true
+        },
+        {
+          "t": "its high."
+        }
+      ],
+      "source": "JKN, Dec 8 2026",
+      "props": {
+        "label": "Below the 52-week high of $559.15",
+        "from": 0,
+        "to": 14.7,
+        "decimals": 1,
+        "suffix": "%",
+        "sign": "−",
+        "tone": "bad",
+        "sub": "Tuesday close: $476.88",
+        "logo": "MSFT"
+      },
+      "voice": "Still, shares sit nearly 15% under their 52-week high.",
+      "seconds": 3.4
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "+$136B"
+        },
+        {
+          "t": "meets"
+        },
+        {
+          "t": "Dec 9.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "WED",
+        "date": "Dec 9",
+        "event": "Fed rate decision",
+        "note": "Hike widely expected (Vista Partners)"
+      },
+      "voice": "The $136 billion rebound's first test: the Fed, on Wednesday.",
+      "seconds": 3.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Microsoft's $136B rebound",
+        "items": [
+          "MSFT +4% to $476.88",
+          "Software led the bounce",
+          "Asked Congress for AI law",
+          "Still 15% under its high"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
