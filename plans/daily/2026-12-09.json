@@ -1,0 +1,279 @@
+{
+  "id": "2026-12-09",
+  "title": "Adobe −7% after hours: record quarter, 2027 forecast ~$1B short",
+  "story": "Adobe posted a record quarter, but forecast 2027 sales near $28 billion, about $1 billion below what Wall Street expected, so shares fell 7% after hours.",
+  "structure": "myth vs fact (a record quarter vs the forecast that sank it)",
+  "hookFamily": "belief break (record quarter, stock still fell)",
+  "music": "tense",
+  "post": {
+    "caption": "Adobe stock fell about 7% after hours on Wednesday, to $194, even though its fiscal fourth quarter set a record: revenue of $6.87 billion beat Wall Street's forecast.\nThe reason: Adobe expects 2027 sales of $27.9 to $28.1 billion, below the roughly $29 billion analysts expected. That is about 5% growth, after 12% this year, as investors worry AI tools will cut demand for its software. Shares had already fallen 5.7% in Wednesday's session and are down nearly 40% this year.\n\nThe full why, with charts, lands Sunday for members → link in bio.\n\n#adobe #adbe #adobestock #earnings #techstocks\n\nSources: Yahoo Finance / Investing.com (Dec 9), Yahoo Finance (Dec 9), Trefis (Dec 9). Growth rate is our math from Adobe's figures. After-hours prices can change by the open. Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Record"
+        },
+        {
+          "t": "quarter."
+        },
+        {
+          "t": "−7%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a polished gold trophy cup standing on a sheet of thin ice that is cracking apart over dark water",
+        "big": "−7%",
+        "sub": "Adobe after hours, $194, Dec 9",
+        "tone": "bad",
+        "ticker": "ADBE"
+      },
+      "voice": "Adobe lost 7%.",
+      "seconds": 1.6
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "A"
+        },
+        {
+          "t": "record",
+          "key": true
+        },
+        {
+          "t": "wasn't",
+          "br": true
+        },
+        {
+          "t": "enough."
+        }
+      ],
+      "source": "Yahoo Finance, Dec 9 2026",
+      "props": {
+        "outlet": "Yahoo Finance",
+        "date": "Dec 9, 2026",
+        "text": "Adobe shares fall after Q4 beat as FY27 outlook disappoints",
+        "highlight": "FY27 outlook disappoints"
+      },
+      "voice": "Record sales didn't stop it.",
+      "seconds": 2.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Record"
+        },
+        {
+          "t": "sales.",
+          "key": true
+        }
+      ],
+      "source": "Yahoo Finance (Investing.com), Dec 9 2026",
+      "props": {
+        "label": "Q4 revenue, a record, beat the $6.83B forecast",
+        "from": 0,
+        "to": 6.87,
+        "decimals": 2,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "good",
+        "sub": "Fiscal fourth quarter, reported Dec 9",
+        "logo": "ADBE"
+      },
+      "voice": "Quarterly sales hit a record $6.87 billion, beating Wall Street's forecast.",
+      "seconds": 3.9
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "The"
+        },
+        {
+          "t": "2027",
+          "key": true
+        },
+        {
+          "t": "forecast.",
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance (Investing.com), Dec 9 2026",
+      "props": {
+        "n": 1,
+        "title": "The why",
+        "stat": {
+          "value": "$28B",
+          "label": "2027 sales forecast, midpoint"
+        },
+        "steps": [
+          "Forecast came in light",
+          "Shares fell 7% after hours"
+        ],
+        "logo": "ADBE"
+      },
+      "voice": "Shares fell after Adobe forecast 2027 sales near $28 billion, below estimates.",
+      "seconds": 3.4
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "About"
+        },
+        {
+          "t": "$1B",
+          "key": true
+        },
+        {
+          "t": "short.",
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 9 2026",
+      "props": {
+        "left": {
+          "name": "Wall Street expected",
+          "value": "$29.05B",
+          "caption": "2027 sales, consensus"
+        },
+        "right": {
+          "name": "Adobe forecast",
+          "value": "$28.0B",
+          "caption": "midpoint of $27.9-28.1B",
+          "logo": "ADBE"
+        },
+        "winner": "left"
+      },
+      "voice": "Analysts expected $29 billion, about $1 billion more than Adobe's forecast.",
+      "seconds": 3.9
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Growth"
+        },
+        {
+          "t": "halves.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Adobe via Yahoo Finance, Dec 9 2026; our math",
+      "props": {
+        "label": "2027 sales growth implied by the forecast",
+        "from": 12,
+        "to": 5,
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "vs 12% in fiscal 2026 ($26.64B)",
+        "logo": "ADBE"
+      },
+      "voice": "That means growth of about 5%, less than half this year's.",
+      "seconds": 3.4
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "The"
+        },
+        {
+          "t": "AI",
+          "key": true
+        },
+        {
+          "t": "worry.",
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 9 2026",
+      "props": {
+        "subject": "a sleek robotic arm holding a paintbrush beside an empty wooden artist's easel and a jar of old paintbrushes"
+      },
+      "voice": "Investors fear AI tools will cut demand for Adobe's design software.",
+      "seconds": 3.6
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Still,"
+        },
+        {
+          "t": "profit",
+          "key": true
+        },
+        {
+          "t": "beats.",
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance (Investing.com), Dec 9 2026",
+      "props": {
+        "left": {
+          "name": "Wall Street expected",
+          "value": "$27.60",
+          "caption": "2027 profit per share"
+        },
+        "right": {
+          "name": "Adobe forecast",
+          "value": "$28.10",
+          "caption": "midpoint of $28.00-28.20",
+          "logo": "ADBE"
+        },
+        "winner": "right"
+      },
+      "voice": "Still, Adobe's 2027 profit forecast beat Wall Street's estimate.",
+      "seconds": 3.4
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "−7%"
+        },
+        {
+          "t": "meets"
+        },
+        {
+          "t": "Thursday.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "THU",
+        "date": "Dec 10",
+        "event": "First full session after results",
+        "note": "New CEO Anil Chakravarthy's first report"
+      },
+      "voice": "Thursday's open is the first real test of that 7% drop.",
+      "seconds": 3.4
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Adobe's record that sank",
+        "items": [
+          "Record $6.87B quarter",
+          "2027 forecast: ~$28B",
+          "Wall St wanted ~$29B",
+          "Shares −7% after hours"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
