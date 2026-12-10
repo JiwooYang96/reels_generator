@@ -1,0 +1,255 @@
+{
+  "id": "test-pace-informative-micron",
+  "handle": "@5beforemonday",
+  "title": "Micron +11%: the buyback limit ends",
+  "story": "Micron jumped 11%, about $85 billion, the day its two-year CHIPS Act limit on buybacks ended, freeing a $35 billion buyback, though memory prices just dipped and earnings come December 17.",
+  "structure": "timeline (the two-year clock: grant, buyback plan, unlock day, earnings)",
+  "hookFamily": "number + deadline (banned from buybacks until today)",
+  "music": "lift",
+  "scenes": [
+    {
+      "type": "open.ticker",
+      "caption": [
+        {
+          "t": "+11%",
+          "key": true
+        },
+        {
+          "t": "in one"
+        },
+        {
+          "t": "day.",
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "+11%",
+        "sub": "Micron (MU), Dec 9 close",
+        "tone": "good",
+        "tickers": [
+          {
+            "s": "MU",
+            "v": "+11.1%"
+          },
+          {
+            "s": "NVDA",
+            "v": "+2.3%"
+          },
+          {
+            "s": "AVGO",
+            "v": "+1.7%"
+          }
+        ]
+      },
+      "voice": "Micron jumped 11%, no longer banned from buybacks.",
+      "seconds": 3.6
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Buyback"
+        },
+        {
+          "t": "ban: over.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 9 2026",
+      "props": {
+        "outlet": "Yahoo Finance",
+        "date": "Dec 9, 2026",
+        "text": "Micron shares jump 10% as CHIPS Act ban on share buybacks expires",
+        "highlight": "ban on share buybacks expires"
+      },
+      "voice": "Yahoo Finance reports the limit came with government chip money, and expired Wednesday.",
+      "seconds": 4.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "+$85B",
+          "key": true
+        },
+        {
+          "t": "in a"
+        },
+        {
+          "t": "day.",
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 9 2026 close",
+      "props": {
+        "label": "Micron market value added Wednesday",
+        "to": 85,
+        "prefix": "$",
+        "suffix": "B",
+        "sign": "+",
+        "tone": "good",
+        "sub": "our estimate from its $852B value; closed at $739.08",
+        "logo": "MU"
+      },
+      "voice": "That added about $85 billion in one day, roughly a tenth of Micron's value.",
+      "seconds": 5.0
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "A two-year"
+        },
+        {
+          "t": "limit ended.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; Briefs Finance, Dec 2026",
+      "props": {
+        "items": [
+          {
+            "label": "2024",
+            "value": "$6.2B grant"
+          },
+          {
+            "label": "OCT",
+            "value": "$35B plan"
+          },
+          {
+            "label": "DEC 9",
+            "value": "limit ends"
+          }
+        ],
+        "note": "CHIPS Act money barred big buybacks for two years",
+        "noteHighlight": "two years"
+      },
+      "voice": "Because its $6.2 billion CHIPS Act grant from 2024 barred big buybacks for two years.",
+      "seconds": 6.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "$35B",
+          "key": true
+        },
+        {
+          "t": "buyback,"
+        },
+        {
+          "t": "unlocked.",
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 9 2026; Briefs Finance, Dec 7",
+      "props": {
+        "label": "Buyback authorization Micron can now use",
+        "to": 35,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "gold",
+        "sub": "about 4% of Micron's market value (our math)",
+        "logo": "MU"
+      },
+      "voice": "That frees a $35 billion buyback plan, about 4% of the company, approved in October.",
+      "seconds": 5.4
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "100%",
+          "key": true
+        },
+        {
+          "t": "of excess"
+        },
+        {
+          "t": "cash back.",
+          "br": true
+        }
+      ],
+      "source": "Briefs Finance, Dec 7 2026 (CFO Mark Murphy)",
+      "props": {
+        "subject": "an open iron padlock and a loose heavy chain lying beside a tall stack of gold coins on an old wooden table"
+      },
+      "voice": "Its finance chief says Micron will now return all of its excess cash to shareholders.",
+      "seconds": 5.0
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Flash memory"
+        },
+        {
+          "t": "prices dipped.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "DRAMeXchange via Yahoo Finance, Dec 9 2026",
+      "props": {
+        "n": 1,
+        "title": "The catch",
+        "steps": [
+          "NAND contract prices fell",
+          "First drop in 23 months",
+          "Analysts: peak may be near"
+        ],
+        "stat": {
+          "value": "−8%",
+          "label": "NAND contract price, November"
+        },
+        "logo": "MU"
+      },
+      "voice": "Still, a key flash memory price fell 8% in November, a first in 23 months.",
+      "seconds": 5.2
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "The test:"
+        },
+        {
+          "t": "Dec 17.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "THU",
+        "date": "Dec 17",
+        "event": "Micron earnings",
+        "note": "shares still 41% under their $1,255 high",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "The 11% jump faces its first real test at earnings on December 17.",
+      "seconds": 4.6
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Micron's buyback unlock",
+        "items": [
+          "+11%, about +$85B",
+          "2-yr CHIPS limit ended",
+          "$35B buyback unlocked",
+          "Next: earnings Dec 17"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "test only. Sources: test. Get this week's five -> link in bio. Not investment advice."
+  }
+}
