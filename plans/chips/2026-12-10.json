@@ -1,0 +1,276 @@
+{
+  "id": "chips-2026-12-10",
+  "handle": "@5beforemonday",
+  "title": "Nvidia -5.5%: the export fine warning",
+  "story": "Nvidia fell 5.5% to $125.57, near its 52-week low, after its late quarterly filing warned that export fines over Taiwan chip shipments are possible and could be material, with no estimate yet.",
+  "structure": "versus (filing night +2.9% vs Thursday close -5.5%; the warning, the size of fines, the unknown)",
+  "hookFamily": "number + unknown (a fine it can't size yet)",
+  "music": "tense",
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "−5.5%",
+          "key": true
+        },
+        {
+          "t": "on a fine"
+        },
+        {
+          "t": "warning.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a heavy wooden gavel resting on a tall stack of gold coins beside a small toy cargo ship on a dark wooden desk",
+        "big": "−5.5%",
+        "sub": "Nvidia (NVDA), Dec 10 close",
+        "tone": "bad",
+        "ticker": "NVDA"
+      },
+      "voice": "Nvidia lost 5.5% on a fine warning.",
+      "seconds": 3.6
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "The bill:"
+        },
+        {
+          "t": "unknown.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Tom's Hardware, Dec 10 2026",
+      "props": {
+        "outlet": "Tom's Hardware",
+        "date": "Dec 10, 2026",
+        "text": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
+        "highlight": "export control fines"
+      },
+      "voice": "Even Nvidia can't size it.",
+      "seconds": 2.6
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "$125.57,"
+        },
+        {
+          "t": "near a 1-year low.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 10 2026 close",
+      "props": {
+        "label": "Nvidia, Dec 10 close",
+        "sublabel": "52-week low: $124.50",
+        "oldValue": "$132.82",
+        "newValue": "$125.57",
+        "logo": "NVDA"
+      },
+      "voice": "Shares closed at $125.57, just about a dollar above their 52-week low.",
+      "seconds": 5.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "A late filing,"
+        },
+        {
+          "t": "a fine warning.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Tom's Hardware; Nacionale News, Dec 9-10 2026 (Nvidia 10-Q)",
+      "props": {
+        "n": 1,
+        "title": "The why",
+        "steps": [
+          "Late report filed Wednesday",
+          "Fines \"reasonably possible\"",
+          "Shares slide 5.5%"
+        ],
+        "stat": {
+          "value": "5 days",
+          "label": "past the SEC deadline"
+        },
+        "logo": "NVDA"
+      },
+      "voice": "Because its quarterly report, five days late, says export fines are reasonably possible.",
+      "seconds": 5.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "$69.3B"
+        },
+        {
+          "t": "of Taiwan sales.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Nacionale News, Dec 9 2026 (Nvidia 10-Q)",
+      "props": {
+        "label": "Nvidia revenue from Taiwan, 9 months to Oct 25",
+        "to": 69.3,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "gold",
+        "sub": "more than double a year earlier; one customer under review",
+        "logo": "NVDA"
+      },
+      "voice": "Nvidia sold $69.3 billion in Taiwan in nine months; one buyer is under review.",
+      "seconds": 6.6
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Top chips need"
+        },
+        {
+          "t": "US permission.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Tom's Hardware, Dec 10 2026 (Nvidia 10-Q)",
+      "props": {
+        "outlet": "Nvidia 10-Q, via Tom's Hardware",
+        "date": "Dec 10, 2026",
+        "text": "\"We will self-report and could be subject to fines and penalties\"",
+        "highlight": "self-report"
+      },
+      "voice": "Top chips need US permission to ship; Nvidia will self-report any violations.",
+      "seconds": 6.4
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Fines up to"
+        },
+        {
+          "t": "2x the shipment.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Nacionale News, Dec 9 2026 (BIS penalty rules)",
+      "props": {
+        "label": "Applied Materials export fine, Feb 2026",
+        "to": 252,
+        "prefix": "$",
+        "suffix": "M",
+        "tone": "bad",
+        "sub": "twice the ~$126M of gear it shipped, the legal maximum"
+      },
+      "voice": "Such fines run up to twice a shipment; Applied Materials paid $252 million.",
+      "seconds": 6.4
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Down almost"
+        },
+        {
+          "t": "50% since Oct.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 10 2026",
+      "props": {
+        "subject": "a small paper boat tilting on rough grey waves under heavy dark rain clouds"
+      },
+      "voice": "Nvidia is now down almost 50% since early October, the Motley Fool notes.",
+      "seconds": 5.6
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Up first,"
+        },
+        {
+          "t": "then down.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Nacionale News, Dec 9 2026; The Motley Fool, Dec 10 2026",
+      "props": {
+        "left": {
+          "name": "Wed night",
+          "value": "+2.9%",
+          "caption": "after hours, filing out",
+          "logo": "NVDA"
+        },
+        "right": {
+          "name": "Thu close",
+          "value": "−5.5%",
+          "caption": "after the fine warning",
+          "logo": "NVDA"
+        },
+        "winner": "none"
+      },
+      "voice": "Yet shares first rose 2.9% after hours Wednesday, when the late filing finally arrived.",
+      "seconds": 5.8
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next test:"
+        },
+        {
+          "t": "late February.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "FEB",
+        "date": "Late Feb",
+        "event": "Nvidia's next earnings",
+        "note": "fine size: no estimate yet (last year: Feb 25)",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Nvidia can't estimate the fine yet; its next earnings come in late February.",
+      "seconds": 5.6
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Nvidia's fine warning",
+        "items": [
+          "−5.5%, near 52-wk low",
+          "Fines \"could be material\"",
+          "Up to 2x shipment value",
+          "Next: earnings late Feb"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Nvidia stock fell 5.5% Thursday to $125.57, about a dollar above its 52-week low, after its late quarterly report warned of possible export-control fines, on a day the S&P 500 fell 2.9%.\nThe 10-Q, filed five days late, says Nvidia is reviewing Taiwan deliveries of controlled chips to one customer, will self-report any violations, and that fines are \"reasonably possible and could be material.\" It can't yet estimate the amount. Shares had first risen 2.9% after hours Wednesday. Next earnings are due in late February.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvidia #nvda #semiconductors #exportcontrols #chipstocks\n\nSources: The Motley Fool (Dec 10), Tom's Hardware (Dec 10), Nacionale News (Dec 9), Investing.com (Dec 10). Not investment advice."
+  }
+}
