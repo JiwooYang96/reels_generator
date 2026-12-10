@@ -1,0 +1,212 @@
+{
+  "id": "2026-12-10",
+  "title": "Apple −3.1%: under $5 trillion on sticky inflation",
+  "story": "Apple fell 3.1% and slipped below a $5 trillion value as inflation stuck at 3.7% a day after the Fed's rate hike, dragging nearly every stock in the market down.",
+  "structure": "escalation -> rehook -> open loop (Apple, the cause, the whole market, the Fed test)",
+  "hookFamily": "number + cause (inflation cost Apple $100B)",
+  "music": "tense",
+  "post": {
+    "caption": "Apple stock fell 3.1% on Thursday to $341.30, slipping below a $5 trillion market value and losing more than $100 billion in a day.\nThe cause wasn't Apple news: November inflation stayed at 3.7%, one day after the Fed raised rates to 4.00-4.25% and signaled more hikes in 2027. Higher rates make future profits worth less today, so the biggest stocks fell hardest, and nearly 95% of S&P 500 stocks fell with them. Next test: the Fed's January 27 decision.\n\nGet this week's five, free every Saturday → link in bio.\n\n#apple #aapl #applestock #inflation #stockmarket\n\nSources: AppleInsider (Dec 10), Yahoo Finance live coverage (Dec 10), AP via Yahoo Finance (Dec 10), FinanceFeeds (Dec 10), Reuters via BusinessDay (Dec 10), Thrive in Markets FOMC calendar. Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "Inflation"
+        },
+        {
+          "t": "cost Apple"
+        },
+        {
+          "t": "$100B+.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "ticker": "AAPL",
+        "big": "−$100B+",
+        "sub": "Apple (AAPL), Dec 10 close, $341.30",
+        "tone": "bad"
+      },
+      "voice": "Apple lost over $100 billion as inflation stuck.",
+      "seconds": 3.2
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Below"
+        },
+        {
+          "t": "$5 trillion.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "AppleInsider, Dec 10 2026",
+      "props": {
+        "label": "Apple's market value",
+        "sublabel": "first reached $5T in July 2026",
+        "oldValue": "$5T+",
+        "newValue": "< $5T",
+        "logo": "AAPL"
+      },
+      "voice": "Shares fell 3.1%, pushing Apple below the $5 trillion value it first hit in July.",
+      "seconds": 6.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Inflation"
+        },
+        {
+          "t": "stuck at 3.7%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 10 2026",
+      "props": {
+        "n": 1,
+        "title": "The why",
+        "steps": [
+          "Inflation didn't cool",
+          "More Fed hikes in view",
+          "Stocks priced lower"
+        ],
+        "stat": {
+          "value": "3.7%",
+          "label": "November inflation, year over year"
+        },
+        "logo": "AAPL"
+      },
+      "voice": "Because November inflation stayed at 3.7%, no better than the month before.",
+      "seconds": 5.4
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "A rate hike"
+        },
+        {
+          "t": "the day before.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "FinanceFeeds, Dec 10 2026",
+      "props": {
+        "label": "Fed rate, top of its range",
+        "sublabel": "raised Wednesday, Dec 9; more hikes signaled for 2027",
+        "oldValue": "4.00%",
+        "newValue": "4.25%"
+      },
+      "voice": "That came one day after the Fed raised rates to 4.25%, up from 4%.",
+      "seconds": 6.2
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Higher rates,"
+        },
+        {
+          "t": "smaller future.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "an old brass balance scale with a tall stack of gold coins on one pan, slowly lifted as a heavy black iron weight drops onto the other pan"
+      },
+      "voice": "Higher rates make the future profits big tech is priced on worth less today.",
+      "seconds": 6.0
+    },
+    {
+      "type": "lineMove",
+      "caption": [
+        {
+          "t": "S&P 500:"
+        },
+        {
+          "t": "9.9% off its high.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "AP via Yahoo Finance, Dec 10 2026",
+      "props": {
+        "title": "S&P 500 vs its record high",
+        "startLabel": "Record high",
+        "direction": "down",
+        "badge": "−9.9%"
+      },
+      "voice": "So the selloff spread: the S&P 500 closed 9.9% below its record high.",
+      "seconds": 5.8
+    },
+    {
+      "type": "grid100",
+      "caption": [
+        {
+          "t": "Not just Apple:"
+        },
+        {
+          "t": "95% fell.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "AP via Yahoo Finance; Reuters, Dec 10 2026",
+      "props": {
+        "highlight": 95,
+        "label": "nearly 95% of S&P 500 stocks fell",
+        "sub": "Reuters: no Apple-specific reason given",
+        "tone": "bad"
+      },
+      "voice": "Still, no Apple news caused this: nearly 95% of S&P 500 stocks fell too.",
+      "seconds": 6.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next test:"
+        },
+        {
+          "t": "Jan 27.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "WED",
+        "date": "Jan 27",
+        "event": "Fed rate decision",
+        "note": "Traders added bets on a January hike"
+      },
+      "voice": "The next test for Apple's $5 trillion mark comes from the Fed on January 27.",
+      "seconds": 5.6
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Why Apple lost $100B+",
+        "items": [
+          "−3.1%, under $5T",
+          "Inflation stuck at 3.7%",
+          "Fed hiked to 4.25%",
+          "Next: Fed, Jan 27"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
