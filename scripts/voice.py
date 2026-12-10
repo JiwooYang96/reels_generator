@@ -24,7 +24,7 @@ from pathlib import Path
 
 ENGINE = os.environ.get("VOICE_ENGINE", "kokoro").lower()
 VOICE_NAME = os.environ.get("VOICE_NAME", "af_heart")
-VOICE_SPEED = float(os.environ.get("VOICE_SPEED", "1.38"))  # brisk: short-form pace, still clear (1.28 until Nov 20; the user asked for quicker)
+VOICE_SPEED = float(os.environ.get("VOICE_SPEED", "1.1"))  # calm newsreader pace (Dec 10: the user found 1.38 too fast; informative over quick)
 VOICE_INSTRUCT = os.environ.get("VOICE_INSTRUCT", "male, british accent, middle-aged, calm, news presenter")
 
 
@@ -124,11 +124,12 @@ def duration(path):
     return round(float(out.stdout.strip()), 3)
 
 
-# Scene caps (each scene lasts its line + 0.25 s): the opening shot is a 1.6 s punch, the hook's stake shot (scene 2,
-# "hook": true) 2 s, every other story beat 4.2 s (room for a whole cause-and-effect sentence, Nov 24).
-# A clip that runs over is sped up (ffmpeg atempo, pitch kept) by at most MAX_TEMPO; past that the gate in
-# reelscore.py refuses the reel so the line gets rewritten shorter.
-OPEN_CAP, STAKE_CAP, BEAT_CAP, MAX_TEMPO = 1.3, 1.7, 3.9, 1.18
+# Scene caps (each scene lasts its line + a 0.6 s pause to read the screen): the opening line 3.8 s, the optional
+# second hook shot (scene 2, "hook": true) 4 s, every other story beat 6.6 s (Dec 10: the user found the reels too
+# fast; room for a full explanation, one idea per scene). Clip caps below are those minus the pause.
+# A clip that runs over is sped up (ffmpeg atempo, pitch kept) by at most MAX_TEMPO (kept small: speeding up is what
+# made reels feel rushed); past that the gate in reelscore.py refuses the reel so the line gets rewritten shorter.
+OPEN_CAP, STAKE_CAP, BEAT_CAP, MAX_TEMPO = 3.2, 3.4, 6.0, 1.08
 
 
 def louder(path):

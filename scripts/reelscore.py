@@ -15,11 +15,11 @@ SCRIPT (0-100): STORY FIRST (Nov 24: the user found reels "meaningless": a run o
   10  the why, early     one of the first 3 scenes after the hook gives the cause (because / after / as / why ...)
   10  numbers explained  80% of narrated numbers come with what they mean (vs, since, record, from, of, under...)
    5  one real turn      somewhere after the hook a line opens with a turn (But / Yet / Still...) or a chapters card
-  15  pace               every scene within its cap (first shot 1.6 s, stake 2.0 s, beats 4.2 s)
+  15  pace               every scene within its cap (opening 3.8 s, second hook shot 4.0 s, beats 6.6 s)
    5  no filler          no beat opens with "And then", "Also", "Therefore", "The strangest part", "But the twist"
   10  payoff loop        the last story scene echoes the hook's number or subject
    5  numbers            at least half of the story scenes show a number (not every one: explanation beats need room)
-   5  length             24-36 s (narrated)
+   5  length             38-60 s (narrated; slower and more informative since Dec 10)
    5  one ask            the only CTA is the end card (no "follow", "comment", "link" earlier)
 """
 import json
@@ -30,9 +30,12 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / ".claude/skills/ig-reel"))
 from hookscore import run  # noqa: E402
 
-OPEN_MAX = 1.6   # first shot: winners cut to a new visual by ~0.5-1.5 s (HOOKS.md); one still for 2.5+ s bores
-STAKE_MAX = 2.0  # the hook's second shot (scene 2 with "hook": true)
-BEAT_MAX = 4.2   # every other story beat: room for a whole cause-and-effect sentence (12 words), one idea per scene
+# Dec 10: the user found the reels too fast ("hooking is important but prioritize being informative"). The hook is
+# one clear sentence with the number (max 8 words); every beat gets a full explanation and a pause to read the screen.
+OPEN_MAX = 3.8   # opening line: what happened, with the number on screen at frame 0 (max 8 words)
+STAKE_MAX = 4.0  # optional second hook shot (scene 2 with "hook": true), max 8 words
+BEAT_MAX = 6.6   # every other story beat: one idea, explained in full (up to 15 words)
+PAD = 0.6        # pause after each line (prepare.ts) so the viewer can read the screen before the cut
 
 
 def hook_scenes(sc):
@@ -55,7 +58,7 @@ WHY = re.compile(r"\b(because|after|as|why|due to|thanks to|driven by|on news|wh
 CONTEXT = re.compile(r"\b(than|vs|versus|since|record|ever|biggest|largest|smallest|worst|best|from|of|under|over|above|"
                      r"below|per|a share|in (one|a) day|in \d+|in \w+ (days?|weeks?|months?|years?)|target|times|half|double|first|most|least|only|still|back to|up to)\b", re.I)
 ASK = re.compile(r"\b(follow|comment|link in bio|subscribe|sign up|newsletter)\b", re.I)
-WPS = 3.2  # Kokoro at speed 1.38 (1.28 measured 3.0 words per second; scaled)
+WPS = 2.6  # Kokoro at speed 1.1 (1.28 measured 3.0 words per second; scaled)
 
 
 def words(s):
@@ -132,19 +135,19 @@ def script_score(plan):
           (f" (scenes {b['loops']})" if b["loops"] else ""))
 
     # Pace: the real narration when it exists (out/<id>/vo.json, after voice.py), else the estimate; each scene
-    # lasts its line + 0.25 s, as prepare.ts sets it.
+    # lasts its line + PAD, as prepare.ts sets it.
     vo = Path("out") / plan["id"] / "vo.json"
     real = {v["i"]: v["dur"] for v in json.load(open(vo))} if vo.exists() else {}
     nh = hook_scenes(sc)
-    lens = [max(1.2 if i < nh else 1.8, real.get(i, len(words(s.get("voice"))) / WPS) + 0.25) for i, s in enumerate(story)]
+    lens = [max(2.4 if i < nh else 3.0, real.get(i, len(words(s.get("voice"))) / WPS) + PAD) for i, s in enumerate(story)]
     nh = hook_scenes(sc)
     caps = [OPEN_MAX if i == 0 else STAKE_MAX if (i == 1 and nh == 2) else BEAT_MAX for i in range(len(lens))]
     slow = [i + 1 for i, d in enumerate(lens) if d > caps[i] + 0.03]  # rounding slack
     award(15, not slow, ("narrated" if real else "estimated") + f" first shot <= {OPEN_MAX} s, stake shot <= {STAKE_MAX} s, beats <= {BEAT_MAX} s" + (f" (too long: scenes {slow})" if slow else ""))
     if slow:
-        HARD.append(f"scenes {slow} run too long ({', '.join(f'{lens[i - 1]:.1f}s' for i in slow)}): the first shot is a "
-                    f"{OPEN_MAX} s punch (max 4 words), the stake shot (scene 2, \"hook\": true) {STAKE_MAX} s (max 5), every "
-                    f"other beat {BEAT_MAX} s (max 12). Cut words or split the beat.")
+        HARD.append(f"scenes {slow} run too long ({', '.join(f'{lens[i - 1]:.1f}s' for i in slow)}): the opening line is "
+                    f"{OPEN_MAX} s (max 8 words), a second hook shot (scene 2, \"hook\": true) {STAKE_MAX} s (max 8), every "
+                    f"other beat {BEAT_MAX} s (max 15). Cut words or split the beat.")
     lazy = [i + 1 for i, s in enumerate(sc) if FILLER.search(s.get("voice", ""))]
     award(5, not lazy, "no filler openers (\"And then\", \"Therefore\", \"The strangest part\", \"But the twist\")" + (f" (scenes {lazy})" if lazy else ""))
 
@@ -158,7 +161,7 @@ def script_score(plan):
     award(5, with_num >= 0.5 * max(1, len(story) - 1), f"{with_num}/{len(story) - 1} story scenes show a number")
 
     total = sum(lens) + sum(s.get("seconds", 6) for s in sc if s["type"] == "endCard")
-    award(5, 24 <= total <= 36, f"length about {total:.0f} s (want 24-36; quicker narration since Nov 20)")
+    award(5, 38 <= total <= 60, f"length about {total:.0f} s (want 38-60; calmer, more informative since Dec 10)")
     asks = [i + 1 for i, s in enumerate(story) if ASK.search(s.get("voice", "") + " " + caption(s))]
     award(5, not asks, "one ask, on the end card" + (f" (also in scenes {asks})" if asks else ""))
     return pts, notes, total

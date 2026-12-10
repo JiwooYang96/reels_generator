@@ -5,6 +5,12 @@ The user gives a topic; you return a finished vertical news short (MP4) with sou
 ## Channel
 
 - Account: **@fivebeforemonday** (`src/brand.ts`). Every scene shows the handle automatically; the last scene must be a follow CTA that names it (calendarCta's default CTA does). The plan check enforces this.
+- **Informative over fast (Dec 10).** The user found the reels too fast-paced: "Hooking is important but
+  prioritize being informative." A viewer should finish a reel understanding what happened, why, and what it means,
+  not just having seen numbers fly by. So: a calm narrator (speed 1.1, was 1.38), a 0.6 s pause after every line so
+  the screen can be read, one idea per scene explained in a full sentence (up to 15 words), a one-sentence hook that
+  already says what happened, and 38-60 s reels. When a hook trick and clarity conflict, clarity wins. Never cut an
+  explanation to make a reel shorter; cut a scene that only repeats a number instead.
 - **Story first (Nov 24).** The user found the Nov 20-23 reels "meaningless": a run of numbers glued together with
   formula turns ("But the strangest part:", "Therefore...", "Your fund still got paid."). The pace was fine; the
   content wasn't. Every reel now tells ONE story a viewer could retell to a friend in one sentence: what happened,
@@ -15,7 +21,7 @@ The user gives a topic; you return a finished vertical news short (MP4) with sou
   closed at a hundred sixty-five dollars."). At most one new number per scene. At least half the scenes after the
   opening show a number (not every one: explanation beats need room), and any video of 5+ scenes explains at least
   once (`causeChain`, `headline` or `timeline`). The plan check enforces both.
-- Channel palette: `broadsheet` (the default; newspaper paper texture, Instrument Serif headlines, highlighter keywords, navy dark scenes, colour accents). Plans leave `palette` out. **Read `docs/STYLE.md` before planning or adding a scene**: it is the house style (colour meanings, type sizes, motion, sources) and every video must match it. Daily reels run 24-36 s (see "Daily reel"); one-off updates can be shorter.
+- Channel palette: `broadsheet` (the default; newspaper paper texture, Instrument Serif headlines, highlighter keywords, navy dark scenes, colour accents). Plans leave `palette` out. **Read `docs/STYLE.md` before planning or adding a scene**: it is the house style (colour meanings, type sizes, motion, sources) and every video must match it. Daily reels run 38-60 s (see "Daily reel"); one-off updates can be shorter.
 
 ## Setup (fresh session)
 
@@ -37,15 +43,16 @@ Versions are pinned (Remotion 4.0.540, zod 4.6.7, skills in `skills-lock.json`).
    - **Hooks:** `hooksmith generate` for 3-5 complete hook systems from different families (number + stake,
      contradiction, belief break, versus flip, viewer callout). Upgrade each with the `viral-hooks` tactics
      (`references/hook-tactics.md`): a specific number, a power verb, the exact viewer, cut the first three words,
-     a shaped curiosity gap. Two short sentences beat one long one ("Nvidia added $950 billion. The CEO who quit
-     returned."). The second sentence is the story's twist or cause, not a generic viewer stake: "your fund"
-     lines are allowed only when they say something true and specific, never as filler.
+     a shaped curiosity gap. Since Dec 10 the hook is one clear sentence of up to 8 words that says what happened and,
+     where it fits, why ("Nvidia added $950 billion as its CEO returned."); a second shot is optional and carries
+     the story's twist or cause, not a generic viewer stake: "your fund" lines are allowed only when they say
+     something true and specific, never as filler.
    - **Score:** `python3 .claude/skills/ig-reel/hookscore.py hooks.txt`. Keep 85+, then pick with `hooksmith audit`
      (35+/50). Honest only: the viewer stake must be true (index funds do hold the megacaps), no advice, no fake
      urgency, no number you can't source. (reelscore.py leaves hookscore's "say you" check out of the gate.)
    - **On-screen hook:** 3-6 words with the number, compressed from the voice, never the same words
      (`viral-instagram-reels` reels-hook): "−$1T in 30 days."
-   - **The spine** (every reel, in order): hook (2 quick shots) -> lead (a second number, explained) -> THE WHY
+   - **The spine** (every reel, in order): hook (one clear sentence, optional second shot) -> lead (a second number, explained) -> THE WHY
      (the cause, by the third scene after the hook) -> what it changed or undid -> the catch (one real turn) ->
      what's next / payoff -> save card. Example (Nvidia, Nov 23): "Nvidia added $950 billion." / "The CEO who quit
      returned." / "Shares jumped 31%, the biggest one-day dollar gain ever." / "Shares had lost 28% in seven days
@@ -60,10 +67,11 @@ Versions are pinned (Remotion 4.0.540, zod 4.6.7, skills in `skills-lock.json`).
        where it started; the deal cost more than it made). Never a formula turn: "But the strangest part:",
        "But the twist:", "Therefore", "Turns out" with no contradiction are refused as filler.
      - **CTA:** the save card (see the end card below): a one-screen recap worth a screenshot.
-   - **Pace:** keep it quick (narration speed stays 1.38) but give each beat a whole thought: one idea per scene, a
-     full cause-and-effect sentence of up to 12 words, every story scene 4.2 s or shorter. Plain words: if a term
-     needs explaining (10-Q, guidance, short seller), explain it in the same line or skip it. 7-9 story scenes plus
-     the end card make 24-36 s.
+   - **Pace (Dec 10: informative over fast):** a calm newsreader (narration speed 1.1) and a 0.6 s pause after
+     each line. One idea per scene, said in full: a cause-and-effect sentence of 10-15 words that tells the viewer
+     what the number means, every story scene 6.6 s or shorter. Plain words: if a term needs explaining (10-Q,
+     guidance, short seller, buyback), explain it in the same line or give it its own scene. 7-9 story scenes plus
+     the end card make 38-60 s. Model: `tests/pace-informative-micron.json` (Dec 9's Micron story at the new pace).
    - **Payoff:** the last story scene echoes the hook's number or subject and closes its loop.
    - **Read it aloud test:** before scoring, read the voice lines alone in order. If a friend couldn't tell you
      what happened and why, rewrite. A high score never excuses a script that doesn't make sense.
@@ -72,7 +80,7 @@ Versions are pinned (Remotion 4.0.540, zod 4.6.7, skills in `skills-lock.json`).
      numbers, length, one ask) out of 100. A reel is approved only
      when both are 85+; make.sh and GitHub refuse it otherwise. Report both scores with the reel. Don't reuse the
      hook family of the last entry in `runs/log.md`.
-3. **Structure.** Pick one not used in the last 5 entries of `runs/log.md`: countdown, versus, myth vs fact, timeline, what-happens-next, single number, escalation -> rehook -> open loop. Spine: opening (number on screen within 1 s) -> lead (a new number, explained) -> the why -> what it changed -> one real turn -> payoff / what's next -> save card. Daily reels 24-36 s (quick narration since Nov 20).
+3. **Structure.** Pick one not used in the last 5 entries of `runs/log.md`: countdown, versus, myth vs fact, timeline, what-happens-next, single number, escalation -> rehook -> open loop. Spine: opening (number on screen within 1 s) -> lead (a new number, explained) -> the why -> what it changed -> one real turn -> payoff / what's next -> save card. Daily reels 38-60 s (calmer, more informative since Dec 10).
    **Build-up trial:** about once a week, try the build-up form instead of a new scene type every beat: a `chapters` card
    with the 3 beats appears after the lead (`unlocked: 0`) and comes back between bodies (`unlocked: 1`, then `2`), so
    one picture grows through the reel and the save card completes it. Set `"structure": "build-up (...)"` so the
@@ -93,15 +101,15 @@ Every trading day after the New York close a scheduled task makes one reel about
    Then read `docs/LEARNINGS.md` (our own reels' results, updated daily): follow its DO MORE / AVOID rules, and
    if it lists a next experiment and the story is strong, make today an A/B trial-reel test (`docs/LEARNING.md`).
 2. Pick the move with the biggest story (not just the biggest %), research it as in step 1 above, then hook
-   and plan as usual. Length 24-36 s narrated, plan 26-34 s (the check allows 22-42), in this order (the spine): hook -> lead (a second number, explained) -> why it happened
+   and plan as usual. Length 38-60 s narrated, plan 42-56 s (the check allows 34-66), in this order (the spine): hook -> lead (a second number, explained) -> why it happened
    (the cause, early) -> what it changed -> one real turn where the facts turn -> what's next, with a date ->
    `endCard` (save card). Write the `story` sentence first. Use 1-2 drawings (see "Illustrations"):
    usually `open.illustration` as the hook (a metaphor for the story + the big number + the company logo pinned
    on) and/or one `illustration` beat. Do the hook and script pass in step 2
    above properly every day; only a reel that `reelscore.py` approves (85+/85+) goes out. Set `music` by the move's direction. Write the plan to `plans/daily/<date>.json` (date = the New York trading
    day) and give it:
-   - `voice` on each scene: the narrator's line, a whole thought of up to 12 words, about 3.3 words per second (the scene length is
-     set from the narrated line). It carries the story; the caption stays the short on-screen version. Say numbers
+   - `voice` on each scene: the narrator's line, a whole thought of up to 15 words, planned at about 2.4 words per
+     second (the scene length is set from the narrated line). It carries the story; the caption stays the short on-screen version. Say numbers
      the way a newsreader would ("down eight point eight percent", "a hundred and ninety-two billion
      dollars"). See "Voice: hooking and trustworthy" below; the plan check enforces the limits.
    - `post.caption`: the Instagram caption. 2-3 lines, then "Get this week's five, free every Saturday ->
@@ -144,12 +152,12 @@ Nov 15; Instagram treats copies as unoriginal).
 
 ## Scene length (hard rules)
 
-- First shot (scene 1): at most **1.6 s** (4 words). Stake shot (scene 2, `"hook": true`): at most **2 s**
-  (5 words). Every other story beat: at most **4.2 s** (12 words; raised from 3.5 s / 9 words on Nov 24 so a
-  beat can carry a whole cause and effect). `scripts/voice.py` speeds a clip that runs
-  over by up to 18% (pitch kept); past that
-  `reelscore.py` prints HARD RULE and refuses the reel whatever its score. Fix it by cutting words or splitting
-  the beat in two scenes, never by slowing down.
+Since Dec 10 (the user found reels too fast; "prioritize being informative") the limits give each line room:
+- Opening (scene 1): at most **3.8 s** (8 words). Optional second hook shot (scene 2, `"hook": true`): at most
+  **4 s** (8 words). Every other story beat: at most **6.6 s** (15 words). Each scene is its narrated line plus a
+  0.6 s pause. `scripts/voice.py` speeds a clip that runs over by at most 8% (pitch kept; speeding up is what made
+  reels feel rushed); past that `reelscore.py` prints HARD RULE and refuses the reel whatever its score. Fix it by
+  splitting the beat in two scenes (keep the explanation), or by cutting words that don't inform.
 
 ## Frame 0 and variety
 
@@ -177,11 +185,12 @@ graph screenshots from the user are saved with `scripts/reelanalyze.py retention
   `VOICE_EXAGGERATION` / `VOICE_CFG` for Chatterbox. `.github/workflows/voice-samples.yml` renders the
   candidates side by side. `VOICE_ENGINE=omnivoice` switches to OmniVoice voice design (its official weights
   are non-commercial, so not for this channel as-is); `elevenlabs` uses the paid API if a key is set.
-  Speed 1.38 (quick; raised from 1.28 on Nov 20 at the user's request). Each clip is compressed, lifted ~5 dB and
-  limited so the narrator sits clearly over the music, which plays at 60% under narration. Each scene lasts its
-  line plus 0.25 s. Local renders are silent previews.
+  Speed 1.1 (calm newsreader; lowered from 1.38 on Dec 10 when the user found the reels too fast). Each clip is
+  compressed, lifted ~5 dB and limited so the narrator sits clearly over the music, which plays at 60% under
+  narration. Each scene lasts its line plus a 0.6 s pause to read the screen. Local renders are silent previews.
 - **Music** (`scripts/music.py`): original music composed per reel to its cuts and played with the
-  FluidR3 GM soundfont (MIT), so nothing to license or get flagged: a hit under the hook, a newsroom pulse
+  FluidR3 GM soundfont (MIT), so nothing to license or get flagged (96-102 BPM since Dec 10, calmer under the
+  slower narrator): a hit under the hook, a newsroom pulse
   through the story, one bar of drop at the middle (an attention reset), and a resolve on the end card. It
   ducks about 6 dB under the narrator (louder bed since Nov 14). Plan field `music`: `tense` (stock fell, default), `lift` (rose),
   `neutral`, or `none`.
@@ -192,10 +201,11 @@ graph screenshots from the user are saved with `scripts/reelanalyze.py retention
 
 ### Voice: hooking and trustworthy
 
-- The hook is **two quick shots**, so the first cut lands by ~1.5 s (winners show a new visual by 0.5-1.5 s,
-  HOOKS.md; the user found 3-5 s openings boring): scene 1 is the punch, **max 4 words** ("Nvidia lost $1
-  trillion."), with the number on screen at frame 0; scene 2 has `"hook": true` and is the stake, **max 5
-  words** ("The CEO who quit returned."): the twist or the cause, on a new visual (a counter, a logo, a picture). Then the lead. "You/your" is fine in the hook when
+- The hook is **one clear sentence that already informs** (Dec 10): what happened, with the number on screen at
+  frame 0, and the cause when it fits, **max 8 words** ("Micron jumped 11%, no longer banned from buybacks.",
+  "Nvidia added $950 billion as its CEO returned."). Hooking still matters, so keep the number up front and the
+  picture big, but a viewer who leaves after 3 s should still know what happened. A second hook shot (scene 2,
+  `"hook": true`, max 8 words) is optional, for a real twist on a new visual. Then the lead. "You/your" is fine in the hook when
   it names the viewer's real stake ("If you own an index fund..."), never as advice.
 - Then plain newsreader sentences: what happened, why (from the sources), what's next. No questions to the
   viewer, no "guys", no hype ("insane", "skyrocket", "to the moon", "must buy"; the check blocks

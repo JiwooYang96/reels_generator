@@ -44,10 +44,10 @@ const voPath = path.join('out', plan.id, 'vo.json');
 const vo: {i: number; src: string; dur: number}[] = fs.existsSync(voPath) ? JSON.parse(fs.readFileSync(voPath, 'utf8')) : [];
 for (const v of vo) {
   const sc = plan.scenes[v.i];
-  // The voice sets the pace: each scene lasts its line plus a 0.25 s beat (no dead air), 1.8-6 s; the end card keeps its length.
-  // The hook's shots (scene 1, and scene 2 when it is the stake shot) may be shorter: the first cut lands by ~1.5 s.
-  const floor = v.i === 0 || sc?.hook ? 1.1 : 1.8;
-  if (sc && sc.type !== 'endCard') sc.seconds = Math.min(6, Math.max(floor, +(v.dur + 0.25).toFixed(2)));
+  // The voice sets the pace: each scene lasts its line plus a 0.6 s pause so the viewer can read the screen before
+  // the cut (Dec 10: the user found 0.25 s too rushed), 2.4-7.5 s; the end card keeps its length.
+  const floor = v.i === 0 || sc?.hook ? 2.4 : 3.0;
+  if (sc && sc.type !== 'endCard') sc.seconds = Math.min(7.5, Math.max(floor, +(v.dur + 0.6).toFixed(2)));
   else if (sc) sc.seconds = Math.max(sc.seconds, +(v.dur + 0.4).toFixed(2));
 }
 

@@ -126,7 +126,7 @@ export const checkPlan = (plan: Plan): string[] => {
   const total = totalFrames(plan) / VIDEO.fps;
   if (total < 6 || total > 60) problems.push(`total length ${total.toFixed(1)} s is outside 6-60 s`);
   if (!plan.scenes[0].type.startsWith('open.')) problems.push('scene 1 must be an opening (open.*)');
-  if (plan.scenes[0].seconds > 3.5) problems.push('the opening should be 3.5 s or shorter');
+  if (plan.scenes[0].seconds > 4) problems.push('the opening should be 4 s or shorter');
   plan.scenes.forEach((s, i) => {
     const n = `scene ${i + 1} (${s.type})`;
     const def = SCENES[s.type];
@@ -158,7 +158,7 @@ export const checkPlan = (plan: Plan): string[] => {
     // Narration: a calm newsreader pace (a line that's too long makes the scene drag once it stretches to fit).
     if (s.voice) {
       const vw = s.voice.trim().split(/\s+/).length;
-      if (vw / s.seconds > 4.2) problems.push(`${n}: voice line has ${vw} words for ${s.seconds} s; plan about 3.3 words per second`);
+      if (vw / s.seconds > 3.2) problems.push(`${n}: voice line has ${vw} words for ${s.seconds} s; plan about 2.4 words per second (calm newsreader pace)`);
     }
     const said = `${s.voice ?? ''} ${s.caption.map((w) => w.t).join(' ')}`.toLowerCase();
     for (const h of HYPE) if (said.includes(h)) problems.push(`${n}: "${h}" reads as hype or advice; say what happened instead`);
@@ -167,9 +167,9 @@ export const checkPlan = (plan: Plan): string[] => {
   const voiced = plan.scenes.filter((s) => s.voice).length;
   if (voiced && voiced < plan.scenes.length) problems.push(`${plan.scenes.length - voiced} scene(s) have no "voice" line; narrate every scene or none`);
   const hookWords = plan.scenes[0].voice ? plan.scenes[0].voice.trim().split(/\s+/).length : 0;
-  if (hookWords > 4) problems.push(`opening voice line has ${hookWords} words; the first shot is a 1.5 s punch (max 4 words, e.g. "Nvidia lost $1 trillion."). Put the stake in scene 2 with "hook": true`);
+  if (hookWords > 8) problems.push(`opening voice line has ${hookWords} words; max 8: what happened, with the number (e.g. "Micron jumped 11% as a buyback ban ended.")`);
   const stake = plan.scenes[1];
-  if (stake?.hook && stake.voice && stake.voice.trim().split(/\s+/).length > 5) problems.push('scene 2 (hook stake): max 5 spoken words, e.g. "Its CEO came back." (the reason or a true stake)');
+  if (stake?.hook && stake.voice && stake.voice.trim().split(/\s+/).length > 8) problems.push('scene 2 (second hook shot): max 8 spoken words (the reason or a true stake)');
   if (plan.scenes.slice(2).some((s) => s.hook)) problems.push('"hook": true only belongs on scene 2');
   if (plan.post && !/sources?:/i.test(plan.post.caption)) problems.push('post.caption needs a "Sources:" list');
   // Channel: the closing scene must send viewers to the account.
@@ -177,7 +177,8 @@ export const checkPlan = (plan: Plan): string[] => {
   const lastText = JSON.stringify(last.props) + JSON.stringify(last.caption);
   const defaultsToHandle = (last.type === 'calendarCta' && !('cta' in last.props)) || last.type === 'endCard';
   if (!defaultsToHandle && !lastText.includes(plan.handle)) problems.push(`last scene: end with a follow CTA that names ${plan.handle}`);
-  // Daily reels (they carry an Instagram post) close on the end card and run 22-42 s as planned (narration then sets it).
+  // Daily reels (they carry an Instagram post) close on the end card and run 34-66 s as planned (narration then sets it;
+  // Dec 10: slower, more informative reels).
   if (plan.post) {
     if (last.type !== 'endCard') problems.push('daily reels must end with an endCard scene (see docs/STYLE.md "End card")');
     if (plan.scenes.filter((s) => s.type === 'endCard').length > 1) problems.push('only one endCard, at the end');
@@ -187,7 +188,7 @@ export const checkPlan = (plan: Plan): string[] => {
       else if (!last.props.title || !last.props.items) problems.push('end card (save): needs a title and 2-4 recap items');
     }
     if (!/link in bio|fivebeforemonday\.com/i.test(plan.post.caption)) problems.push('post.caption: put the newsletter ask there ("... -> link in bio."), since the end card asks for a save');
-    if (total < 22 || total > 42) problems.push(`daily reel is ${total.toFixed(1)} s; plan 26-34 s (allowed 22-42)`);
+    if (total < 34 || total > 66) problems.push(`daily reel is ${total.toFixed(1)} s; plan 42-56 s (allowed 34-66)`);
   }
 
   // Balance: numbers hook, explanations inform. Most scenes carry a number; longer videos explain at least once.
