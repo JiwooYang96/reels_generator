@@ -71,7 +71,7 @@
         "newValue": "$350.80",
         "logo": "AVGO"
       },
-      "voice": "Shares closed at $350.80, about $124 billion of value added in one day.",
+      "voice": "It closed at $350.80, adding about $124 billion of value.",
       "seconds": 6.0
     },
     {
@@ -173,7 +173,7 @@
         "sub": "raised by $10B, from $115B",
         "logo": "AVGO"
       },
-      "voice": "It now expects $125 billion of AI chip sales next fiscal year, up $10 billion.",
+      "voice": "Next year's AI goal rose to $125 billion, from $115 billion.",
       "seconds": 6.4
     },
     {
@@ -230,7 +230,7 @@
         ],
         "badge": "−29%"
       },
-      "voice": "Still, shares sit 29% below their $495 high, and several analysts cut targets.",
+      "voice": "Still, shares sit 29% below their high of $495.",
       "seconds": 6.0
     },
     {
