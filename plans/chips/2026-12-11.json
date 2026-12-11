@@ -1,0 +1,280 @@
+{
+  "id": "chips-2026-12-11",
+  "handle": "@5beforemonday",
+  "title": "Broadcom +8.7%: the AI forecast bounce",
+  "story": "Broadcom jumped 8.7% to $350.80 on Friday as chips rebounded and investors bought its raised AI forecast, yet it is still 29% below its high.",
+  "structure": "build-up (the quarter, the forecast, the catch)",
+  "hookFamily": "number + turn (jumped 8.7%, still 29% down)",
+  "music": "lift",
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "+8.7%",
+          "key": true
+        },
+        {
+          "t": "on an"
+        },
+        {
+          "t": "AI forecast.",
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "+8.7%",
+        "sub": "Broadcom (AVGO), Dec 11 close",
+        "tone": "good",
+        "ticker": "AVGO"
+      },
+      "voice": "Broadcom jumped 8.7% on its AI forecast.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Still 29%"
+        },
+        {
+          "t": "below its high.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "JKN, Dec 11 2026 (52-week high $495)",
+      "props": {
+        "subject": "a red and gold hot air balloon lifting off a dark field at dawn, still held down by a thick rope tied to a wooden stake"
+      },
+      "voice": "But it's still 29% down.",
+      "seconds": 3.8
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "$350.80,"
+        },
+        {
+          "t": "about $124B added.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool; JKN, Dec 11 2026 close (value: our est.)",
+      "props": {
+        "label": "Broadcom, Dec 11 close",
+        "sublabel": "about $124B of value added (our est.)",
+        "oldValue": "$322.66",
+        "newValue": "$350.80",
+        "logo": "AVGO"
+      },
+      "voice": "Shares closed at $350.80, about $124 billion of value added in one day.",
+      "seconds": 6.0
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "The jump,"
+        },
+        {
+          "t": "in three parts.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "The quarter",
+          "The forecast",
+          "The catch"
+        ],
+        "unlocked": 0
+      },
+      "voice": "The jump has three parts: the quarter, the forecast, and the catch.",
+      "seconds": 5.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "AI chip sales"
+        },
+        {
+          "t": "up 245%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; JKN, Dec 11 2026 (Broadcom fiscal Q4)",
+      "props": {
+        "n": 1,
+        "title": "The quarter",
+        "steps": [
+          "AI chip sales hit $22.3B",
+          "Total sales beat estimates",
+          "Shares jump 8.7%"
+        ],
+        "stat": {
+          "value": "+245%",
+          "label": "AI chip sales vs a year ago"
+        },
+        "logo": "AVGO"
+      },
+      "voice": "Because its AI chip sales jumped 245% from a year ago, Broadcom reported.",
+      "seconds": 6.0
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "Friday:"
+        },
+        {
+          "t": "chips rebounded.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "The quarter",
+          "The forecast",
+          "The catch"
+        ],
+        "unlocked": 1
+      },
+      "voice": "Results came Wednesday night; Thursday's tech selloff hid them until Friday's chip rebound.",
+      "seconds": 5.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "$125B"
+        },
+        {
+          "t": "of AI chips in FY27.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; The Motley Fool, Dec 11 2026",
+      "props": {
+        "label": "Broadcom's fiscal 2027 AI revenue forecast",
+        "to": 125,
+        "prefix": "$",
+        "suffix": "B",
+        "sign": "",
+        "tone": "good",
+        "sub": "raised by $10B, from $115B",
+        "logo": "AVGO"
+      },
+      "voice": "It now expects $125 billion of AI chip sales next fiscal year, up $10 billion.",
+      "seconds": 6.4
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "Last:"
+        },
+        {
+          "t": "the catch.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "The quarter",
+          "The forecast",
+          "The catch"
+        ],
+        "unlocked": 2
+      },
+      "voice": "Last, the catch.",
+      "seconds": 2.4
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Still 29%"
+        },
+        {
+          "t": "below its high.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "JKN; The Motley Fool, Dec 11 2026 (52-week high $495)",
+      "props": {
+        "title": "Broadcom share price",
+        "bars": [
+          {
+            "label": "52-week high",
+            "value": 495,
+            "display": "$495"
+          },
+          {
+            "label": "Friday close",
+            "value": 350.8,
+            "display": "$350.80",
+            "highlight": true,
+            "logo": "AVGO"
+          }
+        ],
+        "badge": "−29%"
+      },
+      "voice": "Still, shares sit 29% below their $495 high, and several analysts cut targets.",
+      "seconds": 6.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next:"
+        },
+        {
+          "t": "Dec 31 dividend.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "JKN; Benzinga, Dec 11 2026",
+      "props": {
+        "day": "DEC",
+        "date": "31",
+        "event": "Broadcom pays its raised dividend",
+        "note": "72 cents a share, up 11%",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Next, Broadcom pays its raised dividend, 72 cents a share, on December 31.",
+      "seconds": 5.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Broadcom's AI bounce",
+        "items": [
+          "+8.7% to $350.80",
+          "AI chips +245%, $22.3B",
+          "FY27 AI goal: $125B",
+          "Still 29% under its high"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Broadcom stock jumped 8.7% Friday to $350.80, two days after its earnings, as chip stocks rebounded from Thursday's selloff.\nAI chip sales rose 245% to $22.3 billion last quarter, and Broadcom raised its fiscal 2027 AI revenue forecast to $125 billion from $115 billion. It also raised its dividend 11% to 72 cents and approved up to $20 billion in buybacks. Still, shares sit about 29% below their $495 52-week high, and several analysts trimmed targets.\n\nGet this week's five, free every Saturday → link in bio.\n\n#broadcom #avgo #semiconductors #aichips #chipstocks\n\nSources: The Motley Fool (Dec 11), Benzinga (Dec 11), JKN (Dec 11). Not investment advice."
+  }
+}
