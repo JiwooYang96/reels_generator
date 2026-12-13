@@ -91,5 +91,160 @@
    "caption": "Mnq/Nasdaq Viernes 11 de Diciembre #trading #daytrading #ict #nasdaq #mnq"
   }
  ],
- "analysed": []
+ "analysed": [
+  {
+   "username": "capitalcadebiz",
+   "url": "https://www.instagram.com/p/Dg2tUV7Tv2w/",
+   "views": 230125,
+   "_multiple": 27.3,
+   "seconds": 305.4,
+   "analysis": {
+    "hook": {
+     "technique": "story-tease",
+     "replicable_formula": "[Person/company] owns [A]. [Same] owns [B]. Together they're worth [$number]. (then: why [the obvious move] still failed, explained with [everyday metaphor])"
+    },
+    "first_frame": "Full cartoon picture, no text overlay: a flat-illustrated factory with a red TESLA sign, a cartoon man holding a glue tube marked GLUE; a sticky note 'Elon Musk runs Tesla' pins on at 0.5 s and the camera pans to a SPACEX hangar by 3 s",
+    "onscreen_hook": "Elon Musk runs Tesla",
+    "spoken_first_line": "Elon Musk runs Tesla. Elon Musk runs SpaceX. Together, they're worth more than $3 trillion.",
+    "why_it_works": "Two simple facts and one huge combined number set up an obvious question (why not merge?) that the cartoon metaphor, a glue tube, visibly promises to answer; a faceless illustrated explainer that ran 5 minutes."
+   }
+  },
+  {
+   "username": "moneymaxtrades",
+   "url": "https://www.instagram.com/p/DgxcFl_hJFj/",
+   "views": 83587,
+   "_multiple": 9.92,
+   "seconds": 14.5,
+   "analysis": {
+    "hook": {
+     "technique": "bold-claim",
+     "replicable_formula": "[Superlative] [thing] ever, with the [dollar number] visible on frame 0."
+    },
+    "first_frame": "Screen recording of a Nasdaq futures chart with open P&L order tags (+$30,145, +$61,960) and white text 'biggest trade ever' with a siren emoji",
+    "onscreen_hook": "biggest trade ever",
+    "spoken_first_line": "Ah yes, I see it now.",
+    "why_it_works": "A superlative plus a live dollar figure on screen is instant proof; but it is a personal P&L flex, which is not our voice (no proof we could show, reads as advice-adjacent)."
+   }
+  },
+  {
+   "username": "pjtradesnq",
+   "url": "https://www.instagram.com/p/Dg5w77XyWi5/",
+   "views": 57642,
+   "_multiple": 6.84,
+   "seconds": 91.8,
+   "analysis": {
+    "hook": {
+     "technique": "list",
+     "replicable_formula": "[N] things to know before [this week / dated event]. [Calendar on screen]. It's not [the obvious one], it's [the real cause]."
+    },
+    "first_frame": "White title box '4 Factors You Need To Know Before Trading This Week' over a real economic calendar for Dec 14-18 (Core PPI Tue, Retail Sales Wed), creator's face cut in over the calendar",
+    "onscreen_hook": "4 Factors You Need To Know Before Trading This Week",
+    "spoken_first_line": "Traders, this week is going to be extremely tricky, and no, it's not because of the four red folders on the screen. It is because this week...",
+    "why_it_works": "A dated calendar is proof and a map at once, and the first line names the obvious answer then denies it, opening a gap; second week running a week-ahead calendar reel beats its account (6.8x)."
+   }
+  },
+  {
+   "username": "cas.thetrader",
+   "url": "https://www.instagram.com/p/Dgf0bOeIGTI/",
+   "views": 51247,
+   "_multiple": 6.08,
+   "seconds": 36.9,
+   "analysis": {
+    "hook": {
+     "technique": "bold-claim",
+     "replicable_formula": "[Skill/topic] in [N] seconds. Step one: [concrete step]."
+    },
+    "first_frame": "Talking head in a room, big white/yellow caps 'LEARN SWING TRADING IN 40 SECONDS' already on screen at 0 s; a TradingView chart cut by 3 s",
+    "onscreen_hook": "LEARN SWING TRADING IN 40 SECONDS",
+    "spoken_first_line": "I'll teach you how to swing trade in less than 40 seconds.",
+    "why_it_works": "A time-boxed promise that matches the reel's real length makes the cost of watching explicit and small; numbered steps then deliver. (Trading-method content is advice; for us only the 'X explained in N seconds' frame fits.)"
+   }
+  },
+  {
+   "username": "einsteinofwallst",
+   "url": "https://www.instagram.com/p/Dg5xCTZPo-8/",
+   "views": 21823,
+   "_multiple": 2.59,
+   "seconds": 65.0,
+   "analysis": {
+    "hook": {
+     "technique": "direct-address",
+     "replicable_formula": "I'd like to announce [news about the account itself]."
+    },
+    "first_frame": "A well-known floor trader mid-shout, mouth open, in front of the NYSE; caption 'I'D LIKE TO ANNOUNCE.' in white caps at 0 s, 'Forbes Creator' tag top right",
+    "onscreen_hook": "I'D LIKE TO ANNOUNCE.",
+    "spoken_first_line": "I'd like to announce my new YouTube show called Einstein's Market Minute. It is a collaboration with Forbes.",
+    "why_it_works": "A recognisable face with an exaggerated expression and an 'announcement' tease; it rides the creator's own celebrity, not market news, so there is nothing for a faceless channel to borrow."
+   }
+  },
+  {
+   "username": "j2trading_",
+   "url": "https://www.instagram.com/p/Dg5pNoHTaL2/",
+   "views": 8429,
+   "_multiple": 1.0,
+   "seconds": 35.5,
+   "analysis": {
+    "hook": {
+     "technique": "bold-claim",
+     "replicable_formula": "[Market] just changed: [institution] will [rule change, number shorthand like 24/7] starting [date]. Here's what changes for [viewer]."
+    },
+    "first_frame": "Creator's wide-eyed face over a screenshot of an X post 'BREAKING: Nasdaq will launch 24/7 tokenized stock trading in Q2 2027' with a Nasdaq logo and a rising chart; white caption 'The market just changed forever'",
+    "onscreen_hook": "The market just changed forever",
+    "spoken_first_line": "The market has officially changed forever because Nasdaq is now going to be introducing 24/7 tokenized stock trading.",
+    "why_it_works": "A rule change that touches everyone who trades, shown as a BREAKING post (borrowed proof) with a number shorthand and a date; same pattern as last week's '23/5 tomorrow' reel, though here only 1.0x its account."
+   }
+  },
+  {
+   "username": "insightanalytics.io",
+   "url": "https://www.instagram.com/p/DgvTvQrobIh/",
+   "views": 2072,
+   "_multiple": 0.25,
+   "seconds": 38.2,
+   "analysis": {
+    "hook": {
+     "technique": "number-shock",
+     "replicable_formula": "[Topic pill]. [Subject] just [moved] [exact %]. (said: [moved] [rounded %] in [time] after [named cause], then explain the term in plain words)"
+    },
+    "first_frame": "Faceless cartoon on cream paper with a sunburst: black pill 'The Fed's decision', headline 'Stocks just dropped', big red '-0.48%', a red down arrow labelled 'Stocks' and a doodled man with arms up; word-by-word caption with green keyword already up",
+    "onscreen_hook": "The Fed's decision: Stocks just dropped -0.48%",
+    "spoken_first_line": "The stock market just dropped half a percent in minutes after a big decision from America's central bank, the Federal Reserve.",
+    "why_it_works": "Everything is on frame 0 (topic, move, number, direction) and the first line already says why, in plain words; it is the closest thing to our own format and it did only 0.25x its account, so a complete, calm frame 0 alone did not stop the scroll."
+   }
+  },
+  {
+   "username": "nqcapitals_",
+   "url": "https://www.instagram.com/p/Dg0ZmHdgHMc/",
+   "views": 194,
+   "_multiple": 0.02,
+   "seconds": 6.6,
+   "analysis": {
+    "hook": {
+     "technique": "visual-shock",
+     "replicable_formula": "[Live number ticking up] with no context."
+    },
+    "first_frame": "Black Nasdaq futures chart with a live order tag counting up (+75 to +1,925 USD by 2 s); small Spanish follow line at the bottom",
+    "onscreen_hook": "Sigueme si quieres aprender a ganar dinero haciendo trading",
+    "spoken_first_line": "(music only)",
+    "why_it_works": "A moving dollar number is the only hook; with no story or stake it did 0.02x its account."
+   }
+  },
+  {
+   "username": "anqelio._",
+   "url": "https://www.instagram.com/p/Dg0qHR2zBn2/",
+   "views": 192,
+   "_multiple": 0.02,
+   "seconds": 18.6,
+   "analysis": {
+    "hook": {
+     "technique": "visual-shock",
+     "replicable_formula": "[Chart screen recording] with order labels and no headline."
+    },
+    "first_frame": "Grey micro-Nasdaq futures chart with limit and stop order labels in Spanish; no headline, no number callout",
+    "onscreen_hook": "",
+    "spoken_first_line": "(music only)",
+    "why_it_works": "No hook text and no story: a chart alone did 0.02x its account, a reminder that a chart is evidence, not a hook."
+   }
+  }
+ ],
+ "reader": "claude (frames + transcript)"
 }
