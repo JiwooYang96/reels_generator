@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-13",
+  "title": "Sunday special: Yahoo said no to Microsoft's $44.6B in 2008; Verizon paid $4.48B in 2017",
+  "story": "In 2008 Yahoo rejected Microsoft's $44.6 billion offer as too low; nine years later Verizon bought its core business for $4.48 billion, about a tenth of it.",
+  "structure": "special edition: timeline (the 2008 bid, the walkaway, the 2016 sale, the 2017 price cut)",
+  "hookFamily": "number + turn (then vs later)",
+  "music": "tense",
+  "post": {
+    "caption": "In February 2008 Microsoft offered $31 a share for Yahoo, $44.6 billion, 62% above its stock price. Yahoo's board said it undervalued the company and held out for at least $37. Microsoft raised to $33, then walked away in May.\nIn 2016 Verizon agreed to buy Yahoo's core internet business for $4.83 billion, then cut $350 million after two huge data breaches. It closed at $4.48 billion in June 2017, about a tenth of the 2008 bid. Microsoft was worth about $3.4 trillion at Monday's close.\n\nSunday special. Get this week's five, free every Saturday -> link in bio.\n\n#yahoo #microsoft #verizon #investing #businesshistory\n\nSources: PBS NewsHour (Feb 1, 2008) on the $31, $44.6B, 62% bid; ITPro timeline (rejection Feb 11, 2008; walkaway May 2008); MIT Technology Review (May 5, 2008) on $33 and Yahoo's $37 ask; TechCrunch (Feb 21, 2017) on the $4.83B price and $350M cut; SC Media (June 2017) on the $4.48B close; 24/7 Wall St. (Dec 8, 2026) on Microsoft's $3.41T. The 2008 bid was for all of Yahoo; Verizon bought the core business, not Yahoo's Asian stakes. \"A tenth\" is our math. Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "$44.6B?",
+          "key": true
+        },
+        {
+          "t": "Yahoo"
+        },
+        {
+          "t": "said no.",
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "$44.6B",
+        "sub": "Microsoft's offer for Yahoo, 2008",
+        "tone": "gold",
+        "ticker": "MSFT"
+      },
+      "voice": "Yahoo said no to Microsoft's $44.6 billion.",
+      "seconds": 3.6
+    },
+    {
+      "type": "priceSlam",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Sold"
+        },
+        {
+          "t": "for"
+        },
+        {
+          "t": "a tenth.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "PBS NewsHour, Feb 1 2008; SC Media, Jun 2017",
+      "props": {
+        "label": "What Yahoo fetched",
+        "sublabel": "Microsoft's 2008 bid vs Verizon's 2017 price",
+        "oldValue": "$44.6B",
+        "newValue": "$4.48B"
+      },
+      "voice": "Verizon paid $4.48 billion.",
+      "seconds": 3.2
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "A"
+        },
+        {
+          "t": "62%",
+          "key": true
+        },
+        {
+          "t": "premium.",
+          "br": true
+        }
+      ],
+      "source": "PBS NewsHour, Feb 1 2008",
+      "props": {
+        "label": "Microsoft's offer above Yahoo's share price",
+        "from": 0,
+        "to": 62,
+        "sign": "+",
+        "suffix": "%",
+        "tone": "gold",
+        "sub": "$31 a share, February 1, 2008",
+        "logo": "MSFT"
+      },
+      "voice": "In February 2008, Microsoft offered $31 a share, 62% above Yahoo's price.",
+      "seconds": 5.8
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Yahoo"
+        },
+        {
+          "t": "wanted"
+        },
+        {
+          "t": "$37.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "ITPro; MIT Technology Review, May 5 2008",
+      "props": {
+        "n": 1,
+        "title": "Why Yahoo said no",
+        "stat": {
+          "value": "$37",
+          "label": "a share, Yahoo's minimum"
+        },
+        "steps": [
+          "Board: bid too low",
+          "Holds out for $37"
+        ]
+      },
+      "voice": "Yahoo refused because it said the bid was too low; it wanted $37.",
+      "seconds": 6.2
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Up"
+        },
+        {
+          "t": "to"
+        },
+        {
+          "t": "$33.",
+          "key": true
+        },
+        {
+          "t": "Then gone.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a small wooden rowboat drifting away from the end of a long empty pier into open water at dusk",
+        "style": "riso"
+      },
+      "voice": "Microsoft raised its offer to $33 a share, then walked away in May.",
+      "seconds": 5.4
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "2016:"
+        },
+        {
+          "t": "$4.83B.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a grand old mansion with peeling paint and overgrown hedges, a small moving van parked at its iron gate",
+        "style": "riso"
+      },
+      "voice": "In 2016, Verizon agreed to buy Yahoo's core web business for $4.83 billion.",
+      "seconds": 6.0
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Breaches"
+        },
+        {
+          "t": "cut"
+        },
+        {
+          "t": "$350M.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a heavy iron padlock broken open and hanging from a rusty chain on a weathered wooden door",
+        "style": "riso"
+      },
+      "voice": "But after two huge data breaches, Verizon cut $350 million from the price.",
+      "seconds": 5.8
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Microsoft:"
+        },
+        {
+          "t": "$3.4T.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "24/7 Wall St., Dec 8 2026",
+      "props": {
+        "label": "Microsoft's market value, Monday's close",
+        "from": 0,
+        "to": 3.4,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "T",
+        "tone": "gold",
+        "sub": "$3.41 trillion on Dec 7, 2026",
+        "logo": "MSFT"
+      },
+      "voice": "Microsoft, the buyer Yahoo turned away, was worth $3.4 trillion as of Monday's close.",
+      "seconds": 5.8
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "About"
+        },
+        {
+          "t": "a tenth.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "PBS NewsHour, Feb 2008; SC Media, Jun 2017",
+      "props": {
+        "title": "Yahoo's price tag",
+        "bars": [
+          {
+            "label": "2008 bid",
+            "value": 44.6,
+            "display": "$44.6B",
+            "logo": "MSFT"
+          },
+          {
+            "label": "2017 sale",
+            "value": 4.48,
+            "display": "$4.48B",
+            "highlight": true,
+            "logo": "VZ"
+          }
+        ],
+        "badge": "1/10"
+      },
+      "voice": "Yahoo's $4.48 billion sale was about a tenth of the $44.6 billion it refused.",
+      "seconds": 6.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Yahoo said no to $44.6B",
+        "items": [
+          "2008: $31 a share, +62%",
+          "Yahoo held out for $37",
+          "2017: Verizon, $4.48B",
+          "Microsoft now: $3.4T"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
