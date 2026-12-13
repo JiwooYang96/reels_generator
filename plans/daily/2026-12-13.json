@@ -30,7 +30,7 @@
         "tone": "gold",
         "ticker": "MSFT"
       },
-      "voice": "Yahoo said no to Microsoft's $44.6 billion.",
+      "voice": "Yahoo refused Microsoft's $44.6 billion.",
       "seconds": 3.6
     },
     {
@@ -85,7 +85,7 @@
         "sub": "$31 a share, February 1, 2008",
         "logo": "MSFT"
       },
-      "voice": "In February 2008, Microsoft offered $31 a share, 62% above Yahoo's price.",
+      "voice": "In 2008, Microsoft offered $31 a share, 62% above Yahoo's price.",
       "seconds": 5.8
     },
     {
@@ -244,7 +244,7 @@
         ],
         "badge": "1/10"
       },
-      "voice": "Yahoo's $4.48 billion sale was about a tenth of the $44.6 billion it refused.",
+      "voice": "Verizon's price was about a tenth of the $44.6 billion Yahoo refused.",
       "seconds": 6.0
     },
     {
