@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-14",
+  "title": "Oracle burned $24.4B, shares still rose",
+  "story": "Oracle shares rose about 3% after hours because its AI cloud sales jumped 146% and beat forecasts, even though building the data centers burned $24 billion in one quarter.",
+  "structure": "versus (the cloud sales vs the cash it burned)",
+  "hookFamily": "number + cost (burned $24 billion, still rose)",
+  "music": "lift",
+  "post": {
+    "caption": "Oracle stock rose about 3% after hours on Monday after its earnings beat forecasts.\nThe reason: sales of its cloud infrastructure, the computing power it rents to AI companies, jumped 146% to $10 billion in one quarter. The cost: building those data centers drained $24.4 billion more cash than came in. Shares still closed about 61% under their 52-week high. Tuesday is the first full session on the numbers.\n\nGet this week's five, free every Saturday → link in bio.\n\n#oracle #oraclestock #earnings #aistocks #cloudcomputing\n\nSources: Benzinga (Dec 14), Motley Fool (Dec 14), Unusual Whales (Dec 14), Around Prague (Dec 14), Yahoo Finance (Dec 14). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "$24B burned,"
+        },
+        {
+          "t": "shares still up.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a steam locomotive racing up a steep mountain track, gold coins pouring from a chute into its glowing open firebox",
+        "big": "−$24.4B",
+        "sub": "Oracle free cash flow, fiscal Q2",
+        "tone": "bad",
+        "ticker": "ORCL"
+      },
+      "voice": "Oracle burned $24 billion but still rose.",
+      "seconds": 3.4
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "AI cloud sales"
+        },
+        {
+          "t": "+146%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; Motley Fool, Dec 14 2026",
+      "props": {
+        "label": "Oracle cloud infrastructure sales vs a year ago",
+        "to": 146,
+        "suffix": "%",
+        "sign": "+",
+        "tone": "good",
+        "sub": "$10B in fiscal Q2, computing rented to AI firms",
+        "logo": "ORCL"
+      },
+      "voice": "Sales of computing rented to AI firms jumped 146% from a year ago.",
+      "seconds": 6.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Why it rose:"
+        },
+        {
+          "t": "AI demand.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; Unusual Whales, Dec 14 2026",
+      "props": {
+        "n": 1,
+        "title": "Why shares rose",
+        "steps": [
+          "AI firms rent its computers",
+          "Cloud sales beat forecasts",
+          "Shares up after hours"
+        ],
+        "stat": {
+          "value": "~+3%",
+          "label": "after hours, Dec 14, Benzinga and Unusual Whales"
+        },
+        "logo": "ORCL"
+      },
+      "voice": "Shares rose about 3% from Monday's close after hours, as growth beat forecasts.",
+      "seconds": 6.4
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Sales beat"
+        },
+        {
+          "t": "forecasts.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga, Dec 14 2026",
+      "props": {
+        "label": "Oracle quarterly revenue",
+        "sublabel": "Wall Street estimate vs reported, fiscal Q2",
+        "oldValue": "$21.3B",
+        "newValue": "$22.1B",
+        "logo": "ORCL"
+      },
+      "voice": "Total sales hit $22.1 billion, above the $21.3 billion Wall Street expected.",
+      "seconds": 6.4
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Where it went:"
+        },
+        {
+          "t": "data centers.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; Motley Fool, Dec 14 2026",
+      "props": {
+        "left": {
+          "name": "AI cloud sales",
+          "value": "$10B",
+          "caption": "one quarter, up 146%",
+          "logo": "ORCL"
+        },
+        "right": {
+          "name": "Cash burned",
+          "value": "−$24.4B",
+          "caption": "free cash flow, same quarter"
+        },
+        "winner": "none"
+      },
+      "voice": "That cash went into data centers: $24.4 billion more out than in.",
+      "seconds": 6.2
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Next quarter:"
+        },
+        {
+          "t": "up to 40%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Motley Fool; Benzinga, Dec 14 2026",
+      "props": {
+        "label": "Next quarter's sales growth, Oracle's forecast",
+        "to": 40,
+        "suffix": "%",
+        "sign": "+",
+        "tone": "good",
+        "sub": "top of a 36-40% range, above Wall Street's estimate",
+        "logo": "ORCL"
+      },
+      "voice": "Oracle expects sales to grow up to 40% next quarter, above Wall Street's estimate.",
+      "seconds": 6.4
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Paid for,"
+        },
+        {
+          "t": "through 2030.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a half-built steel bridge stretching across a deep canyon, tall cranes standing on its unfinished end at sunrise"
+      },
+      "voice": "Oracle says its building plan is fully funded through fiscal 2030, Benzinga reports.",
+      "seconds": 6.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Still 61%"
+        },
+        {
+          "t": "under its high.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Motley Fool; Around Prague, Dec 14 2026",
+      "props": {
+        "label": "Oracle share price",
+        "sublabel": "52-week high vs Dec 14 close (our math: −61%)",
+        "oldValue": "$250.25",
+        "newValue": "$98.60",
+        "logo": "ORCL"
+      },
+      "voice": "Still, the stock closed about 61% under its 52-week high.",
+      "seconds": 5.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "First full test:"
+        },
+        {
+          "t": "Tuesday.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "TUE",
+        "date": "Dec 15",
+        "event": "First full session on Oracle's results",
+        "note": "After the $24B quarter and 146% cloud jump"
+      },
+      "voice": "Tuesday is the first full trading day to judge Oracle's $24 billion quarter.",
+      "seconds": 5.4
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Oracle: $24B burned, still up",
+        "items": [
+          "AI cloud sales +146%",
+          "Sales $22.1B, a beat",
+          "Cash burned: $24.4B",
+          "Still 61% under its high"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
