@@ -1,0 +1,241 @@
+{
+  "id": "chips-2026-12-14",
+  "handle": "@5beforemonday",
+  "title": "Nvidia's one-year low: the 36% target cut",
+  "story": "Nvidia closed at a one-year low, down 3.1%, as Bank of America cut its target 36% over lengthy probes, custom chips and tighter AI-cloud funding, though sales still doubled.",
+  "structure": "escalation -> rehook -> open loop (the low, the cut, three reasons, the catch, Thursday's hearing)",
+  "hookFamily": "number + cut (one-year low, target cut 36%)",
+  "music": "tense",
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "One-year low,"
+        },
+        {
+          "t": "−3.1%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a heavy brass ship's anchor resting on a sandy sea floor, gold coins scattered around it, light rays from above",
+        "big": "−3.1%",
+        "sub": "Nvidia (NVDA), Dec 14 close, $123.62",
+        "tone": "bad",
+        "ticker": "NVDA"
+      },
+      "voice": "Nvidia lost 3.1% to a one-year low.",
+      "seconds": 3.4
+    },
+    {
+      "type": "priceSlam",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Target cut"
+        },
+        {
+          "t": "36%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool; JKN, Dec 14 2026",
+      "props": {
+        "label": "BofA price target",
+        "sublabel": "Bank of America, cut 36%, Buy kept",
+        "oldValue": "$280",
+        "newValue": "$180",
+        "logo": "NVDA"
+      },
+      "voice": "Its target was cut 36%.",
+      "seconds": 2.6
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "48% under"
+        },
+        {
+          "t": "its record.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Investing.com close Dec 14; The Motley Fool (record close Oct 6); our math",
+      "props": {
+        "title": "Nvidia closing price",
+        "bars": [
+          {
+            "label": "Record, Oct 6",
+            "value": 239.24,
+            "display": "$239.24"
+          },
+          {
+            "label": "Monday close",
+            "value": 123.62,
+            "display": "$123.62",
+            "highlight": true,
+            "logo": "NVDA"
+          }
+        ],
+        "badge": "−48%"
+      },
+      "voice": "Monday's close of $123.62 sits 48% below its October record.",
+      "seconds": 5.2
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Probes could"
+        },
+        {
+          "t": "take a long time.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 14 2026 (BofA note)",
+      "props": {
+        "n": 1,
+        "title": "Scrutiny",
+        "steps": [
+          "SEC, Justice, Commerce probes",
+          "Slow to resolve, BofA says",
+          "Target cut to $180"
+        ],
+        "stat": {
+          "value": "3",
+          "label": "federal agencies investigating"
+        },
+        "logo": "NVDA"
+      },
+      "voice": "The bank cut it because scrutiny of Nvidia may take long to resolve.",
+      "seconds": 6.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Customers make"
+        },
+        {
+          "t": "their own chips.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 14 2026 (BofA note; Broadcom fiscal Q4)",
+      "props": {
+        "n": 2,
+        "title": "Custom chips",
+        "steps": [
+          "Big tech designs own chips",
+          "Broadcom helps build them",
+          "Nvidia's share at risk"
+        ],
+        "stat": {
+          "value": "+245%",
+          "label": "Broadcom AI chip sales, last quarter"
+        }
+      },
+      "voice": "It also warns big customers now design their own chips, with Broadcom's help.",
+      "seconds": 5.8
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "A data center"
+        },
+        {
+          "t": "paused over funding.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a half-built steel warehouse frame on a muddy hillside at dusk, an idle yellow crane beside it, puddles reflecting the grey sky"
+      },
+      "voice": "And Nvidia-backed Nscale paused a data center build over funding, Reuters reports.",
+      "seconds": 5.8
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Sales still"
+        },
+        {
+          "t": "up 103%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 14 2026 (quarter to Oct 25); our math",
+      "props": {
+        "left": {
+          "name": "Sales, last quarter",
+          "value": "+103%",
+          "caption": "$115.8B vs a year ago",
+          "logo": "NVDA"
+        },
+        "right": {
+          "name": "Shares since record",
+          "value": "−48%",
+          "caption": "Oct 6 to Dec 14"
+        },
+        "winner": "left"
+      },
+      "voice": "Still, Nvidia's sales more than doubled last quarter, up 103% from a year ago.",
+      "seconds": 6.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next:"
+        },
+        {
+          "t": "Thursday's hearing.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Reuters via Virginia Business, Dec 14 2026",
+      "props": {
+        "day": "THU",
+        "date": "DEC 17",
+        "event": "Senate hearing",
+        "note": "How China got access to top Nvidia chips",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "On Thursday, Commerce chief Howard Lutnick faces senators on how China got Nvidia's top chips.",
+      "seconds": 6.4
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Nvidia's one-year low",
+        "items": [
+          "−3.1% to $123.62",
+          "BofA target $280 → $180",
+          "Sales still up 103%",
+          "Dec 17: Senate hearing"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Nvidia stock fell 3.1% Monday to $123.62, a 52-week low and about 48% under its October record, after Bank of America cut its price target to $180 from $280.\nThe bank kept its Buy rating but cited federal probes that could take a long time to resolve, customers designing their own chips, and tighter funding for AI cloud builders. Still, Nvidia's sales rose 103% last quarter. Next: Commerce chief Howard Lutnick faces senators on Thursday over China's access to Nvidia chips.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvidia #nvda #semiconductors #chipstocks #aichips\n\nSources: Investing.com (Dec 14), The Motley Fool (Dec 14), JKN (Dec 14), Reuters via Virginia Business (Dec 14). Not investment advice."
+  }
+}
