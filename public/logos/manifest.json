@@ -1564,6 +1564,11 @@
   "tile": "light",
   "source": "nvstly/icons@3ba2624"
  },
+ "NET": {
+  "name": "Cloudflare",
+  "tile": "light",
+  "source": "nvstly/icons@main"
+ },
  "NFLX": {
   "name": "Netflix",
   "tile": "light",

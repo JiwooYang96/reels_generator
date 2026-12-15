@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-15",
+  "title": "Cloudflare +10% on a mystery $8.6B AI customer",
+  "story": "Cloudflare jumped 10% because an unnamed AI company will pay it $8.6 billion over seven years for everyday computing power, which also ties much of its future to one customer.",
+  "structure": "myth vs fact (big AI deals mean graphics chips; this one buys ordinary processors)",
+  "hookFamily": "curiosity gap + number (a mystery customer, +10%)",
+  "music": "lift",
+  "post": {
+    "caption": "Cloudflare stock jumped 10% on Tuesday to $343.54 after it signed its biggest deal ever, with an AI company it won't name.\nThe customer agreed to pay more than $8.6 billion over seven years, mostly for ordinary processors (CPUs) rather than the graphics chips that train AI. Cloudflare says AI agents, software that completes tasks for you, need lots of them. The catch: it must first spend about $2.3 billion on equipment, and its filing warns that much of its future revenue could depend on this one customer. The S&P 500 fell 1.3% the same day.\n\nGet this week's five, free every Saturday → link in bio.\n\n#cloudflare #cloudflarestock #aistocks #aiagents #stockmarket\n\nSources: Cloudflare 8-K (Dec 14), Yahoo Finance (Dec 15), The Next Web (Dec 14), 24/7 Wall St. (Dec 15), FinanceFeeds (Dec 15), Unusual Whales (Dec 15). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [{"t": "Cloudflare +10%:"}, {"t": "mystery customer.", "key": true, "br": true}],
+      "props": {"ticker": "NET", "big": "$8.6B", "sub": "deal with an unnamed AI company", "tone": "good"},
+      "voice": "Cloudflare jumped 10%, but won't name the customer.",
+      "seconds": 3.4
+    },
+    {
+      "type": "headline",
+      "caption": [{"t": "Its biggest"}, {"t": "deal ever.", "key": true, "br": true}],
+      "source": "Yahoo Finance, Dec 15 2026",
+      "props": {"outlet": "Yahoo Finance", "date": "Dec 15, 2026", "text": "Cloudflare stock jumps after landing an $8.6B AI deal, its biggest ever", "highlight": "$8.6B AI deal"},
+      "voice": "Cloudflare, known for protecting websites, just signed its biggest deal ever.",
+      "seconds": 5.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [{"t": "Why it jumped:"}, {"t": "$8.6 billion.", "key": true, "br": true}],
+      "source": "Cloudflare 8-K, Dec 14 2026; Yahoo Finance, Dec 15 2026",
+      "props": {
+        "n": 1,
+        "title": "Why shares jumped",
+        "steps": ["Unnamed AI firm signs", "Seven years of payments", "Shares close up 10%"],
+        "stat": {"value": "$8.6B+", "label": "contract value over seven years, per Cloudflare"},
+        "logo": "NET"
+      },
+      "voice": "Shares rose because an AI firm will pay $8.6 billion over seven years.",
+      "seconds": 6.0
+    },
+    {
+      "type": "compareBars",
+      "caption": [{"t": "One customer,"}, {"t": "40% of sales.", "key": true, "br": true}],
+      "source": "Cloudflare 8-K, Dec 14; 24/7 Wall St., Dec 15 2026",
+      "props": {
+        "title": "Dollars per year",
+        "bars": [
+          {"label": "2026 sales", "value": 2.99, "display": "$2.99B"},
+          {"label": "This deal", "value": 1.2, "display": "$1.2B+", "highlight": true}
+        ],
+        "badge": "~40%"
+      },
+      "voice": "Each year of it equals about 40% of Cloudflare's expected 2026 sales.",
+      "seconds": 6.0
+    },
+    {
+      "type": "versus",
+      "caption": [{"t": "Not AI chips."}, {"t": "Ordinary ones.", "key": true, "br": true}],
+      "source": "The Next Web, Dec 14 2026",
+      "props": {
+        "left": {"name": "Graphics chips", "value": "GPUs", "caption": "train AI models"},
+        "right": {"name": "Ordinary processors", "value": "CPUs", "caption": "$7.9B of this deal", "logo": "NET"},
+        "winner": "right"
+      },
+      "voice": "The money buys ordinary processors, called CPUs, not the graphics chips that train AI.",
+      "seconds": 6.2
+    },
+    {
+      "type": "illustration",
+      "caption": [{"t": "AI agents"}, {"t": "need them.", "key": true, "br": true}],
+      "props": {"subject": "a long row of small tin wind-up robots busily carrying wooden crates across a sunny workshop floor"},
+      "voice": "Cloudflare says AI agents, software that completes tasks, run on those everyday processors.",
+      "seconds": 6.2
+    },
+    {
+      "type": "counter",
+      "caption": [{"t": "But first,"}, {"t": "it has to spend.", "key": true, "br": true}],
+      "source": "Cloudflare 8-K, Dec 14 2026",
+      "props": {"label": "New equipment Cloudflare must buy", "to": 2.3, "decimals": 1, "prefix": "$", "suffix": "B", "tone": "bad", "sub": "about half of it this quarter; it holds $5.1B", "logo": "NET"},
+      "voice": "First, Cloudflare must spend about $2.3 billion on equipment, from its own cash.",
+      "seconds": 6.2
+    },
+    {
+      "type": "illustration",
+      "caption": [{"t": "The catch:"}, {"t": "one customer.", "key": true, "br": true}],
+      "props": {"subject": "a wide stone bridge balanced on one single tall pillar rising out of a deep misty valley"},
+      "voice": "Still, its filing warns that much of its future revenue could depend on one customer.",
+      "seconds": 6.2
+    },
+    {
+      "type": "calendarCta",
+      "caption": [{"t": "First delivery:"}, {"t": "45% by June 30.", "key": true, "br": true}],
+      "props": {"day": "WED", "date": "Jun 30", "event": "About 45% of the computing power due", "note": "In 2027; the rest is due by year-end"},
+      "voice": "Cloudflare must deliver about 45% to its mystery customer by the end of June.",
+      "seconds": 6.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {"variant": "save", "title": "Cloudflare's mystery customer", "items": ["Shares +10% in a day", "$8.6B over seven years", "Buys CPUs, not AI chips", "Catch: one big customer"]},
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
