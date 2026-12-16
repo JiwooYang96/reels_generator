@@ -12,7 +12,7 @@
     {
       "type": "open.illustration",
       "caption": [{"t": "Salesforce −2.7%:"}, {"t": "AI wants its money.", "key": true, "br": true}],
-      "props": {"subject": "a shiny robotic arm lifting the biggest slice out of a round golden pie on a wooden table", "ticker": "CRM", "big": "38%", "sub": "of tech chiefs expect software cuts", "tone": "bad"},
+      "props": {"subject": "a shiny robotic arm lifting the biggest slice out of a round golden pie on a wooden table", "ticker": "CRM", "big": "38%", "sub": "expect software cuts", "tone": "bad"},
       "voice": "Salesforce lost 3% on an AI budget warning.",
       "seconds": 3.7
     },
@@ -50,7 +50,7 @@
     {
       "type": "illustration",
       "caption": [{"t": "One budget,"}, {"t": "more mouths.", "key": true, "br": true}],
-      "props": {"subject": "three hungry seagulls pulling at one small loaf of bread on a wooden pier"},
+      "props": {"subject": "three hungry baby birds with open beaks in one nest around a single small berry"},
       "voice": "KeyBanc says AI, security and hardware are now competing for the same company budgets.",
       "seconds": 6.2
     },
