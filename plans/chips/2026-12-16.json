@@ -1,0 +1,259 @@
+{
+  "id": "chips-2026-12-16",
+  "handle": "@5beforemonday",
+  "title": "AMD +9.3%: the dinner nobody confirmed",
+  "story": "AMD jumped 9.3% because China said Trump offered to sell it more U.S. chips, which matters for a company with 22% of sales there, but Washington has not confirmed it.",
+  "structure": "timeline (dinner Tuesday, jump Wednesday, hearing Thursday)",
+  "hookFamily": "number + unconfirmed cause (+$64B, only Beijing is talking)",
+  "music": "lift",
+  "scenes": [
+    {
+      "type": "open.ticker",
+      "caption": [
+        {
+          "t": "AMD +9.3%:"
+        },
+        {
+          "t": "on Beijing's word.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "+$64B",
+        "sub": "AMD value, our estimate",
+        "tone": "good",
+        "tickers": [
+          {
+            "s": "AMD",
+            "v": "+9.3%"
+          },
+          {
+            "s": "MU",
+            "v": "+7.9%"
+          },
+          {
+            "s": "NVDA",
+            "v": "+3.4%"
+          },
+          {
+            "s": "AVGO",
+            "v": "+3.1%"
+          }
+        ]
+      },
+      "voice": "AMD gained $64 billion after Trump met Xi.",
+      "seconds": 3.7
+    },
+    {
+      "type": "illustration",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Only one side"
+        },
+        {
+          "t": "is talking.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a round dining table set for two with two empty wooden chairs, a tall candle burning and a covered silver serving dish in the middle"
+      },
+      "voice": "But only Beijing is talking.",
+      "seconds": 3.4
+    },
+    {
+      "type": "scoreboard",
+      "caption": [
+        {
+          "t": "Chips rallied."
+        },
+        {
+          "t": "AMD led them.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool; The Company Chronicle, Dec 16 2026",
+      "props": {
+        "title": "Wednesday's close",
+        "rows": [
+          {
+            "name": "AMD",
+            "value": "+9.3%",
+            "up": true,
+            "hero": true,
+            "logo": "AMD"
+          },
+          {
+            "name": "Micron",
+            "value": "+7.9%",
+            "up": true,
+            "logo": "MU"
+          },
+          {
+            "name": "Chip index (SOX)",
+            "value": "+6.0%",
+            "up": true
+          },
+          {
+            "name": "Nvidia",
+            "value": "+3.4%",
+            "up": true,
+            "logo": "NVDA"
+          }
+        ],
+        "footnote": "AMD closed at $454.45"
+      },
+      "voice": "AMD closed up 9.3%, more than the 6% jump for chip stocks overall.",
+      "seconds": 6.0
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Why: the word"
+        },
+        {
+          "t": "from Beijing.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "ABC News (Australia), Dec 16 2026",
+      "props": {
+        "outlet": "ABC News (Australia)",
+        "date": "Dec 16, 2026",
+        "text": "Trump reportedly says US willing to export more chips to China, during dinner with Xi at end of G20 summit",
+        "highlight": "willing to export more chips"
+      },
+      "voice": "Shares rose because China said Trump is willing to sell it more U.S. chips.",
+      "seconds": 6.0
+    },
+    {
+      "type": "donut",
+      "caption": [
+        {
+          "t": "Why AMD cares:"
+        },
+        {
+          "t": "22% of sales.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "AMD 2025 annual report, via TradingKey and BloFin",
+      "props": {
+        "title": "AMD's 2025 sales",
+        "segments": [
+          {
+            "label": "China and Hong Kong",
+            "value": 22.4,
+            "highlight": true
+          },
+          {
+            "label": "Everywhere else",
+            "value": 77.6
+          }
+        ],
+        "center": "22%",
+        "centerSub": "$7.75B billed"
+      },
+      "voice": "That matters because 22% of AMD's sales last year came from China and Hong Kong.",
+      "seconds": 6.2
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Limits have"
+        },
+        {
+          "t": "cost it before.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool via Yahoo Finance, Dec 16 2026",
+      "props": {
+        "n": 1,
+        "title": "What limits cost AMD",
+        "steps": [
+          "US requires export licenses",
+          "China sales need approval",
+          "AMD takes a big charge"
+        ],
+        "stat": {
+          "value": "$800M",
+          "label": "inventory and related charges after April 2025"
+        },
+        "logo": "AMD"
+      },
+      "voice": "AMD took about $800 million in charges from export licenses Washington began requiring last year.",
+      "seconds": 6.3
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "No chip named."
+        },
+        {
+          "t": "No U.S. word yet.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a sealed cream envelope with a round red wax seal resting on a silver tray beside a burning candle"
+      },
+      "voice": "But Beijing named no chips, and the White House hasn't confirmed the offer.",
+      "seconds": 5.8
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next test:"
+        },
+        {
+          "t": "Thursday, 9 a.m.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "PBS News, Dec 16 2026",
+      "props": {
+        "day": "THU",
+        "date": "DEC 17",
+        "event": "Lutnick testifies",
+        "note": "Senate panel on chip exports",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "AMD's next test is Thursday, when senators question the Commerce chief on chip exports.",
+      "seconds": 6.5
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "AMD up $64B",
+        "items": [
+          "+9.3% to $454.45",
+          "22% of sales: China",
+          "No White House word",
+          "Dec 17: the hearing"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "AMD stock jumped 9.3% Wednesday to $454.45 after China said President Trump told Xi Jinping the U.S. is willing to export more chips to China.\nChina and Hong Kong customers made up about 22% of AMD's 2025 sales, so looser export limits would matter. But the account comes from Beijing only: it named no specific chips, and the White House had not confirmed it as of Wednesday afternoon. The wider chip index rose 6%, and Apple's $8.5 billion memory deal with Micron helped the mood too. Next: Commerce chief Howard Lutnick testifies to the Senate Banking Committee on Thursday at 9 a.m. ET.\n\nGet this week's five, free every Saturday → link in bio.\n\n#amd #amdstock #semiconductors #chipstocks #exportcontrols\n\nSources: The Motley Fool (Dec 16), ABC News Australia (Dec 16), ABC News (Dec 16), Forbes (Dec 16), The Company Chronicle (Dec 16), MarketBeat (Dec 16), TradingKey (AMD 2025 sales by region), PBS News (Dec 16). The $64 billion is our estimate: $38.66 a share times about 1.66 billion shares. Not investment advice."
+  }
+}
