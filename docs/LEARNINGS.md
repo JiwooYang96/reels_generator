@@ -1,6 +1,6 @@
 # What works on @fivebeforemonday
 
-_Updated 2026-12-16T06:07+00:00 by `scripts/reelanalyze.py` from Instagram insights. The daily task reads this before writing._
+_Updated 2026-12-16T21:24+00:00 by `scripts/reelanalyze.py` from Instagram insights. The daily task reads this before writing._
 
 ## Rules from our own data
 
@@ -44,8 +44,8 @@ _Updated 2026-12-16T06:07+00:00 by `scripts/reelanalyze.py` from Instagram insig
 | C 49 | [2026-11-20](https://www.instagram.com/reel/Df-0gw_Ey0d/) | 10 | 25% | 3.9s (14%) | 0.0% | middle of the pack |
 | C 49 | [special-2026-11-16-netflix](https://www.instagram.com/reel/Dfza0XTnBBG/) | 6 | 0% | 6.5s (21%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. Watched but not shared: the payoff or the reason to send it is weak. |
 | C 46 | [2026-12-14](https://www.instagram.com/reel/Dg8lnyDg7OH/) | 17 | 33% | 3.5s (6%) | 0.0% | still settling (<48 h) MIDDLE problem: hook held (33%) but the average viewer left at 3.5s, scene 1 (open.illustration, 0-4s): "Oracle burned $24 billion but still rose.". |
-| C 46 | [2026-12-15](https://www.instagram.com/reel/Dg_KWCthHkG/) | 1 | 100% | 2.8s (5%) | 0.0% | still settling (<48 h) MIDDLE problem: hook held (100%) but the average viewer left at 2.8s, scene 1 (open.logo, 0-4s): "Cloudflare jumped 10%, but won't name the customer.". Held well but low reach: distribution (topic, cover, timing), not the hook. |
 | C 44 | [2026-12-05](https://www.instagram.com/reel/DglagnMMlhS/) | 2 | 50% | 2.0s (6%) | 0.0% | MIDDLE problem: hook held (50%) but the average viewer left at 2.0s, scene 2 (counter, 2-3s): "Not mainly from its outage.". Held well but low reach: distribution (topic, cover, timing), not the hook. |
+| C 42 | [2026-12-15](https://www.instagram.com/reel/Dg_KWCthHkG/) | 2 | 50% | 2.4s (5%) | 0.0% | still settling (<48 h) MIDDLE problem: hook held (50%) but the average viewer left at 2.4s, scene 1 (open.logo, 0-4s): "Cloudflare jumped 10%, but won't name the customer.". Held well but low reach: distribution (topic, cover, timing), not the hook. |
 | C 40 | [2026-12-07](https://www.instagram.com/reel/Dgqj-MABMgC/) | 17 | 18% | 2.6s (9%) | 0.0% | HOOK problem: only 18% stayed past 3 s. Check the first frame, the cover and line 1. |
 | D 37 | [2026-12-12](https://www.instagram.com/reel/Dg3b_--ijiQ/) | 10 | 25% | 2.4s (5%) | 0.0% | MIDDLE problem: hook held (25%) but the average viewer left at 2.4s, scene 1 (open.illustration, 0-3s): "Fox lost the World Cup to Netflix.". |
 | D 33 | [2026-11-25](https://www.instagram.com/reel/DgLqaZ6hPj9/) | 4 | 0% | 3.0s (10%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
