@@ -1,0 +1,276 @@
+{
+  "id": "2026-12-17",
+  "title": "Robinhood +12%: it wants a bank",
+  "story": "Robinhood jumped 12% after it applied to open a national trust bank that would hold customers' crypto but take no deposits, even as its crypto trading has nearly halved.",
+  "structure": "versus (the crypto trust bank it wants vs an everyday bank)",
+  "hookFamily": "contradiction (jumped 12% on a bank that can't take deposits)",
+  "music": "lift",
+  "post": {
+    "caption": "Robinhood stock jumped 12.1% on Thursday to $72.43 after it applied for a national trust bank charter, on a day the Nasdaq rose 4.1% and bitcoin rebounded too.\nThe bank would hold customers' crypto under one national rulebook instead of state licenses. It couldn't take deposits or make loans, and Robinhood didn't ask for FDIC insurance. It's the company's second try: it applied for a full bank charter in 2019, then withdrew. The catch: its crypto trading volume fell 48% in November from a year earlier. Public comments close January 7, and approval isn't guaranteed.\n\nGet this week's five, free every Saturday → link in bio.\n\n#robinhood #robinhoodstock #hoodstock #cryptonews #stockmarket\n\nSources: Yahoo Finance (Dec 17), Benzinga (Dec 17), Around Prague closing prices (Dec 17), The Crypto Basic (Dec 17), Unusual Whales (Dec 17). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Robinhood +12%:"
+        },
+        {
+          "t": "it wants a bank.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a huge round steel bank vault door swung wide open, bare empty shelves inside the vault",
+        "ticker": "HOOD",
+        "big": "+12%",
+        "sub": "in one day",
+        "tone": "good"
+      },
+      "voice": "Robinhood jumped 12% on a bank plan.",
+      "seconds": 3.4
+    },
+    {
+      "type": "stampList",
+      "caption": [
+        {
+          "t": "A bank with"
+        },
+        {
+          "t": "no deposits?",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 17 2026",
+      "props": {
+        "windowTitle": "Robinhood National Trust Bank",
+        "stamp": "NO",
+        "rows": [
+          {
+            "name": "Hold crypto",
+            "value": "Yes",
+            "stamped": false
+          },
+          {
+            "name": "Take deposits",
+            "value": "",
+            "stamped": true
+          },
+          {
+            "name": "Make loans",
+            "value": "",
+            "stamped": true
+          }
+        ],
+        "footnote": "Proposed; not yet approved"
+      },
+      "voice": "But this bank can't take deposits.",
+      "seconds": 3.2,
+      "hook": true
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Triple the"
+        },
+        {
+          "t": "Nasdaq's day.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Around Prague, closing prices, Dec 17 2026",
+      "props": {
+        "title": "Thursday's gains",
+        "bars": [
+          {
+            "label": "S&P 500",
+            "value": 3.19,
+            "display": "+3.2%"
+          },
+          {
+            "label": "Nasdaq",
+            "value": 4.14,
+            "display": "+4.1%"
+          },
+          {
+            "label": "Robinhood",
+            "value": 12.12,
+            "display": "+12.1%",
+            "highlight": true
+          }
+        ]
+      },
+      "voice": "That's nearly three times the Nasdaq's 4.1% gain, on a strong day.",
+      "seconds": 6.2
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Why it jumped:"
+        },
+        {
+          "t": "a bank filing.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; Benzinga, Dec 17 2026",
+      "props": {
+        "n": 1,
+        "title": "Why shares jumped",
+        "steps": [
+          "Files for a national trust bank",
+          "It would hold customers' crypto",
+          "Shares close up 12%"
+        ],
+        "logo": "HOOD",
+        "stat": {
+          "value": "28 of 56",
+          "label": "bank bids approved since 2025"
+        }
+      },
+      "voice": "Shares jumped after Robinhood applied to open a national trust bank for customers' crypto.",
+      "seconds": 6.2
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "The coins it"
+        },
+        {
+          "t": "would guard.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Robinhood Q3 filing, via The Crypto Basic, Dec 17 2026",
+      "props": {
+        "label": "Crypto Robinhood holds for customers",
+        "to": 37.9,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "gold",
+        "sub": "as of September 30, 2026",
+        "logo": "HOOD"
+      },
+      "voice": "A trust bank keeps assets safe; customers held $37.9 billion of crypto in September.",
+      "seconds": 6.2
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "One rulebook,"
+        },
+        {
+          "t": "nationwide.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "one large shiny brass key lying beside a tangled heap of many small rusty keys on a wooden table"
+      },
+      "voice": "What Robinhood would gain is one national rulebook, instead of licenses state by state.",
+      "seconds": 6.0
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "Its second try"
+        },
+        {
+          "t": "at a bank.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; Benzinga, Dec 17 2026",
+      "props": {
+        "items": [
+          {
+            "label": "2019",
+            "value": "Withdrew"
+          },
+          {
+            "label": "2026",
+            "value": "Tries again"
+          }
+        ],
+        "note": "The 2019 bid was for a full bank. This one is narrower.",
+        "noteHighlight": "narrower"
+      },
+      "voice": "It's the second try: Robinhood applied for a full bank charter in 2019, then withdrew.",
+      "seconds": 6.2
+    },
+    {
+      "type": "lineMove",
+      "caption": [
+        {
+          "t": "Still, crypto"
+        },
+        {
+          "t": "trading is down.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Robinhood November data, via Benzinga, Dec 17 2026",
+      "props": {
+        "title": "Robinhood crypto trading volume",
+        "startLabel": "Nov 2025",
+        "direction": "down",
+        "badge": "−48%"
+      },
+      "voice": "Still, customers are trading less crypto: November volume fell 48% from a year earlier.",
+      "seconds": 6.2
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next: the public"
+        },
+        {
+          "t": "weighs in.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; Unusual Whales, Dec 17 2026",
+      "props": {
+        "day": "JAN",
+        "date": "7",
+        "event": "Public comments close",
+        "note": "No decision date set; approval isn't guaranteed"
+      },
+      "voice": "Public comments close January 7, then regulators decide whether Robinhood gets its bank.",
+      "seconds": 6.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Robinhood's bank, explained",
+        "items": [
+          "Shares +12% in a day",
+          "Bid: a crypto trust bank",
+          "No deposits, no loans",
+          "Catch: volume down 48%"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
