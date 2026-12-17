@@ -56,7 +56,7 @@ jobs:
             pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
             pip install --quiet chatterbox-tts numpy soundfile mido pillow
           else
-            pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+            pip install --quiet "torch<2.16" --index-url https://download.pytorch.org/whl/cpu
             pip install --quiet numpy soundfile mido pillow "kokoro>=0.9"
           fi
           npm ci
