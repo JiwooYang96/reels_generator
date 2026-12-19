@@ -25,11 +25,12 @@
         }
       ],
       "props": {
-        "subject": "a tall tower of stacked gold coins rising above a quiet harbour town at dawn, seagulls circling its top",
+        "subject": "a tall tower of stacked gold coins rising above a quiet harbour town at dawn, seagulls circling its top, the painting filling the whole frame edge to edge",
         "style": "riso",
         "big": "+12.8%",
         "sub": "Friday, to a record $155.07",
-        "tone": "good"
+        "tone": "good",
+        "seed": "v2"
       },
       "voice": "Anthropic broke $2 trillion.",
       "seconds": 3.2
