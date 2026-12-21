@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-21",
+  "title": "Anthropic's Nasdaq-100 debut",
+  "story": "Anthropic sank nearly 12% on its first day in the Nasdaq-100 because index funds had already bought on Friday, then buyers returned and it closed down 4.2%.",
+  "structure": "single number (the 12% debut-day drop: why the index buying was already spent, what else weighed, the comeback, the January 5 unlock)",
+  "hookFamily": "contradiction (joined the index funds must own, still sank 12%; the buying was already done)",
+  "music": "tense",
+  "post": {
+    "caption": "Anthropic stock fell as much as 11.9% on Monday, its first day in the Nasdaq-100, before closing down 4.2% at $148.50 (Chip Dispatch).\nWhy: the index buying had already happened. Funds that track the Nasdaq-100 bought before Monday, sending shares up 12.8% to a record $155.07 on Friday (Benzinga), and Interactive Brokers' Steve Sosnick said giving back most of that gain was \"not at all unreasonable\" (Reuters via The Spokesman-Review). Nvidia also publicly criticized Anthropic's plan to restrict outside research access to some future Claude models, and reports said a $45 billion data center being built for it in West Virginia had partly collapsed (Benzinga, Yahoo Finance). Next: up to 303 million more shares become eligible for sale on January 5.\n\nGet this week's five, free every Saturday → link in bio.\n\n#anthropic #anthropicstock #nasdaq100 #aistocks #stockmarket\n\nSources: Benzinga (Dec 21), The Spokesman-Review / Reuters (Dec 21), Yahoo Finance (Dec 21), Chip Dispatch (Dec 21), Money365 (Dec 16). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.spotlight",
+      "caption": [
+        {
+          "t": "−12%",
+          "key": true
+        },
+        {
+          "t": "on its"
+        },
+        {
+          "t": "Nasdaq-100 debut.",
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "−11.9%",
+        "sub": "Anthropic at Monday's low",
+        "tone": "bad"
+      },
+      "voice": "Anthropic sank 12% on its first Nasdaq-100 day.",
+      "seconds": 3.7
+    },
+    {
+      "type": "illustration",
+      "hook": true,
+      "caption": [
+        {
+          "t": "The funds"
+        },
+        {
+          "t": "bought Friday.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a long row of empty wicker baskets on a wooden conveyor belt in a quiet barn, a few gold coins scattered on the straw floor"
+      },
+      "voice": "Funds already bought it Friday.",
+      "seconds": 2.9
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Friday: +13%,"
+        },
+        {
+          "t": "a record $155.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga, Dec 21 2026",
+      "props": {
+        "label": "Anthropic shares, Friday Dec 18",
+        "from": 0,
+        "to": 12.8,
+        "decimals": 1,
+        "sign": "+",
+        "suffix": "%",
+        "tone": "good",
+        "sub": "a record close at $155.07"
+      },
+      "voice": "On Friday it jumped 13% to a record $155, as those funds bought ahead.",
+      "seconds": 6.0
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "The why:"
+        },
+        {
+          "t": "buying already done.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Reuters via The Spokesman-Review; Yahoo Finance, Dec 21 2026",
+      "props": {
+        "n": 1,
+        "title": "Why it fell on day one",
+        "steps": [
+          "Funds bought before Monday",
+          "Friday's jump priced it in",
+          "Investors cashed in Monday"
+        ],
+        "stat": {
+          "value": "$12.8B",
+          "label": "index buying JPMorgan expected"
+        }
+      },
+      "voice": "Why: Friday's jump was index buying, Interactive Brokers said, and investors cashed in Monday.",
+      "seconds": 6.0
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Nvidia criticized"
+        },
+        {
+          "t": "its research limits.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga, Dec 21 2026",
+      "props": {
+        "outlet": "Benzinga",
+        "date": "Dec 21, 2026",
+        "text": "Anthropic will restrict external access to certain future Claude models; Nvidia publicly criticized the decision",
+        "highlight": "restrict external access"
+      },
+      "voice": "Nvidia publicly criticized its plan to restrict research use of future Claude models.",
+      "seconds": 5.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "A $45B data center"
+        },
+        {
+          "t": "partly collapsed.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Financial Times via Yahoo Finance, Dec 21 2026",
+      "props": {
+        "subject": "a half-built steel frame of a huge warehouse on wooded hills, one corner of bent steel beams collapsed into the mud under a grey winter sky"
+      },
+      "voice": "Reports said part of a $45 billion data center being built for it collapsed.",
+      "seconds": 6.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Still, it closed"
+        },
+        {
+          "t": "down just 4.2%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Chip Dispatch, Dec 21 2026",
+      "props": {
+        "label": "Anthropic, Monday close",
+        "sublabel": "down 4.2%, after a low of $136.66",
+        "oldValue": "$155.07",
+        "newValue": "$148.50"
+      },
+      "voice": "Still, buyers returned: it closed at $148.50, down 4.2% from Friday's record.",
+      "seconds": 5.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next test:"
+        },
+        {
+          "t": "January 5.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "TUE",
+        "date": "Jan 5",
+        "event": "303M more shares can be sold",
+        "note": "IPO lock-up ends for a second group"
+      },
+      "voice": "Next, Anthropic faces up to 303 million more sellable shares on January 5.",
+      "seconds": 5.6
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Anthropic's Nasdaq-100 debut",
+        "items": [
+          "Low: −11.9% on day one",
+          "Why: funds bought Friday",
+          "Close: −4.2%, at $148.50",
+          "Next: Jan 5 share unlock"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
