@@ -1,0 +1,274 @@
+{
+  "id": "2026-12-18",
+  "title": "Tesla +7%: driverless permit",
+  "story": "Tesla rose 7% in two days after California confirmed it is reviewing Tesla's request to test cars with nobody inside, though charging fares needs two more approvals.",
+  "structure": "myth vs fact (a driverless permit sounds like robotaxis; it only allows testing)",
+  "hookFamily": "number + open question (+7% on a permit still pending, no date)",
+  "music": "lift",
+  "post": {
+    "caption": "Tesla stock rose 3.5% on Friday to $389.31, its second straight gain, after California's DMV confirmed it is reviewing Tesla's application to test cars with nobody behind the wheel.\nIt's the only driverless testing application under review, and approval would make Tesla the seventh company allowed to test that way in the state. The catch: a testing permit doesn't allow fares. Paid robotaxi rides need a DMV deployment permit and a separate state utilities commission approval. Waymo took 57 months from its first driverless testing permit to charging fares in San Francisco. The DMV gave no decision date; Seaport also raised its price target to $483.\n\nGet this week's five, free every Saturday → link in bio.\n\n#tesla #teslastock #tslastock #robotaxi #stockmarket\n\nSources: Sacramento Bee via Yahoo News (Dec 17), EVXL (Dec 17), Investing.com (Dec 18), MarketBeat (Dec 18), Kalkine (Dec 18), Motley Fool (Dec 18). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Tesla +7%:"
+        },
+        {
+          "t": "driverless permit.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "an empty cream leather car seat seen from the side, sunlight pouring through the open window, a sunny coastal highway and blue sea outside",
+        "ticker": "TSLA",
+        "big": "+7%",
+        "sub": "in two days",
+        "tone": "good"
+      },
+      "voice": "Tesla gained 7% on a permit still pending.",
+      "seconds": 3.6
+    },
+    {
+      "type": "stampList",
+      "caption": [
+        {
+          "t": "No decision"
+        },
+        {
+          "t": "date yet.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Sacramento Bee via Yahoo News, Dec 17 2026",
+      "props": {
+        "windowTitle": "California DMV: Tesla",
+        "stamp": "PENDING",
+        "rows": [
+          {
+            "name": "Test with a safety driver",
+            "value": "Has it",
+            "stamped": false
+          },
+          {
+            "name": "Test with nobody inside",
+            "value": "",
+            "stamped": true
+          }
+        ],
+        "footnote": "Applied in November; the DMV gave no timeline"
+      },
+      "voice": "California set no date.",
+      "seconds": 2.6,
+      "hook": true
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Nearly double"
+        },
+        {
+          "t": "the Nasdaq.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Investing.com; Motley Fool, Dec 18 2026",
+      "props": {
+        "title": "Friday's gains",
+        "bars": [
+          {
+            "label": "S&P 500",
+            "value": 1.46,
+            "display": "+1.5%"
+          },
+          {
+            "label": "Nasdaq",
+            "value": 1.92,
+            "display": "+1.9%"
+          },
+          {
+            "label": "Tesla",
+            "value": 3.53,
+            "display": "+3.5%",
+            "highlight": true
+          }
+        ]
+      },
+      "voice": "Shares rose 3.5% on Friday, a second straight gain and nearly double the Nasdaq's.",
+      "seconds": 5.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Why it rose:"
+        },
+        {
+          "t": "the DMV review.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Sacramento Bee via Yahoo News; EVXL, Dec 17 2026",
+      "props": {
+        "n": 1,
+        "title": "Why shares rose",
+        "steps": [
+          "Tesla asks to test driverless",
+          "California DMV confirms review",
+          "Shares up two days running"
+        ],
+        "logo": "TSLA",
+        "stat": {
+          "value": "1 of 1",
+          "label": "driverless test bids under review"
+        }
+      },
+      "voice": "They rose because California's DMV confirmed it's reviewing Tesla's bid to test driverless cars.",
+      "seconds": 6.4
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "It would be"
+        },
+        {
+          "t": "number seven.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Sacramento Bee via Yahoo News, Dec 17 2026",
+      "props": {
+        "label": "Companies cleared to test with nobody aboard",
+        "to": 7,
+        "tone": "gold",
+        "sub": "if Tesla is approved; six hold the permit now",
+        "logo": "TSLA"
+      },
+      "voice": "If approved, Tesla would be the seventh company testing there with nobody aboard.",
+      "seconds": 6.0
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "The safety"
+        },
+        {
+          "t": "driver goes.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a pair of brown leather driving gloves left on an empty car seat, warm sunlight through the side window"
+      },
+      "voice": "That would let Tesla take the safety driver out of its California test cars.",
+      "seconds": 6.0
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Fares need"
+        },
+        {
+          "t": "two more OKs.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "EVXL, Dec 17 2026",
+      "props": {
+        "left": {
+          "name": "Testing",
+          "value": "Step 1",
+          "caption": "DMV driverless permit"
+        },
+        "right": {
+          "name": "Paid rides",
+          "value": "+2 steps",
+          "caption": "DMV deployment + state utilities board"
+        },
+        "winner": "none"
+      },
+      "voice": "But testing isn't a robotaxi business: charging fares needs two more state approvals.",
+      "seconds": 6.0
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "Waymo's wait:"
+        },
+        {
+          "t": "57 months.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "EVXL, Dec 17 2026",
+      "props": {
+        "items": [
+          {
+            "label": "2018",
+            "value": "Test permit"
+          },
+          {
+            "label": "2023",
+            "value": "Paid rides"
+          }
+        ],
+        "note": "Waymo's driverless test permit to fares in San Francisco: 57 months.",
+        "noteHighlight": "57 months"
+      },
+      "voice": "Waymo needed 57 months to go from that same permit to paid rides.",
+      "seconds": 5.8
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next: the"
+        },
+        {
+          "t": "delivery count.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "JAN",
+        "date": "early",
+        "event": "Q4 deliveries report",
+        "note": "The DMV set no date for its permit decision"
+      },
+      "voice": "Next, Tesla reports quarterly deliveries in early January; the permit decision has no date.",
+      "seconds": 6.4
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Tesla's permit, explained",
+        "items": [
+          "Shares +7% in two days",
+          "DMV reviews its bid",
+          "Fares need 2 more OKs",
+          "Waymo took 57 months"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}

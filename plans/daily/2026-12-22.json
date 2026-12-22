@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-22",
+  "title": "Meta and the WhatsApp AI probes",
+  "story": "Meta shut rival AI assistants out of WhatsApp and launched its own, Muse; India is now the third regulator to push back, yet the stock still rose 1.3%.",
+  "structure": "escalation -> rehook -> open loop (the block, India's stake, the complaint, EU then UK then India, the UK fine, the small revenue at stake, the rally, late January)",
+  "hookFamily": "number + named mechanism (rose 1.3% as a third regulator stepped in)",
+  "music": "lift",
+  "post": {
+    "caption": "Meta stock rose 1.3% on Tuesday to about $732 (MarketBeat), on a day the Nasdaq fell, even as India's competition watchdog said it will examine claims that Meta blocked rival AI agents on WhatsApp (Reuters).\nA complaint says WhatsApp shut out rival AI assistants on Dec 14, and Meta launched its own agent, Muse, in India two days later. India is WhatsApp's biggest market, with 500M+ users. Britain ordered rivals back on Dec 14, with fines of up to 5% of global sales for ignoring it; the EU acted in June. WhatsApp's paid business is still under 2% of Meta's sales, and shares are up about 30% since Nov 20 (Benzinga). Next: Meta's Q4 report in late January.\n\nGet this week's five, free every Saturday → link in bio.\n\n#meta #metastock #whatsapp #antitrust #aistocks\n\nSources: Reuters via Investing.com (Dec 22), MarketBeat (Dec 22), Benzinga (Dec 22), The Motley Fool (Dec 22), gHacks (Dec 16). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "+1.3%,"
+        },
+        {
+          "t": "despite a 3rd probe.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a walled stone garden with its wooden gate shut by a heavy iron padlock, one bright flower bed blooming inside, autumn leaves on the path outside",
+        "ticker": "META",
+        "big": "+1.3%",
+        "sub": "Tuesday, as the Nasdaq fell",
+        "tone": "good"
+      },
+      "voice": "Meta still rose 1.3%, but India now probes.",
+      "seconds": 3.7
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "India: 500M+ users,"
+        },
+        {
+          "t": "its biggest market.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool; Reuters, Dec 22 2026",
+      "props": {
+        "label": "WhatsApp users in India",
+        "to": 500,
+        "suffix": "M+",
+        "tone": "gold",
+        "sub": "WhatsApp's largest market"
+      },
+      "voice": "The probe is in India, WhatsApp's biggest market, with over 500 million users.",
+      "seconds": 6.0
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Rivals blocked,"
+        },
+        {
+          "t": "Meta's own launched.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Reuters via Investing.com, Dec 22 2026",
+      "props": {
+        "n": 1,
+        "title": "Why India stepped in",
+        "steps": [
+          "Rival AI agents blocked",
+          "Meta's Muse launched",
+          "Watchdog to examine it"
+        ],
+        "stat": {
+          "value": "2 days",
+          "label": "from the block to Muse's launch"
+        },
+        "logo": "META"
+      },
+      "voice": "Why, per Reuters: WhatsApp blocked rival AI agents, then Meta launched its own.",
+      "seconds": 6.0
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "India is"
+        },
+        {
+          "t": "the third regulator.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool; gHacks, Dec 2026",
+      "props": {
+        "items": [
+          {
+            "label": "EU",
+            "value": "June"
+          },
+          {
+            "label": "UK",
+            "value": "Dec 14"
+          },
+          {
+            "label": "INDIA",
+            "value": "Dec 22"
+          }
+        ],
+        "note": "Each is probing how WhatsApp treats rival AI agents",
+        "noteHighlight": "rival AI agents"
+      },
+      "voice": "Europe acted in June and Britain on December 14; India is third.",
+      "seconds": 5.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "UK fines: up to"
+        },
+        {
+          "t": "5% of global sales.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "gHacks, Dec 16 2026",
+      "props": {
+        "label": "Max UK fine if Meta ignores the order",
+        "to": 5,
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "of worldwide turnover, per the CMA"
+      },
+      "voice": "Britain ordered WhatsApp reopened to rivals, with fines up to 5% of global sales.",
+      "seconds": 6.4
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "WhatsApp's paid side:"
+        },
+        {
+          "t": "under 2% of sales.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 22 2026",
+      "props": {
+        "title": "Meta revenue last quarter",
+        "bars": [
+          {
+            "label": "All of Meta",
+            "value": 64.6,
+            "display": "$64.6B",
+            "logo": "META"
+          },
+          {
+            "label": "WhatsApp paid",
+            "value": 1.1,
+            "display": "$1.1B",
+            "highlight": true
+          }
+        ],
+        "badge": "under 2%"
+      },
+      "voice": "WhatsApp's paid business made $1.1 billion last quarter, under 2% of Meta's sales.",
+      "seconds": 6.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Still: +30%"
+        },
+        {
+          "t": "since November 20.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; MarketBeat, Dec 22 2026",
+      "props": {
+        "label": "Meta share price",
+        "sublabel": "about +30% since the Nov 20 low",
+        "oldValue": "~$560",
+        "newValue": "$732",
+        "logo": "META"
+      },
+      "voice": "Still, investors kept buying: the stock is up about 30% since November 20.",
+      "seconds": 6.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next test:"
+        },
+        {
+          "t": "late January.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "JAN",
+        "date": "Late Jan",
+        "event": "Meta's Q4 report",
+        "note": "UK, EU and India probes still open"
+      },
+      "voice": "Next: Meta's fourth-quarter report in late January, with the WhatsApp probes still open.",
+      "seconds": 6.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Meta's WhatsApp AI fight",
+        "items": [
+          "+1.3% as India steps in",
+          "Rival AI blocked Dec 14",
+          "3rd probe: EU, UK, India",
+          "Next: Q4 report, late Jan"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}

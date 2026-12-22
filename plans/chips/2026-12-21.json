@@ -1,0 +1,326 @@
+{
+  "id": "chips-2026-12-21",
+  "handle": "@5beforemonday",
+  "title": "Chip toolmakers vs the China bill",
+  "story": "Chip toolmakers like Applied Materials fell about 3% as Congress unanimously passed a China bill that could make even repairing their machines there need a licence, while Nvidia barely moved.",
+  "structure": "build-up (what the bill does, who pays, the catch)",
+  "hookFamily": "number + named mechanism (toolmakers lost 3% on a China repair licence)",
+  "music": "tense",
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "China bill:"
+        },
+        {
+          "t": "toolmakers −3.4%",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a wooden toolbox full of precision steel tools on a workbench, wrapped tightly in a heavy iron chain with a large padlock",
+        "big": "−3.4%",
+        "sub": "Applied Materials, Dec 21",
+        "tone": "bad",
+        "ticker": "AMAT"
+      },
+      "voice": "Chip toolmakers lost 3% on a China bill.",
+      "seconds": 3.7
+    },
+    {
+      "type": "stampList",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Congress:"
+        },
+        {
+          "t": "331 to 0.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; ABC News, Dec 21 2026",
+      "props": {
+        "windowTitle": "Export Controls Modernization Act",
+        "rows": [
+          {
+            "name": "Senate, Sun",
+            "value": "Unanimous",
+            "stamped": true
+          },
+          {
+            "name": "House, Mon",
+            "value": "331-0",
+            "stamped": true
+          }
+        ],
+        "stamp": "PASSED",
+        "footnote": "House vote came after Monday's close"
+      },
+      "voice": "No one voted against it.",
+      "seconds": 3.6
+    },
+    {
+      "type": "scoreboard",
+      "caption": [
+        {
+          "t": "Down 5% earlier"
+        },
+        {
+          "t": "in the day.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Inference (4:03pm ET); Yahoo Finance, Dec 21 2026",
+      "props": {
+        "title": "Chip-equipment stocks, Dec 21",
+        "rows": [
+          {
+            "name": "Applied Materials",
+            "value": "−3.4%",
+            "up": false,
+            "hero": true,
+            "logo": "AMAT"
+          },
+          {
+            "name": "KLA",
+            "value": "−3.2%",
+            "up": false,
+            "logo": "KLAC"
+          },
+          {
+            "name": "Lam Research",
+            "value": "−3.1%",
+            "up": false,
+            "logo": "LRCX"
+          },
+          {
+            "name": "ASML",
+            "value": "−1.9%",
+            "up": false,
+            "logo": "ASML"
+          }
+        ],
+        "footnote": "Applied, KLA and Lam were down about 5% earlier Monday"
+      },
+      "voice": "Applied Materials closed down 3.4%, recovering from a 5% drop earlier in the day.",
+      "seconds": 5.8
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "Three parts"
+        },
+        {
+          "t": "to this drop.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "What the bill does",
+          "Who pays",
+          "The catch"
+        ],
+        "unlocked": 0
+      },
+      "voice": "Three parts: what the bill does, who pays, and the catch.",
+      "seconds": 5.0
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Even repairs"
+        },
+        {
+          "t": "need a licence.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Inference; Kalkine, Dec 21 2026",
+      "props": {
+        "n": 1,
+        "title": "What the bill does",
+        "steps": [
+          "Repairs in China need a licence",
+          "Allies pushed to curb sales"
+        ],
+        "stat": {
+          "value": "~20%",
+          "label": "of Applied's revenue is servicing tools"
+        },
+        "logo": "AMAT"
+      },
+      "voice": "They fell because even repairing tools already in China could need a US licence.",
+      "seconds": 5.9
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "Next:"
+        },
+        {
+          "t": "who pays.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "What the bill does",
+          "Who pays",
+          "The catch"
+        ],
+        "unlocked": 1
+      },
+      "voice": "Second, who pays.",
+      "seconds": 2.4
+    },
+    {
+      "type": "barRank",
+      "caption": [
+        {
+          "t": "China is a"
+        },
+        {
+          "t": "top customer.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Kalkine; Yahoo Finance, Dec 21 2026",
+      "props": {
+        "title": "China's share of sales",
+        "bars": [
+          {
+            "label": "Lam (Sep quarter)",
+            "value": 35,
+            "display": "35%",
+            "logo": "LRCX"
+          },
+          {
+            "label": "ASML (2025)",
+            "value": 29.1,
+            "display": "29.1%",
+            "logo": "ASML"
+          },
+          {
+            "label": "Applied (fiscal 2026)",
+            "value": 27,
+            "display": "27%",
+            "highlight": true,
+            "logo": "AMAT"
+          }
+        ]
+      },
+      "voice": "China bought 27% of Applied's sales last year, more than any other region.",
+      "seconds": 6.0
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "Last:"
+        },
+        {
+          "t": "the catch.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "What the bill does",
+          "Who pays",
+          "The catch"
+        ],
+        "unlocked": 2
+      },
+      "voice": "Last, the catch.",
+      "seconds": 2.4
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Nvidia was named."
+        },
+        {
+          "t": "It barely moved.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Inference (4:03pm ET); Yahoo Finance, Dec 21 2026",
+      "props": {
+        "left": {
+          "name": "Nvidia",
+          "value": "+0.3%",
+          "caption": "named by Schumer",
+          "logo": "NVDA"
+        },
+        "right": {
+          "name": "Applied Materials",
+          "value": "−3.4%",
+          "caption": "tool sales and repairs",
+          "logo": "AMAT"
+        },
+        "winner": "left"
+      },
+      "voice": "Yet Nvidia, named by Schumer, rose 0.3%, versus Applied's 3.4% loss.",
+      "seconds": 6.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next: Trump's"
+        },
+        {
+          "t": "signature.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Inference; Yahoo Finance, Dec 21 2026",
+      "props": {
+        "day": "THEN",
+        "date": "90 DAYS",
+        "event": "US names the tools and fabs targeted",
+        "note": "Veto-proof support, Yahoo Finance says",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Next, Trump's signature; then 90 days to name targeted tools and factories in China.",
+      "seconds": 6.2
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "China tool bill",
+        "items": [
+          "Applied −3.4%",
+          "Congress: 331-0",
+          "Repairs need a licence",
+          "Nvidia: +0.3%"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Applied Materials stock fell 3.4% Monday, with KLA and Lam Research down about 3%, as Congress moved a China chip export bill that could require a US licence even to service chipmaking tools already in China.\nThe House passed the Export Controls Modernization Act 331-0 after the close, a day after the Senate. It also pushes allies like the Netherlands to curb tool sales to China. China was 27% of Applied's fiscal 2026 sales. Nvidia, named by Sen. Schumer, rose 0.3%. Next: Trump's signature, then 90 days to name the targeted tools and factories.\n\nGet this week's five, free every Saturday → link in bio.\n\n#semiconductors #amat #klac #lrcx #exportcontrols\n\nSources: Yahoo Finance (Dec 21), ABC News (Dec 21), The Inference (Dec 21), Kalkine (Dec 21), investingLive (Dec 21). Not investment advice."
+  }
+}

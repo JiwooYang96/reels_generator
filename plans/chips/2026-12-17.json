@@ -1,0 +1,275 @@
+{
+  "id": "chips-2026-12-17",
+  "handle": "@5beforemonday",
+  "title": "Nvidia +11.75%: the relief rally",
+  "story": "Nvidia jumped 11.75% after the Commerce chief told senators it was unlikely to have sold chips directly to a suspected smuggler, but the investigations are still open.",
+  "structure": "escalation -> rehook -> open loop (the jump, the fear, the answer, the sector, the catch, January 29)",
+  "hookFamily": "number + open risk (+12% as a hearing eased fears, the probes stay open)",
+  "music": "lift",
+  "scenes": [
+    {
+      "type": "open.spotlight",
+      "caption": [
+        {
+          "t": "Nvidia +12%:"
+        },
+        {
+          "t": "a relief rally.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "+12%",
+        "sub": "NVDA to $137.77",
+        "tone": "good"
+      },
+      "voice": "Nvidia jumped 12% as a hearing eased fears.",
+      "seconds": 3.7
+    },
+    {
+      "type": "illustration",
+      "hook": true,
+      "caption": [
+        {
+          "t": "The probes"
+        },
+        {
+          "t": "stay open.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a small stone lighthouse in warm sunlight on a rocky shore while one tall dark storm cloud still looms over the sea behind it"
+      },
+      "voice": "But probes are still open.",
+      "seconds": 3.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Best day since"
+        },
+        {
+          "t": "its CEO came back.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Reuters via AOL; Nacionale, Dec 17 2026",
+      "props": {
+        "label": "Nvidia value added Thursday",
+        "from": 0,
+        "to": 300,
+        "prefix": "$",
+        "suffix": "B+",
+        "tone": "good",
+        "sub": "Biggest jump since Nov 23",
+        "logo": "NVDA"
+      },
+      "voice": "That added over $300 billion, its best day since its CEO returned.",
+      "seconds": 6.2
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "The fear:"
+        },
+        {
+          "t": "smuggled chips.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Next Web, Dec 17 2026",
+      "props": {
+        "outlet": "The Next Web",
+        "date": "Dec 17, 2026",
+        "text": "…Megaspeed, a customer US officials suspect of smuggling AI chips to China",
+        "highlight": "suspect of smuggling AI chips"
+      },
+      "voice": "The fear: U.S. officials suspect a customer, Megaspeed, of smuggling AI chips to China.",
+      "seconds": 6.3
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "What calmed it:"
+        },
+        {
+          "t": "one answer.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; Nacionale; CBS News, Dec 17 2026",
+      "props": {
+        "n": 1,
+        "title": "What Lutnick told senators",
+        "steps": [
+          "Nvidia sells to server makers",
+          "They resell to cloud firms",
+          "A direct sale looks unlikely"
+        ],
+        "stat": {
+          "value": "June 2025",
+          "label": "when Nvidia cut Megaspeed off"
+        },
+        "logo": "NVDA"
+      },
+      "voice": "Fear eased when Commerce chief Lutnick called direct Nvidia sales to Megaspeed unlikely.",
+      "seconds": 6.3
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Also helping:"
+        },
+        {
+          "t": "a $17B order?",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance citing Bloomberg, Dec 16 2026",
+      "props": {
+        "label": "Reported Nvidia chip financing",
+        "from": 0,
+        "to": 17,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "gold",
+        "sub": "Anthropic: in talks, not signed"
+      },
+      "voice": "Shares were already up on a report Anthropic may finance $17 billion of chips.",
+      "seconds": 6.0
+    },
+    {
+      "type": "barRank",
+      "caption": [
+        {
+          "t": "Relief spread"
+        },
+        {
+          "t": "across chips.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Reuters via Investing.com, Dec 17 2026",
+      "props": {
+        "title": "Thursday's close",
+        "bars": [
+          {
+            "label": "Arm",
+            "value": 12.8,
+            "display": "+12.8%",
+            "logo": "ARM"
+          },
+          {
+            "label": "Nvidia",
+            "value": 11.75,
+            "display": "+11.75%",
+            "highlight": true,
+            "logo": "NVDA"
+          },
+          {
+            "label": "AMD",
+            "value": 11.6,
+            "display": "+11.6%",
+            "logo": "AMD"
+          },
+          {
+            "label": "Broadcom",
+            "value": 7.9,
+            "display": "+7.9%",
+            "logo": "AVGO"
+          }
+        ]
+      },
+      "voice": "The relief lifted other chip makers too: Arm rose 12.8%, even more than Nvidia.",
+      "seconds": 5.8
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "But it's still"
+        },
+        {
+          "t": "42% off its peak.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 14 and Dec 17 2026",
+      "props": {
+        "title": "Nvidia's closing price",
+        "bars": [
+          {
+            "label": "Oct 6 record",
+            "value": 239.24,
+            "display": "$239.24"
+          },
+          {
+            "label": "Dec 17",
+            "value": 137.77,
+            "display": "$137.77",
+            "highlight": true
+          }
+        ],
+        "badge": "−42%"
+      },
+      "voice": "But Nvidia is still 42% below October's record, and several investigations remain open.",
+      "seconds": 6.2
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next: Nvidia's"
+        },
+        {
+          "t": "turn to testify.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Next Web, Dec 17 2026",
+      "props": {
+        "day": "FRI",
+        "date": "JAN 29",
+        "event": "Senate's deadline",
+        "note": "Nvidia's top lawyer asked to testify",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Nvidia's next test: senators want its top lawyer to testify by January 29.",
+      "seconds": 6.2
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Nvidia's relief rally",
+        "items": [
+          "+11.75% to $137.77",
+          "Direct sale \"unlikely\"",
+          "Still 42% off its record",
+          "Jan 29: Senate deadline"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Nvidia stock jumped 11.75% Thursday to $137.77, adding more than $300 billion in value, after Commerce Secretary Howard Lutnick told senators it was unlikely that Nvidia sold chips directly to Megaspeed.\nMegaspeed is the Singapore firm U.S. officials suspect of smuggling AI chips to China. Lutnick said Nvidia sells to server makers, which resell the machines, though he also said some of Megaspeed's chips did reach China. Shares were already higher before the hearing on a report that Anthropic is in talks to finance a $17 billion Nvidia chip purchase, and the whole Nasdaq rose 4.1%. Nvidia still closed about 42% below its October record, and several investigations remain open. Next: senators have asked Nvidia's top lawyer to testify by January 29.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvda #nvidiastock #semiconductors #chipstocks #exportcontrols\n\nSources: The Motley Fool (Dec 17, Dec 14), Reuters via Investing.com and AOL (Dec 17), Yahoo Finance (Dec 16, Dec 17), Nacionale (Dec 17), The Next Web (Dec 17), CBS News (Dec 17), MarketBeat (Dec 17). The 42% is our math from the closing prices. Not investment advice."
+  }
+}

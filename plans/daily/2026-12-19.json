@@ -1,0 +1,262 @@
+{
+  "id": "2026-12-19",
+  "title": "Anthropic's $2 trillion week",
+  "story": "Anthropic, which sank below its $83 IPO price in November, rose 27% this week to top $2 trillion, as Nasdaq-100 funds had to buy it before Monday.",
+  "structure": "special edition: what-happens-next (the week, why funds bought, the November slump, the catch, Monday's entry)",
+  "hookFamily": "number + viewer stake (true and specific: Nasdaq-100 funds own it Monday)",
+  "music": "lift",
+  "post": {
+    "caption": "Anthropic closed above a $2 trillion market value for the first time on Friday, Yahoo Finance reports: up 12.8% on the day to $155.07 and 27% on the week (Benzinga), passing Meta, Broadcom and TSMC.\nThe why: it joins the Nasdaq-100 before Monday's open, so funds that track the index had to buy by Friday's close; a reported $17 billion debt raise for Nvidia chips also eased worries about AI spending (Benzinga). Four weeks ago it traded below its $83 IPO price. The catch: quarter-on-quarter sales growth slowed to about 47% from over 100% (Motley Fool), and JPMorgan flags lock-up expiries ahead.\n\nThis week's five just landed, free -> link in bio.\n\n#anthropic #nasdaq100 #ai #stockmarket #techstocks\n\nSources: Yahoo Finance (Dec 18 close), Benzinga week on Wall Street (Dec 18), The Next Web (Nov 24), Motley Fool via Yahoo Finance (Dec 2026). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "$2T",
+          "key": true
+        },
+        {
+          "t": "for the"
+        },
+        {
+          "t": "first time.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a tall tower of stacked gold coins rising over rolling green hills and wheat fields at dawn, seagulls circling its top, the painting filling the whole frame edge to edge",
+        "style": "riso",
+        "big": "+12.8%",
+        "sub": "Friday, to a record $155.07",
+        "tone": "good",
+        "seed": "v3"
+      },
+      "voice": "Anthropic broke $2 trillion.",
+      "seconds": 3.2
+    },
+    {
+      "type": "illustration",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Nasdaq-100 funds"
+        },
+        {
+          "t": "own it Monday.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a long row of identical wicker baskets on a wooden conveyor belt, each catching one falling gold coin",
+        "style": "riso"
+      },
+      "voice": "Your Nasdaq-100 fund owns it Monday.",
+      "seconds": 3.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Up 27%"
+        },
+        {
+          "t": "in one week.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga, Dec 18 2026",
+      "props": {
+        "label": "Anthropic shares, week to Dec 18",
+        "from": 0,
+        "to": 27,
+        "sign": "+",
+        "suffix": "%",
+        "tone": "good",
+        "sub": "now the world's seventh-largest company"
+      },
+      "voice": "Shares rose 27% this week, passing Meta to become the seventh-largest listed company.",
+      "seconds": 5.8
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "The why:"
+        },
+        {
+          "t": "index buying.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; Yahoo Finance, Dec 18 2026",
+      "props": {
+        "n": 1,
+        "title": "Why it jumped Friday",
+        "steps": [
+          "Joins Nasdaq-100 Monday",
+          "Tracking funds must buy",
+          "Buying lands by Friday"
+        ],
+        "stat": {
+          "value": "+12.8%",
+          "label": "Friday, the last day to buy"
+        }
+      },
+      "voice": "Why: it's joining the Nasdaq-100, so funds tracking that index had to buy first.",
+      "seconds": 6.2
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "$17B"
+        },
+        {
+          "t": "for AI chips.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; Yahoo Finance, Dec 18 2026",
+      "props": {
+        "label": "Debt Anthropic is reportedly in talks to raise",
+        "from": 0,
+        "to": 17,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "gold",
+        "sub": "to buy Nvidia chips, per reports"
+      },
+      "voice": "Reported talks to borrow $17 billion for Nvidia chips also eased fears over AI spending.",
+      "seconds": 6.0
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "A month ago:"
+        },
+        {
+          "t": "below $83.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a striped hot air balloon sagging low over a muddy field, its basket brushing the wet grass",
+        "style": "riso"
+      },
+      "voice": "Just four weeks ago, shares had sunk below the $83 IPO price.",
+      "seconds": 5.2
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "Since the low:"
+        },
+        {
+          "t": "+109%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Next Web, Nov 24; Yahoo Finance, Dec 18 2026",
+      "props": {
+        "items": [
+          {
+            "label": "IPO",
+            "value": "$83"
+          },
+          {
+            "label": "LOW",
+            "value": "$73.85"
+          },
+          {
+            "label": "FRI",
+            "value": "$155.07"
+          }
+        ],
+        "note": "From the Nov 25 low, shares are up 109%",
+        "noteHighlight": "up 109%"
+      },
+      "voice": "From that November 25 low, the stock is up 109%, Yahoo Finance notes.",
+      "seconds": 5.6
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "But growth"
+        },
+        {
+          "t": "is slowing.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Motley Fool via Yahoo Finance, Dec 2026",
+      "props": {
+        "title": "Anthropic sales growth vs the prior quarter",
+        "bars": [
+          {
+            "label": "Q1 and Q2",
+            "value": 100,
+            "display": "100%+"
+          },
+          {
+            "label": "Q3",
+            "value": 47,
+            "display": "47%",
+            "highlight": true
+          }
+        ],
+        "badge": "slower"
+      },
+      "voice": "Still, sales grew about 47% last quarter, down from over 100% the quarters before.",
+      "seconds": 6.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Nasdaq-100 entry:"
+        },
+        {
+          "t": "Monday.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "MON",
+        "date": "Dec 21",
+        "event": "Anthropic joins the Nasdaq-100",
+        "note": "Before the open, at a $2 trillion value"
+      },
+      "voice": "On Monday, now above $2 trillion, it joins the Nasdaq-100 before the open.",
+      "seconds": 5.6
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Anthropic's $2 trillion week",
+        "items": [
+          "+27% week, $155.07 close",
+          "Why: index funds bought",
+          "Nov low $73.85, now +109%",
+          "Catch: growth now 47%"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}

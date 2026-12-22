@@ -1,0 +1,250 @@
+{
+  "id": "chips-2026-12-18",
+  "handle": "@5beforemonday",
+  "title": "Micron −6.2%: the record-quarter drop",
+  "story": "Micron fell 6.2% the day after a record quarter because it guided growth to slow to about 7% from 17%, with margins flat, though it kept part of a two-day run.",
+  "structure": "versus (record results vs the falling stock: growth slowing, margin flat, rivals' capacity, the run it kept, January 1)",
+  "hookFamily": "belief break (record quarter, the stock still fell)",
+  "music": "tense",
+  "narrator": "af_bella",
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Record quarter."
+        },
+        {
+          "t": "Stock −6.2%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a tall drinking glass filled with water exactly to the brim, one drop running down its side, on a wooden table",
+        "big": "−6.2%",
+        "sub": "MU to $806.37",
+        "tone": "bad",
+        "ticker": "MU"
+      },
+      "voice": "Micron lost 6% after a record quarter.",
+      "seconds": 3.7
+    },
+    {
+      "type": "versus",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Sales up 366%,"
+        },
+        {
+          "t": "stock down.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; The Motley Fool, Dec 18 2026",
+      "props": {
+        "left": {
+          "name": "Quarterly sales",
+          "value": "4.7x",
+          "caption": "+366% vs a year ago"
+        },
+        "right": {
+          "name": "Micron stock",
+          "value": "−6.2%",
+          "caption": "Friday's close",
+          "logo": "MU"
+        },
+        "winner": "left"
+      },
+      "voice": "Sales quadrupled, but investors still sold.",
+      "seconds": 3.6
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Down 11% at"
+        },
+        {
+          "t": "the worst point.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 18 2026",
+      "props": {
+        "label": "Micron share price",
+        "sublabel": "Intraday low: $764.38",
+        "oldValue": "$859.81",
+        "newValue": "$806.37",
+        "logo": "MU"
+      },
+      "voice": "At the worst point Friday, the drop was more than 11%, before shares recovered some.",
+      "seconds": 5.9
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Why: growth"
+        },
+        {
+          "t": "is slowing.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "TradingKey; The Motley Fool, Dec 18 2026",
+      "props": {
+        "title": "Micron sales growth vs the prior quarter",
+        "bars": [
+          {
+            "label": "Last quarter",
+            "value": 17.3,
+            "display": "+17%"
+          },
+          {
+            "label": "Next (guided)",
+            "value": 6.9,
+            "display": "+7%",
+            "highlight": true
+          }
+        ],
+        "badge": "Slowing"
+      },
+      "voice": "It fell because Micron expects sales growth to slow to about 7%, from 17%.",
+      "seconds": 5.7
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Margins hit"
+        },
+        {
+          "t": "a ceiling?",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga citing Bloomberg Intelligence; TradingKey, Dec 18 2026",
+      "props": {
+        "n": 1,
+        "title": "Why the margin worried investors",
+        "steps": [
+          "Margin guided flat at 87%",
+          "Past memory peaks: low 60s",
+          "Investors doubt it lasts"
+        ],
+        "stat": {
+          "value": "87%",
+          "label": "of each sales dollar left after making the chips"
+        },
+        "logo": "MU"
+      },
+      "voice": "Its margin stays at 87% of sales, versus low-60s peaks in past memory booms.",
+      "seconds": 6.2
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Rivals are"
+        },
+        {
+          "t": "building more.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a row of new identical factory buildings with tall chimneys rising along a riverbank at dawn, cranes beside them"
+      },
+      "voice": "Bloomberg Intelligence also warns that Chinese and Korean rivals are adding memory capacity.",
+      "seconds": 5.8
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Still above"
+        },
+        {
+          "t": "Wednesday's close.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "TradingKey; The Motley Fool, Dec 17-18 2026",
+      "props": {
+        "title": "Micron closing price",
+        "bars": [
+          {
+            "label": "Wed Dec 16",
+            "value": 801.79,
+            "display": "$801.79"
+          },
+          {
+            "label": "Thu Dec 17",
+            "value": 859.81,
+            "display": "$859.81"
+          },
+          {
+            "label": "Fri Dec 18",
+            "value": 806.37,
+            "display": "$806.37",
+            "highlight": true
+          }
+        ],
+        "badge": "+15.7% in 2 days before"
+      },
+      "voice": "Still, shares had jumped 15.7% in two days before the report, and kept part.",
+      "seconds": 6.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next: new"
+        },
+        {
+          "t": "AI memory prices.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "TradingKey; Benzinga, Dec 18 2026",
+      "props": {
+        "day": "FRI",
+        "date": "JAN 1",
+        "event": "HBM price reset",
+        "note": "All of Micron's 2027 HBM supply is spoken for",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Micron's next test after its record quarter: new AI memory chip prices on January 1.",
+      "seconds": 6.1
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Micron: −6.2%",
+        "items": [
+          "MU −6.2% to $806",
+          "Growth 17% to 7%",
+          "Margin flat: 87%",
+          "Jan 1: HBM prices"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Micron stock fell 6.2% Friday to $806.37, the day after a record quarter: revenue rose 366% from a year earlier to $63.6 billion, above estimates.\nThe catch was the outlook. Micron guided next quarter's sales to about $68 billion, roughly 7% growth after 17% last quarter, with its 87% gross margin held flat. Bloomberg Intelligence questioned whether margins that high can last (past memory peaks were in the low 60s) and flagged new capacity from rivals in China and Korea. Shares were down more than 11% at the low, and had climbed 15.7% in the two days before the report. Next: HBM prices reset January 1.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #semiconductors #memorychips #hbm\n\nSources: The Motley Fool (Dec 18), Benzinga (Dec 18), TradingKey (Dec 18), Reuters via Investing.com (Dec 18). Not investment advice."
+  }
+}
