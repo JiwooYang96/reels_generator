@@ -1,0 +1,250 @@
+{
+  "id": "chips-2026-12-22",
+  "handle": "@5beforemonday",
+  "title": "Cadence and the China bill",
+  "story": "Chip-design software maker Cadence fell 14%, its worst day since 2008, on fears the China export bill could cover its software, though the bill never names it.",
+  "structure": "myth vs fact (the bill sounds like a software ban; it never names software)",
+  "hookFamily": "contradiction (lost 14% on a bill that never names its software)",
+  "music": "tense",
+  "scenes": [
+    {
+      "type": "open.logo",
+      "caption": [
+        {
+          "t": "China bill:"
+        },
+        {
+          "t": "Cadence −13.9%",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "ticker": "CDNS",
+        "big": "−13.9%",
+        "sub": "Cadence, Dec 22 close",
+        "tone": "bad"
+      },
+      "voice": "Cadence lost 14% on a China bill.",
+      "seconds": 3.7
+    },
+    {
+      "type": "stampList",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Its software:"
+        },
+        {
+          "t": "not named.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "AI Stock Wire; TECHi, Dec 22 2026",
+      "props": {
+        "windowTitle": "Export Controls Modernization Act",
+        "rows": [
+          {
+            "name": "Advanced AI chips",
+            "value": "Named",
+            "stamped": false
+          },
+          {
+            "name": "Chipmaking tools",
+            "value": "Named",
+            "stamped": false
+          },
+          {
+            "name": "Chip-design software",
+            "value": "Not named",
+            "stamped": true
+          }
+        ],
+        "stamp": "NOT NAMED",
+        "footnote": "Bill passed the House 331-0 on Dec 21"
+      },
+      "voice": "The bill never names it.",
+      "seconds": 3.6
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Worst day"
+        },
+        {
+          "t": "since 2008.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "AI Stock Wire; Unusual Whales; Kalkine, Dec 22 2026",
+      "props": {
+        "label": "Cadence (CDNS), close",
+        "sublabel": "Worst day since December 2008",
+        "oldValue": "$322.41",
+        "newValue": "$277.71",
+        "logo": "CDNS"
+      },
+      "voice": "Shares closed at $277.71, Cadence's worst day since December 2008.",
+      "seconds": 5.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "It sells chip"
+        },
+        {
+          "t": "blueprints.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a brass drafting compass and a sharpened pencil resting on a large sheet of paper covered in an intricate maze of fine lines, warm desk lamp light"
+      },
+      "voice": "Cadence sells the software engineers use to design chips, not the chips themselves.",
+      "seconds": 5.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "One clause:"
+        },
+        {
+          "t": "\"any item\".",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "AI Stock Wire; TECHi, Dec 22 2026",
+      "props": {
+        "n": 1,
+        "title": "Why it fell",
+        "steps": [
+          "Bill bars any US-controlled item",
+          "From listed Chinese chip plants",
+          "US rules count software as items"
+        ],
+        "stat": {
+          "value": "5 years",
+          "label": "how long that factory ban would last"
+        },
+        "logo": "CDNS"
+      },
+      "voice": "It fell because one clause bars any US-controlled item, software included, from listed Chinese factories.",
+      "seconds": 6.5
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "This happened"
+        },
+        {
+          "t": "in 2025.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "AI Stock Wire, Dec 22 2026",
+      "props": {
+        "items": [
+          {
+            "label": "MAY",
+            "value": "2025: −10.7%"
+          },
+          {
+            "label": "JUL",
+            "value": "Ban lifted"
+          },
+          {
+            "label": "DEC",
+            "value": "2026: −13.9%"
+          }
+        ],
+        "note": "May 2025: US told design-software firms to halt China sales; lifted July 2",
+        "noteHighlight": "lifted July 2"
+      },
+      "voice": "In 2025, a China software ban cut Cadence 10.7%; it was lifted five weeks later.",
+      "seconds": 6.3
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Toolmakers"
+        },
+        {
+          "t": "fell less.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "TECHi (2pm ET); Kalkine, Dec 22 2026",
+      "props": {
+        "left": {
+          "name": "Cadence",
+          "value": "−13.9%",
+          "caption": "16% of sales from China",
+          "logo": "CDNS"
+        },
+        "right": {
+          "name": "Lam, KLA, Applied",
+          "value": "≈ −6%",
+          "caption": "27-35% of sales from China",
+          "logo": "LRCX"
+        },
+        "winner": "right"
+      },
+      "voice": "Still, toolmakers selling twice as much to China fell only about 6%.",
+      "seconds": 5.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next: Trump's"
+        },
+        {
+          "t": "signature.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "AI Stock Wire; TECHi, Dec 22 2026",
+      "props": {
+        "day": "THEN",
+        "date": "150 DAYS",
+        "event": "Commerce writes the rules",
+        "note": "Rules will say if design software is covered",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Next, Trump's signature; within 150 days of it, Commerce writes the rules for Cadence.",
+      "seconds": 6.5
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Cadence's China scare",
+        "items": [
+          "Cadence −13.9%",
+          "Worst day since 2008",
+          "Software not named",
+          "Next: 150-day rules"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Cadence stock fell 13.9% Tuesday to $277.71, its worst day since December 2008, as the China chip export bill headed to President Trump. Synopsys fell 10.7%.\nThe bill never names chip-design software, but one clause bars any US-controlled item from listed Chinese chip factories, and US rules count software as an item. China is 16% of Cadence's sales; toolmakers with 27-35% fell about half as much. In 2025 a similar software ban was lifted after five weeks.\n\nGet this week's five, free every Saturday → link in bio.\n\n#semiconductors #cdns #snps #chipdesign #exportcontrols\n\nSources: AI Stock Wire (Dec 22), TECHi (Dec 22), Kalkine (Dec 22), Unusual Whales (Dec 22). Not investment advice."
+  }
+}
