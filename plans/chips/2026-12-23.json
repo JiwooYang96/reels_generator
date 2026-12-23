@@ -20,11 +20,12 @@
         }
       ],
       "props": {
-        "subject": "an uncapped fountain pen lying untouched on a polished wooden desk beside a full inkwell, warm lamp light, long shadows",
+        "subject": "an uncapped black fountain pen resting alone on a polished wooden desk, one small drop of ink beside its nib, warm side light, long shadows",
         "big": "+4.4%",
         "sub": "Nvidia, Dec 23 close",
         "tone": "good",
-        "ticker": "NVDA"
+        "ticker": "NVDA",
+        "seed": "v2"
       },
       "voice": "Nvidia jumped 4% as Trump doubted chip curbs.",
       "seconds": 3.6
