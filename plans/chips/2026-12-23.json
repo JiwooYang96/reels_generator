@@ -1,0 +1,279 @@
+{
+  "id": "chips-2026-12-23",
+  "handle": "@5beforemonday",
+  "title": "Nvidia and Trump's chip-bill doubts",
+  "story": "Nvidia rose 4.4%, nearly erasing Tuesday's drop, after Trump said the China chip bill Congress passed without a no vote would likely cause a trade war; he must decide by about January 1.",
+  "structure": "what-happens-next (the bounce, the doubt, what the bill does, what Nvidia already assumes, the truce, the catch, the deadline)",
+  "hookFamily": "contradiction (Congress passed it with no votes against; the president doubts it)",
+  "music": "lift",
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Trump balks:"
+        },
+        {
+          "t": "Nvidia +4.4%",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "an uncapped fountain pen lying untouched on a polished wooden desk beside a full inkwell, warm lamp light, long shadows",
+        "big": "+4.4%",
+        "sub": "Nvidia, Dec 23 close",
+        "tone": "good",
+        "ticker": "NVDA"
+      },
+      "voice": "Nvidia jumped 4% as Trump doubted chip curbs.",
+      "seconds": 3.6
+    },
+    {
+      "type": "stampList",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Congress:"
+        },
+        {
+          "t": "zero no votes.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; Stock Titan, Dec 23 2026",
+      "props": {
+        "windowTitle": "Export Controls Modernization Act",
+        "rows": [
+          {
+            "name": "Senate",
+            "value": "Unanimous",
+            "stamped": false
+          },
+          {
+            "name": "House",
+            "value": "331-0",
+            "stamped": false
+          },
+          {
+            "name": "President",
+            "value": "Not signed",
+            "stamped": true
+          }
+        ],
+        "stamp": "UNSIGNED",
+        "footnote": "Status at Wednesday's close, Dec 23"
+      },
+      "voice": "Congress never voted no.",
+      "seconds": 3.8
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Tuesday's drop,"
+        },
+        {
+          "t": "nearly undone.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Stock Titan; Yahoo Finance, Dec 23 2026",
+      "props": {
+        "left": {
+          "name": "Tuesday",
+          "value": "−4.60%",
+          "caption": "bill heads to Trump",
+          "logo": "NVDA"
+        },
+        "right": {
+          "name": "Wednesday",
+          "value": "+4.36%",
+          "caption": "closed at $140.81",
+          "logo": "NVDA"
+        },
+        "winner": "right"
+      },
+      "voice": "That won back nearly all of Tuesday's 4.6% drop, when the bill reached him.",
+      "seconds": 6.0
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Why: \"a large-scale"
+        },
+        {
+          "t": "trade war\"",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Wall Street Journal via Yahoo Finance, Dec 23 2026",
+      "props": {
+        "outlet": "The Wall Street Journal",
+        "date": "Dec 23, 2026",
+        "text": "Trump says the chip export bill would likely cause a large-scale trade war, and worse",
+        "highlight": "large-scale trade war"
+      },
+      "voice": "It rose because Trump texted the Journal the bill would likely cause a trade war.",
+      "seconds": 6.2
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Three bills"
+        },
+        {
+          "t": "in one.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 23 2026",
+      "props": {
+        "n": 1,
+        "title": "What the bill does",
+        "steps": [
+          "Allies curb tool sales to China",
+          "Congress gets a say on chip sales",
+          "Chips abroad need diversion checks"
+        ],
+        "stat": {
+          "value": "3",
+          "label": "bills rolled into one act"
+        },
+        "logo": "NVDA"
+      },
+      "voice": "It would make allies curb chipmaking-tool sales to China.",
+      "seconds": 6.5
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Forecast counts"
+        },
+        {
+          "t": "no China.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "GuruFocus via Yahoo Finance, Dec 23 2026",
+      "props": {
+        "label": "Nvidia's Q4 revenue forecast",
+        "to": 130,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "gold",
+        "sub": "includes no China data-center chip sales",
+        "logo": "NVDA"
+      },
+      "voice": "Nvidia's forecast of 130 billion dollars this quarter already leaves out China data centers.",
+      "seconds": 5.8
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Trade truce:"
+        },
+        {
+          "t": "six more months",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "two wooden rowing boats tied together by one thick rope, floating side by side on a calm grey harbour at dusk"
+      },
+      "voice": "Ten minutes before the close, the U.S. and China extended their trade truce six months.",
+      "seconds": 6.0
+    },
+    {
+      "type": "scoreboard",
+      "caption": [
+        {
+          "t": "Chip fund:"
+        },
+        {
+          "t": "under half that",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Stock Titan, Dec 22-23 2026",
+      "props": {
+        "title": "Wednesday vs Tuesday",
+        "rows": [
+          {
+            "name": "Nvidia, Wed.",
+            "value": "+4.36%",
+            "up": true,
+            "logo": "NVDA"
+          },
+          {
+            "name": "SMH, Wednesday",
+            "value": "+1.76%",
+            "up": true,
+            "hero": true
+          },
+          {
+            "name": "SMH, Tuesday",
+            "value": "−4.74%",
+            "up": false
+          }
+        ],
+        "footnote": "SMH: VanEck Semiconductor ETF"
+      },
+      "voice": "Still, the wider chip fund rose just 1.8%, after falling 4.7% Tuesday.",
+      "seconds": 5.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next: sign"
+        },
+        {
+          "t": "or veto.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "FRI",
+        "date": "JAN 1",
+        "event": "Trump's deadline to sign or veto",
+        "note": "10-day count, Sundays excluded (Admirals)",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Nvidia's 4% rebound from Tuesday now waits on Trump's sign-or-veto deadline, around January 1.",
+      "seconds": 6.3
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Nvidia's veto-watch bounce",
+        "items": [
+          "Nvidia +4.4%",
+          "Trump: \"trade war\"",
+          "House vote: 331-0",
+          "Deadline: about Jan 1"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Nvidia stock rose 4.4% Wednesday to $140.81, winning back nearly all of Tuesday's 4.6% drop, after President Trump told The Wall Street Journal the China chip export bill would likely cause a large-scale trade war.\nCongress passed the Export Controls Modernization Act with no votes against (House 331-0). Nvidia's $130B quarter forecast already excludes China data-center sales. The chip fund SMH rose only 1.8%. Trump has about until January 1 to sign or veto.\n\nGet this week's five, free every Saturday → link in bio.\n\n#semiconductors #nvda #nvidia #exportcontrols #chipstocks\n\nSources: Yahoo Finance (Dec 23), The Wall Street Journal via Yahoo Finance (Dec 23), Stock Titan (Dec 23), GuruFocus (Dec 23), Admirals (Dec 23), Quartz (Dec 23). Not investment advice."
+  }
+}
