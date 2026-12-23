@@ -1,0 +1,233 @@
+{
+  "id": "2026-12-23",
+  "title": "Anthropic's 11% rebound",
+  "story": "Anthropic jumped 10.9% on Wednesday, nearly erasing a two-day slide, after Citi and Jefferies reaffirmed Buy ratings and its new Claude models kept prices; it still closed under Friday's record.",
+  "structure": "versus (the two-day slide vs the one-day rebound: the drop, why buyers came back, the light volume, the record it missed, January 5)",
+  "hookFamily": "number + cause (jumped 11% as analysts still backed it; two losing days nearly undone)",
+  "music": "lift",
+  "post": {
+    "caption": "Anthropic stock jumped 10.9% on Wednesday to $152.91 (Motley Fool), nearly erasing a two-day slide after it joined the Nasdaq-100.\nInvezz reports Citi and Jefferies reaffirmed Buy ratings (Jefferies calls it its top pick), and analyst Dan Ives noted that Monday's new Claude models came without price cuts. The rebound came on light volume, about 35% below normal, and it still closed 1.4% under Friday's record $155.07. Next: up to 303 million more insider shares can be sold from January 5.\n\nThe full why, with charts, lands Sunday for members → link in bio.\n\n#anthropic #anthropicstock #nasdaq100 #aistocks\n\nSources: The Motley Fool (Dec 23), Invezz (Dec 23), FourWeekMBA (Dec 18), CEOWORLD (Dec 16). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "+10.9%"
+        },
+        {
+          "t": "as analysts held.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a red rubber ball bouncing high off a polished wooden floor, its soft shadow on the boards below, warm morning light",
+        "big": "+10.9%",
+        "sub": "Wednesday's close",
+        "tone": "good"
+      },
+      "voice": "Anthropic jumped 11% as analysts still backed it.",
+      "seconds": 3.8
+    },
+    {
+      "type": "versus",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Two down days,"
+        },
+        {
+          "t": "nearly undone.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Our math from The Motley Fool, FourWeekMBA, Dec 2026",
+      "props": {
+        "left": {
+          "name": "MON + TUE",
+          "value": "−11.1%",
+          "caption": "from Friday's $155.07"
+        },
+        "right": {
+          "name": "WEDNESDAY",
+          "value": "+10.9%",
+          "caption": "to $152.91"
+        },
+        "winner": "right"
+      },
+      "voice": "Two losing days, nearly undone.",
+      "seconds": 3.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Tuesday: −7.2%,"
+        },
+        {
+          "t": "a 2nd loss.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Invezz, Dec 23 2026",
+      "props": {
+        "label": "Tuesday's drop",
+        "from": 0,
+        "to": 7.2,
+        "decimals": 1,
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "its second day in the Nasdaq-100",
+        "sign": "−"
+      },
+      "voice": "On Tuesday it fell 7.2%, a second loss since joining the Nasdaq-100.",
+      "seconds": 5.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Citi, Jefferies:"
+        },
+        {
+          "t": "still a Buy.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Invezz, Dec 23 2026",
+      "props": {
+        "n": 1,
+        "title": "Why buyers came back",
+        "steps": [
+          "Analysts reaffirm Buy",
+          "Buyers return Wednesday"
+        ],
+        "stat": {
+          "value": "3 Buys",
+          "label": "Citi, Jefferies, StoneX this week"
+        }
+      },
+      "voice": "It rose after Citi and Jefferies reaffirmed Buy ratings, Invezz reports.",
+      "seconds": 5.2
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "New models,"
+        },
+        {
+          "t": "no price cut.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 23 2026",
+      "props": {
+        "outlet": "The Motley Fool",
+        "date": "Dec 23, 2026",
+        "text": "Analyst Dan Ives: Anthropic \"continues to ship product without cutting price\"",
+        "highlight": "without cutting price"
+      },
+      "voice": "Monday's new Claude models came without price cuts, analyst Dan Ives noted.",
+      "seconds": 5.4
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Volume: 35%"
+        },
+        {
+          "t": "below normal.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 23 2026",
+      "props": {
+        "title": "Shares traded, millions",
+        "bars": [
+          {
+            "label": "3-month avg",
+            "value": 231.3,
+            "display": "231M"
+          },
+          {
+            "label": "Wednesday",
+            "value": 150.1,
+            "display": "150M",
+            "highlight": true
+          }
+        ],
+        "badge": "−35%"
+      },
+      "voice": "The rebound came on light trading, 35% below its three-month average volume.",
+      "seconds": 5.6
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Still 1.4%"
+        },
+        {
+          "t": "under the record.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool; FourWeekMBA, Dec 2026",
+      "props": {
+        "label": "Anthropic close",
+        "sublabel": "1.4% under Friday's record close",
+        "oldValue": "$155.07",
+        "newValue": "$152.91"
+      },
+      "voice": "Still, it closed 1.4% short of Friday's record close.",
+      "seconds": 4.4
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next test:"
+        },
+        {
+          "t": "January 5.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "JAN",
+        "date": "Jan 5",
+        "event": "Up to 303M insider shares unlock",
+        "note": "About 2.2% of the stock, per CEOWORLD"
+      },
+      "voice": "Next for Anthropic: January 5, when up to 303 million insider shares unlock.",
+      "seconds": 5.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Anthropic's 11% rebound",
+        "items": [
+          "+10.9% after 2 down days",
+          "Citi, Jefferies stay Buy",
+          "Light volume, −35%",
+          "Next: Jan 5 share unlock"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
