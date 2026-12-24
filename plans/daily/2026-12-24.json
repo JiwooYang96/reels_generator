@@ -27,7 +27,7 @@
         "sub": "record close, Dec 24",
         "tone": "good"
       },
-      "voice": "Your fund's Anthropic lost 11%, then hit $157.",
+      "voice": "Your fund's Anthropic lost 11%, then beat records.",
       "seconds": 3.8
     },
     {
@@ -181,7 +181,7 @@
         ],
         "badge": "~12x"
       },
-      "voice": "Big customers grew: over 11,900 spend $100,000 a year, up from 950.",
+      "voice": "Its biggest customers rose to 11,900, from 950 a year ago.",
       "seconds": 6.0
     },
     {
@@ -257,7 +257,7 @@
         "event": "Up to 303M more shares can be sold",
         "note": "Insiders' lock-up ends, per Kalkine"
       },
-      "voice": "The $157 record's first test: January 5, when up to 303 million shares unlock.",
+      "voice": "Anthropic's next test: January 5, when up to 303 million shares unlock.",
       "seconds": 6.0
     },
     {
