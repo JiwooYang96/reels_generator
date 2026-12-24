@@ -1,0 +1,281 @@
+{
+  "id": "2026-12-24",
+  "title": "Anthropic's round trip to a record",
+  "story": "Anthropic closed at a record $157.05 on Christmas Eve, winning back the 11% it lost after joining the Nasdaq-100 as new models kept their prices, though the business still runs at a loss.",
+  "structure": "timeline (Friday's record, the two-day slide after the index entry, the comeback, the new record, what investors now pay, the loss, January 5)",
+  "hookFamily": "stake (Nasdaq-100 funds own it: lost 11%, then a record)",
+  "music": "lift",
+  "post": {
+    "caption": "Anthropic stock closed at a record $157.05 on Christmas Eve, up 2.7% (The Motley Fool, Kalkine), winning back the 11% it lost in the two days after it joined the Nasdaq-100 on December 21.\nThe Motley Fool credits new Claude Opus 5.6 and Sonnet 5.6 models that improved without higher usage prices, and big customers rose to 11,900 from about 950 a year earlier. The catch: at about $2 trillion, buyers pay roughly 25 times its $81 billion sales pace (our math), and it posted a $567 million operating loss last quarter. Next: up to 303 million more shares can be sold from January 5.\n\nGet this week's five, free every Saturday → link in bio.\n\n#anthropic #anthropicstock #nasdaq100 #aistocks\n\nSources: The Motley Fool (Dec 24), Kalkine Media (Dec 24), BigGo Finance (Dec 24). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "−11%, then"
+        },
+        {
+          "t": "a record.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a red paper kite soaring high over a windy green hilltop after a dip, its long ribbon tail curling behind it, bright winter sky",
+        "big": "$157.05",
+        "sub": "record close, Dec 24",
+        "tone": "good"
+      },
+      "voice": "Your fund's Anthropic lost 11%, then hit $157.",
+      "seconds": 3.8
+    },
+    {
+      "type": "stampList",
+      "hook": true,
+      "caption": [
+        {
+          "t": "In the index"
+        },
+        {
+          "t": "since Monday.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Kalkine Media, Dec 24 2026",
+      "props": {
+        "windowTitle": "Nasdaq-100 funds",
+        "rows": [
+          {
+            "name": "Anthropic",
+            "value": "ANT",
+            "stamped": true
+          }
+        ],
+        "stamp": "HELD",
+        "footnote": "Added Dec 21: index funds had to buy it"
+      },
+      "voice": "Nasdaq-100 funds own it.",
+      "seconds": 2.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "A record close,"
+        },
+        {
+          "t": "up 2.7%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool; Kalkine Media, Dec 24 2026",
+      "props": {
+        "label": "Anthropic close, Dec 24",
+        "from": 150,
+        "to": 157.05,
+        "decimals": 2,
+        "prefix": "$",
+        "tone": "good",
+        "sub": "above Friday's record of $155.07"
+      },
+      "voice": "On Christmas Eve it closed at a record $157.05, above last Friday's peak.",
+      "seconds": 5.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Better models,"
+        },
+        {
+          "t": "same prices.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool; BigGo Finance, Dec 24 2026",
+      "props": {
+        "n": 1,
+        "title": "Why buyers came back",
+        "steps": [
+          "New Claude models launch",
+          "Usage prices stay the same",
+          "AI buyers return"
+        ],
+        "stat": {
+          "value": "+3 pts",
+          "label": "Opus 5.6 over the old leader, AI index"
+        }
+      },
+      "voice": "It rose after new Claude models got better without higher prices, the Fool says.",
+      "seconds": 5.8
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "The slide,"
+        },
+        {
+          "t": "fully undone.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Kalkine Media; BigGo Finance, Dec 2026",
+      "props": {
+        "items": [
+          {
+            "label": "FRI",
+            "value": "$155"
+          },
+          {
+            "label": "TUE",
+            "value": "−11%"
+          },
+          {
+            "label": "WED",
+            "value": "+10.9%"
+          },
+          {
+            "label": "THU",
+            "value": "$157"
+          }
+        ],
+        "note": "Two down days after joining the index, then two up days",
+        "noteHighlight": "two up days"
+      },
+      "voice": "That undid an 11% slide from its first two days in the index.",
+      "seconds": 5.6
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Big customers:"
+        },
+        {
+          "t": "12x in a year.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 24 2026",
+      "props": {
+        "title": "Customers spending $100K+ a year",
+        "bars": [
+          {
+            "label": "A year earlier",
+            "value": 950,
+            "display": "~950"
+          },
+          {
+            "label": "September",
+            "value": 11900,
+            "display": "11,900",
+            "highlight": true
+          }
+        ],
+        "badge": "~12x"
+      },
+      "voice": "Big customers grew: over 11,900 spend $100,000 a year, up from 950.",
+      "seconds": 6.0
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Paying 25x"
+        },
+        {
+          "t": "its sales pace.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Our math from The Motley Fool, Dec 24 2026",
+      "props": {
+        "left": {
+          "name": "MARKET VALUE",
+          "value": "$2.04T",
+          "caption": "at Thursday's close"
+        },
+        "right": {
+          "name": "SALES PACE",
+          "value": "$81B",
+          "caption": "a year, as of October"
+        },
+        "winner": "none"
+      },
+      "voice": "Still, at $2 trillion, buyers pay about 25 times its yearly sales pace.",
+      "seconds": 5.4
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Still losing"
+        },
+        {
+          "t": "money.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 24 2026",
+      "props": {
+        "label": "Operating loss, third quarter",
+        "from": 0,
+        "to": 567,
+        "prefix": "$",
+        "suffix": "M",
+        "sign": "−",
+        "tone": "bad",
+        "sub": "running the business cost more than it earned"
+      },
+      "voice": "It also posted a loss of $567 million running the business last quarter.",
+      "seconds": 5.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "The record's test:"
+        },
+        {
+          "t": "January 5.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "JAN",
+        "date": "Jan 5",
+        "event": "Up to 303M more shares can be sold",
+        "note": "Insiders' lock-up ends, per Kalkine"
+      },
+      "voice": "The $157 record's first test: January 5, when up to 303 million shares unlock.",
+      "seconds": 6.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Anthropic's round trip",
+        "items": [
+          "−11%, then a $157 record",
+          "New models, same prices",
+          "~25x its sales pace",
+          "Next: Jan 5 share unlock"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
