@@ -1994,6 +1994,11 @@
   "tile": "light",
   "source": "nvstly/icons@3ba2624"
  },
+ "SPCX": {
+  "name": "SPCX",
+  "tile": "dark",
+  "source": "nvstly/icons@main"
+ },
  "SPG": {
   "name": "Simon Property Group",
   "tile": "light",

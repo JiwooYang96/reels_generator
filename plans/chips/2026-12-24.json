@@ -1,0 +1,307 @@
+{
+  "id": "chips-2026-12-24",
+  "handle": "@5beforemonday",
+  "title": "SpaceX's $250B Nvidia report",
+  "story": "A Times report said SpaceX may buy $250 billion of Nvidia chips in 2027, yet Nvidia rose only 0.7%: one unnamed source, and Trump will sign the chip bill.",
+  "structure": "single number ($250B: what it is, how big for Nvidia, why the stock rose, what SpaceX already runs, what is signed, the unconfirmed source, the chip bill, Monday)",
+  "hookFamily": "belief break (a $250 billion order; Nvidia rose only 0.7%)",
+  "music": "lift",
+  "scenes": [
+    {
+      "type": "open.cashRain",
+      "caption": [
+        {
+          "t": "$250B of Nvidia"
+        },
+        {
+          "t": "chips?",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "big": "$250B",
+        "sub": "SpaceX's reported 2027 Nvidia chip buying",
+        "tone": "good"
+      },
+      "voice": "SpaceX may spend $250 billion on Nvidia.",
+      "seconds": 3.6
+    },
+    {
+      "type": "counter",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Nvidia rose"
+        },
+        {
+          "t": "only 0.7%",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool, Dec 24 2026",
+      "props": {
+        "label": "Nvidia, Thursday close",
+        "to": 0.72,
+        "decimals": 2,
+        "sign": "+",
+        "suffix": "%",
+        "tone": "good",
+        "sub": "$141.83 in the half-day session",
+        "logo": "NVDA"
+      },
+      "voice": "Yet Nvidia rose only 0.7%.",
+      "seconds": 2.8
+    },
+    {
+      "type": "donut",
+      "caption": [
+        {
+          "t": "A third of"
+        },
+        {
+          "t": "Nvidia's sales",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "New York Times via Latin Times, FinanceFeeds, Dec 23-24 2026",
+      "props": {
+        "title": "Nvidia's expected 2027 sales: ~$700B",
+        "segments": [
+          {
+            "label": "SpaceX, reported: $250B",
+            "value": 250,
+            "highlight": true
+          },
+          {
+            "label": "Everyone else: ~$450B",
+            "value": 450
+          }
+        ],
+        "center": "1/3",
+        "centerSub": "from one buyer"
+      },
+      "voice": "The New York Times says that's a third of Nvidia's expected 2027 sales.",
+      "seconds": 5.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Why it rose:"
+        },
+        {
+          "t": "a top buyer",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Motley Fool; FinanceFeeds, Dec 24 2026",
+      "props": {
+        "n": 1,
+        "title": "Why Nvidia rose",
+        "steps": [
+          "Times: $250B of buying in 2027",
+          "SpaceX would be top buyer",
+          "Nvidia closes up 0.7%"
+        ],
+        "stat": {
+          "value": "No. 1",
+          "label": "Nvidia customer in 2027, per the Times"
+        },
+        "logo": "NVDA"
+      },
+      "voice": "It rose because the report makes SpaceX Nvidia's biggest customer next year.",
+      "seconds": 5.4
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Already running"
+        },
+        {
+          "t": "2 million",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "New York Times via Latin Times, Dec 23 2026",
+      "props": {
+        "label": "Nvidia processors in SpaceX's AI unit",
+        "to": 2,
+        "suffix": "M",
+        "tone": "gold",
+        "sub": "about, as the Times reports",
+        "logo": "NVDA"
+      },
+      "voice": "SpaceX's AI unit already runs about 2 million Nvidia processors, the Times reports.",
+      "seconds": 5.8
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Signed so far:"
+        },
+        {
+          "t": "a tenth",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "SpaceX 10-Q via The Company Chronicle, Dec 23 2026",
+      "props": {
+        "title": "SpaceX, 2027 (billions)",
+        "bars": [
+          {
+            "label": "Reported buying",
+            "value": 250,
+            "display": "$250B",
+            "highlight": true
+          },
+          {
+            "label": "Committed in filings",
+            "value": 25.6,
+            "display": "$25.6B"
+          }
+        ],
+        "badge": "~1/10"
+      },
+      "voice": "But SpaceX's filings show only $25.6 billion committed for 2027, a tenth of that.",
+      "seconds": 6.4
+    },
+    {
+      "type": "stampList",
+      "caption": [
+        {
+          "t": "One source,"
+        },
+        {
+          "t": "no confirmation",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "AI Stock Wire; Latin Times, Dec 23 2026",
+      "props": {
+        "windowTitle": "The $250B report",
+        "rows": [
+          {
+            "name": "Source",
+            "value": "1 unnamed person",
+            "stamped": false
+          },
+          {
+            "name": "SpaceX",
+            "value": "No comment",
+            "stamped": false,
+            "logo": "SPCX"
+          },
+          {
+            "name": "Nvidia",
+            "value": "Not confirmed",
+            "stamped": true,
+            "logo": "NVDA"
+          }
+        ],
+        "stamp": "UNCONFIRMED",
+        "footnote": "Neither company's filings name the figure"
+      },
+      "voice": "The figure rests on one unnamed source, and neither company has confirmed it.",
+      "seconds": 5.6
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Chips fell as"
+        },
+        {
+          "t": "Trump will sign",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Seoul Economic Daily; Yahoo Finance (NBC), Dec 24 2026",
+      "props": {
+        "left": {
+          "name": "Nvidia",
+          "value": "+0.72%",
+          "caption": "pared a 2% gain",
+          "logo": "NVDA"
+        },
+        "right": {
+          "name": "Chip index",
+          "value": "−0.90%",
+          "caption": "Philadelphia SOX"
+        },
+        "winner": "left"
+      },
+      "voice": "Chip stocks fell 0.9% from Wednesday after Trump said he'll sign the export bill.",
+      "seconds": 6.2
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "The bill: \"lots"
+        },
+        {
+          "t": "of problems\"",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a heavy wooden drawbridge slowly being raised over a moat in front of an old stone harbour, chains pulled tight, grey winter sky"
+      },
+      "voice": "He told NBC the bill can cause problems, but he'll sign it.",
+      "seconds": 5.6
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next: Monday's"
+        },
+        {
+          "t": "first test",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "MON",
+        "date": "DEC 28",
+        "event": "Markets reopen after Christmas",
+        "note": "$250B report: one source, unconfirmed",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Markets reopen Monday, December 28, with the $250 billion still unconfirmed.",
+      "seconds": 5.4
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "SpaceX's $250B Nvidia report",
+        "items": [
+          "$250B: 1/3 of Nvidia sales",
+          "Nvidia only +0.7%",
+          "Committed: $25.6B",
+          "Chips −0.9% on the bill"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Nvidia stock rose only 0.72% to $141.83 on Christmas Eve after The New York Times reported SpaceX may buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia's expected sales and enough to make SpaceX its biggest customer.\nThe catch: the figure rests on one unnamed source, neither company confirmed it, and SpaceX's filings show $25.6 billion committed for 2027. Chip stocks fell 0.9% after Trump told NBC he will sign the China export bill. Markets reopen Monday, December 28.\n\nGet this week's five, free every Saturday → link in bio.\n\n#semiconductors #nvda #nvidia #spacex #chipstocks\n\nSources: The Motley Fool (Dec 24), The New York Times via Latin Times (Dec 23), The Company Chronicle (Dec 23), AI Stock Wire (Dec 23), FinanceFeeds (Dec 24), Yahoo Finance citing NBC News (Dec 24), Seoul Economic Daily (Dec 24). Not investment advice."
+  }
+}
