@@ -1,0 +1,250 @@
+{
+  "id": "2026-12-26",
+  "title": "Tesla's first $29,990 Cybercab",
+  "story": "Tesla delivered its first $29,990 Cybercab, a car with no steering wheel, to a private buyer this week, but it needs $299 a month, can't charge at home, and the stock barely moved.",
+  "structure": "special edition: escalation -> rehook -> open loop (the sale, the subscription, the zones, the charger, the five-year cost, Musk's go-slow, the flat stock, January)",
+  "hookFamily": "number + viewer callout (a $29,990 car you can't steer)",
+  "music": "neutral",
+  "post": {
+    "caption": "Tesla delivered its first Cybercab to a private buyer in Austin on Wednesday: $29,990, two seats, no steering wheel or pedals, and it drove itself to his home, the company says (Engadget, Electrek).\nThe catch: it won't drive without a $299-a-month autonomy subscription, only runs inside Tesla's robotaxi zones, and has to be charged by an attendant at a Supercharger. Electrek tallies about $47,631 over five years, more than a Model Y with self-driving. Musk has said most Cybercabs will stay Tesla-owned. The stock rose 0.5% that day and closed Thursday at $393.52.\n\nThis week's five just landed, free -> link in bio.\n\n#tesla #cybercab #robotaxi #techstocks #stockmarket\n\nSources: Engadget (Dec 24), Electrek (Dec 23), Stocktwits (Dec 23), TradingKey (Dec 24), Kalkine Media (Dec 24 close). The five-year cost is Electrek's estimate, before tax, insurance and charging. Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "First Cybercab:"
+        },
+        {
+          "t": "$29,990.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a small rounded two-seat electric pod car with smooth plain silver bodywork and both wide doors swung upward, parked alone in a sunny suburban driveway beside a palm tree, the painting filling the whole frame edge to edge",
+        "style": "riso",
+        "big": "SOLD",
+        "sub": "to a private buyer in Austin, Dec 23",
+        "tone": "good",
+        "ticker": "TSLA"
+      },
+      "voice": "Tesla sold its first Cybercab, for $29,990.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "hook": true,
+      "caption": [
+        {
+          "t": "No wheel."
+        },
+        {
+          "t": "No pedals.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "the inside of a small car cabin, two cushioned seats facing a smooth bare dashboard and a wide curved windshield, a quiet street outside in soft morning light",
+        "style": "riso"
+      },
+      "voice": "You can't steer it.",
+      "seconds": 2.4
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Plus"
+        },
+        {
+          "t": "$299 a month.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Engadget, Dec 24; Electrek, Dec 23 2026",
+      "props": {
+        "label": "Autonomy subscription the car needs to drive",
+        "from": 0,
+        "to": 299,
+        "prefix": "$",
+        "suffix": "/mo",
+        "tone": "bad",
+        "sub": "first month free, per Electrek",
+        "logo": "TSLA"
+      },
+      "voice": "On top of that price, it won't drive without a $299 monthly autonomy subscription.",
+      "seconds": 5.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "It only drives"
+        },
+        {
+          "t": "in Tesla zones.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Engadget, Dec 24; TradingKey, Dec 24 2026",
+      "props": {
+        "n": 1,
+        "title": "Why it can't go just anywhere",
+        "steps": [
+          "No wheel, no pedals",
+          "Only Tesla's software drives",
+          "Robotaxi zones only"
+        ],
+        "stat": {
+          "value": "1",
+          "label": "car delivered to a buyer so far"
+        },
+        "logo": "TSLA"
+      },
+      "voice": "Because it has no wheel or pedals, it only runs inside Tesla's robotaxi zones.",
+      "seconds": 5.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Charging?"
+        },
+        {
+          "t": "Not at home.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a heavy coiled electric charging cable hanging unused on a red brick garage wall beside an empty concrete parking space, a single bare bulb overhead",
+        "style": "riso"
+      },
+      "voice": "It can't charge at home either: an attendant plugs it in at a Supercharger.",
+      "seconds": 5.6
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Five years:"
+        },
+        {
+          "t": "$47,631.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Electrek estimate, Dec 23 2026",
+      "props": {
+        "title": "Five-year cost before tax and insurance (Electrek est.)",
+        "bars": [
+          {
+            "label": "Cybercab",
+            "value": 47631,
+            "display": "$47,631",
+            "highlight": true
+          },
+          {
+            "label": "Model Y + FSD",
+            "value": 46000,
+            "display": "~$46,000"
+          }
+        ]
+      },
+      "voice": "Over five years, Electrek tallies $47,631, more than a Model Y with self-driving.",
+      "seconds": 5.8
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Private sales:"
+        },
+        {
+          "t": "slow on purpose.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Stocktwits; Electrek, Dec 23 2026",
+      "props": {
+        "outlet": "Stocktwits",
+        "date": "Dec 23, 2026",
+        "text": "Musk: \"The reason we're a little bit slow on, say, selling Cybercab is that there's no steering wheel and pedals.\"",
+        "highlight": "a little bit slow"
+      },
+      "voice": "Musk has said most Cybercabs will stay Tesla-owned, so private sales will be slow.",
+      "seconds": 5.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Delivery day:"
+        },
+        {
+          "t": "just +0.5%.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "TradingKey, Dec 24; Kalkine, Dec 24 2026",
+      "props": {
+        "label": "Tesla shares on delivery day, Dec 23",
+        "from": 0,
+        "to": 0.5,
+        "decimals": 1,
+        "sign": "+",
+        "suffix": "%",
+        "tone": "gold",
+        "sub": "closed Thursday at $393.52",
+        "logo": "TSLA"
+      },
+      "voice": "Still, Tesla shares rose just half a percent on delivery day.",
+      "seconds": 4.4
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next test:"
+        },
+        {
+          "t": "early January.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "JAN",
+        "date": "Jan 2",
+        "event": "Tesla's Q4 delivery report",
+        "note": "Or Jan 4; not yet set, per TradingKey"
+      },
+      "voice": "After the first $29,990 Cybercab, Tesla's quarterly delivery count is due in early January.",
+      "seconds": 6.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Tesla's first $29,990 Cybercab",
+        "items": [
+          "No wheel, no pedals",
+          "Needs $299 a month",
+          "5 years: $47,631 (est.)",
+          "Stock: +0.5% that day"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
