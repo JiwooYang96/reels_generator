@@ -22,12 +22,13 @@
         }
       ],
       "props": {
-        "subject": "a small rounded two-seat electric pod car with smooth plain silver bodywork and both wide doors swung upward, parked alone in a sunny suburban driveway beside a palm tree, the painting filling the whole frame edge to edge",
+        "subject": "an empty sunny suburban driveway with two fresh curving tire tracks leading up to a white garage door, a tall palm tree and red tiled roof beside it, the painting filling the whole frame edge to edge",
         "style": "riso",
         "big": "SOLD",
         "sub": "to a private buyer in Austin, Dec 23",
         "tone": "good",
-        "ticker": "TSLA"
+        "ticker": "TSLA",
+        "seed": "v2"
       },
       "voice": "Tesla's first Cybercab sold for under $30,000.",
       "seconds": 3.8
@@ -46,8 +47,9 @@
         }
       ],
       "props": {
-        "subject": "the inside of a small car cabin, two cushioned seats facing a smooth bare dashboard and a wide curved windshield, a quiet street outside in soft morning light",
-        "style": "riso"
+        "subject": "the wide red back seat bench of a small car seen through its open side door, soft cushions, a quiet sunny street beyond the far window",
+        "style": "riso",
+        "seed": "v2"
       },
       "voice": "You can't steer it.",
       "seconds": 2.4
@@ -121,8 +123,9 @@
         }
       ],
       "props": {
-        "subject": "a heavy coiled electric charging cable hanging unused on a red brick garage wall beside an empty concrete parking space, a single bare bulb overhead",
-        "style": "riso"
+        "subject": "an empty home garage with its door rolled up at dusk, bare brick walls, a single glowing bulb hanging from the ceiling over a clean concrete floor",
+        "style": "riso",
+        "seed": "v2"
       },
       "voice": "It can't charge at home either: an attendant plugs it in at a Supercharger.",
       "seconds": 5.6
