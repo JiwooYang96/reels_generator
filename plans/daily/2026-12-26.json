@@ -29,8 +29,8 @@
         "tone": "good",
         "ticker": "TSLA"
       },
-      "voice": "Tesla sold its first Cybercab, for $29,990.",
-      "seconds": 3.6
+      "voice": "Tesla's first Cybercab sold for under $30,000.",
+      "seconds": 3.8
     },
     {
       "type": "illustration",
@@ -156,7 +156,7 @@
           }
         ]
       },
-      "voice": "Over five years, Electrek tallies $47,631, more than a Model Y with self-driving.",
+      "voice": "Electrek puts five years at $47,631, more than a self-driving Model Y.",
       "seconds": 5.8
     },
     {
@@ -226,7 +226,7 @@
         "event": "Tesla's Q4 delivery report",
         "note": "Or Jan 4; not yet set, per TradingKey"
       },
-      "voice": "After the first $29,990 Cybercab, Tesla's quarterly delivery count is due in early January.",
+      "voice": "After its first Cybercab, Tesla's quarterly delivery count is expected in early January.",
       "seconds": 6.0
     },
     {
