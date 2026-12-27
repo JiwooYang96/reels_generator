@@ -1,0 +1,314 @@
+{
+  "id": "2026-12-27",
+  "title": "Sunday special: Facebook's $1B Instagram deal cost $715M; the app now makes an estimated $32B a year in US ads",
+  "story": "Facebook bought Instagram in 2012 because it grew faster; falling shares cut the $1 billion price to $715 million, and it now earns about $32 billion a year in US ads.",
+  "structure": "special edition: myth vs fact (the $1 billion deal vs the $715 million it cost, then what it became)",
+  "hookFamily": "belief break (the $1B deal really cost $715M)",
+  "music": "lift",
+  "post": {
+    "caption": "In April 2012 Facebook announced it would buy Instagram, a 13-person app that made no money, for about $1 billion in cash and shares. Facebook's stock fell after its IPO, so by the time the deal closed it cost $715 million.\nZuckerberg wrote at the time that Instagram was growing so much faster than Facebook that they had to buy it. The FTC sued to undo the deal in 2020; a judge ruled for Meta in November 2025. eMarketer estimated Instagram would bring in about $32 billion of US ad revenue in 2025.\n\nSunday special. Get this week's five, free every Saturday -> link in bio.\n\n#instagram #meta #facebook #investing #businesshistory\n\nSources: Facebook newsroom (Apr 9, 2012) on the ~$1B deal; The Next Web (Oct 24, 2012) on the $715M final cost; Fortune (Apr 19, 2016) on 13 employees, no revenue and 30M users; Business Insider via Yahoo (Apr 2025) on Zuckerberg's 2012 message; MarketBeat via Nasdaq (Nov 23, 2025) on the Nov 18, 2025 ruling; TechCrunch (Sep 24, 2025) on 3 billion monthly users; eMarketer (Dec 18, 2024) on the $32.03B 2025 US ad revenue estimate. The 45x and 100x are our math from those pages. Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "$715M",
+          "key": true
+        },
+        {
+          "t": "for"
+        },
+        {
+          "t": "Instagram.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a small vintage instant camera sitting on top of a tall neat stack of gold coins on a wooden desk",
+        "style": "riso",
+        "big": "$715M",
+        "sub": "what Facebook finally paid, 2012",
+        "tone": "gold",
+        "ticker": "META"
+      },
+      "voice": "Instagram cost Facebook just $715 million.",
+      "seconds": 3.6
+    },
+    {
+      "type": "illustration",
+      "hook": true,
+      "caption": [
+        {
+          "t": "13"
+        },
+        {
+          "t": "staff."
+        },
+        {
+          "t": "No"
+        },
+        {
+          "t": "revenue.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a tiny cramped startup loft with a few mismatched desks, coffee mugs and a single potted plant under a skylight",
+        "style": "riso"
+      },
+      "voice": "Thirteen staff, no revenue.",
+      "seconds": 3.0
+    },
+    {
+      "type": "priceSlam",
+      "caption": [
+        {
+          "t": "Billed"
+        },
+        {
+          "t": "at"
+        },
+        {
+          "t": "$1B.",
+          "key": true
+        },
+        {
+          "t": "Paid"
+        },
+        {
+          "t": "less.",
+          "br": true
+        }
+      ],
+      "source": "Facebook, Apr 9 2012; The Next Web, Oct 24 2012",
+      "props": {
+        "label": "Facebook's Instagram deal",
+        "sublabel": "cash plus Facebook shares",
+        "oldValue": "$1B",
+        "newValue": "$715M",
+        "logo": "META"
+      },
+      "voice": "The price fell from $1 billion to $715 million as Facebook's shares sank.",
+      "seconds": 6.4
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "It"
+        },
+        {
+          "t": "grew"
+        },
+        {
+          "t": "faster",
+          "key": true
+        },
+        {
+          "t": "than"
+        },
+        {
+          "t": "Facebook.",
+          "br": true
+        }
+      ],
+      "source": "Business Insider via Yahoo, Apr 2025",
+      "props": {
+        "outlet": "Business Insider",
+        "date": "Zuckerberg, 2012 message",
+        "text": "Instagram was growing so much faster than us that we had to buy them for $1 billion",
+        "highlight": "growing so much faster than us"
+      },
+      "voice": "Zuckerberg wrote that Instagram was growing so much faster, they had to buy it.",
+      "seconds": 6.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "30M",
+          "key": true
+        },
+        {
+          "t": "users"
+        },
+        {
+          "t": "in"
+        },
+        {
+          "t": "two"
+        },
+        {
+          "t": "years.",
+          "br": true
+        }
+      ],
+      "source": "Fortune, Apr 19 2016; Facebook, Apr 9 2012",
+      "props": {
+        "label": "Instagram users at the 2012 deal",
+        "from": 0,
+        "to": 30,
+        "suffix": "M",
+        "tone": "gold",
+        "sub": "two years after launch",
+        "logo": "META"
+      },
+      "voice": "It had thirty million users after two years, Facebook's biggest app purchase yet.",
+      "seconds": 5.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Now:"
+        },
+        {
+          "t": "3B",
+          "key": true
+        },
+        {
+          "t": "a"
+        },
+        {
+          "t": "month.",
+          "br": true
+        }
+      ],
+      "source": "TechCrunch, Sep 24 2025; our math",
+      "props": {
+        "label": "Instagram monthly users, Sept 2025",
+        "from": 0,
+        "to": 3,
+        "suffix": "B",
+        "tone": "good",
+        "sub": "100 times its size at the deal",
+        "logo": "META"
+      },
+      "voice": "By September 2025, Instagram had three billion monthly users, a hundred times more.",
+      "seconds": 5.8
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {
+          "t": "Then"
+        },
+        {
+          "t": "the"
+        },
+        {
+          "t": "FTC",
+          "key": true
+        },
+        {
+          "t": "sued.",
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a heavy wooden gavel resting beside a small vintage instant camera on a polished courtroom table, warm light from tall windows",
+        "style": "riso"
+      },
+      "voice": "But in 2020 the FTC sued, saying Facebook bought it to neutralise a rival.",
+      "seconds": 5.8
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {
+          "t": "Meta"
+        },
+        {
+          "t": "keeps",
+          "key": true
+        },
+        {
+          "t": "it.",
+          "br": true
+        }
+      ],
+      "source": "Facebook 2012; MarketBeat via Nasdaq, Nov 23 2025",
+      "props": {
+        "items": [
+          {
+            "label": "2012",
+            "value": "Bought"
+          },
+          {
+            "label": "2020",
+            "value": "FTC sues"
+          },
+          {
+            "label": "2025",
+            "value": "Meta wins"
+          }
+        ],
+        "note": "Judge ruled Nov 18, 2025: no forced sale",
+        "noteHighlight": "no forced sale"
+      },
+      "voice": "In November 2025 a judge ruled for Meta, so it keeps Instagram.",
+      "seconds": 5.2
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "$715M"
+        },
+        {
+          "t": "once."
+        },
+        {
+          "t": "$32B",
+          "key": true,
+          "br": true
+        },
+        {
+          "t": "a"
+        },
+        {
+          "t": "year."
+        }
+      ],
+      "source": "The Next Web, Oct 2012; eMarketer, Dec 18 2024 (2025 est.)",
+      "props": {
+        "title": "Instagram: price vs US ad sales",
+        "bars": [
+          {
+            "label": "Price, 2012",
+            "value": 0.715,
+            "display": "$715M"
+          },
+          {
+            "label": "US ads, 2025 est.",
+            "value": 32.03,
+            "display": "$32B",
+            "highlight": true
+          }
+        ],
+        "badge": "45x"
+      },
+      "voice": "That $715 million app made an estimated $32 billion from US ads in 2025.",
+      "seconds": 5.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Instagram's $715M price tag",
+        "items": [
+          "Billed $1B, paid $715M",
+          "13 staff, 30M users, $0",
+          "Now 3B users a month",
+          "US ads: ~$32B (2025 est.)"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
