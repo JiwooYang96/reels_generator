@@ -140,5 +140,211 @@
    "caption": "Can NAVIDA sell their chips in China \n\n#nvidia #ai #business #technews #investing"
   }
  ],
- "analysed": []
+ "analysed": [
+  {
+   "username": "king_trading_zone",
+   "url": "https://www.instagram.com/p/DhExT-eMC1x/",
+   "views": 1838468,
+   "_multiple": 177.38,
+   "seconds": 80.1,
+   "analysis": {
+    "hook": {
+     "technique": "list",
+     "replicable_formula": "Day [N] of [M]: [one basic market idea] in plain words (series badge + progress dots)"
+    },
+    "first_frame": "Blank: dark grainy background, nothing else; at 0.5 s a yellow 'DAY 1' badge, by 3 s 'TRADING / SEEKHNA SHURU' and a 30-dot '30 DAYS CHALLENGE' tracker",
+    "onscreen_hook": "DAY 1 / TRADING SEEKHNA SHURU / 30 DAYS CHALLENGE",
+    "spoken_first_line": "Day one, today we are starting to learn trading. First of all, what is trading?",
+    "why_it_works": "A numbered series promises a complete course, so beginners follow to get day 2; the progress tracker makes the reel feel like part of something worth saving (177x its account, Hindi beginner education, not news)."
+   }
+  },
+  {
+   "username": "prasoonnnnnnnn",
+   "url": "https://www.instagram.com/p/DhCZmMOPxC0/",
+   "views": 1317945,
+   "_multiple": 127.16,
+   "seconds": 80.3,
+   "analysis": {
+    "hook": {
+     "technique": "story-tease",
+     "replicable_formula": "You might think [obvious read of the event], but it goes way deeper than that. (word-by-word kinetic text, then collage cuts)"
+    },
+    "first_frame": "Near blank: black screen with one small white word 'You'; by 1 s a cut-out press photo of a chip CEO with his name in big type, by 3 s a personal photo with a woman and a huge word overlay",
+    "onscreen_hook": "You might think",
+    "spoken_first_line": "You might think [the CEO] fell for a normal honeymoon, but it goes way deeper than that.",
+    "why_it_works": "A 'you think X, but really Y' gap on a famous name plus fast collage editing; the creator labels it an editing showcase with an AI voice and 'fact check yourself' on a spy rumour, so the reach came from gossip and editing, not news. Not a format for us (allegations, images of people)."
+   }
+  },
+  {
+   "username": "the.investor.perspective",
+   "url": "https://www.instagram.com/p/DhSpOyDAv43/",
+   "views": 757003,
+   "_multiple": 73.04,
+   "seconds": 82.5,
+   "analysis": {
+    "hook": {
+     "technique": "curiosity-gap",
+     "replicable_formula": "The last time [index/stock] looked like this, [famous past event]. Is [today's version] the same? (old line pre-drawn, today's line draws over it, then the measure that separates them)"
+    },
+    "first_frame": "Headline text 'The last time it looked like this...' with subtitle 'The dot-com bubble, lined up with today', and a grey dot-com-era S&P 500 line already drawn on a dark chart",
+    "onscreen_hook": "The last time it looked like this...",
+    "spoken_first_line": "The last time the market looked like this, the dot-com bubble was popping, so is the AI bubble popping?",
+    "why_it_works": "A historical overlay makes the viewer wait to see if today's line follows the old one; the caption answers with a measure (prices vs profits), so the reel informs instead of scaring. Faceless data chart, 73x."
+   }
+  },
+  {
+   "username": "the.investor.perspective",
+   "url": "https://www.instagram.com/p/DhDkR0jgbbq/",
+   "views": 414439,
+   "_multiple": 39.99,
+   "seconds": 64.3,
+   "analysis": {
+    "hook": {
+     "technique": "number-shock",
+     "replicable_formula": "The last time [stock] was this cheap by [named measure], it traded at [old split-adjusted price]. (measure defined on screen, long-history line draws to a record-low label)"
+    },
+    "first_frame": "Headline text 'Nvidia's P/E, since 2012.' with subtitle 'Price / last 12 months of earnings' over an empty chart; the line starts drawing at 0.5 s and a big '13.2x / LOWEST SINCE JAN 2013' label lands at 2 s",
+    "onscreen_hook": "Nvidia's P/E, since 2012. / 13.2x lowest since Jan 2013",
+    "spoken_first_line": "The last time Nvidia was trading this cheap, the stock was 28 cents.",
+    "why_it_works": "One plain measure explained in the subtitle, a decade of history in 2 s and a 'lowest since' label give a reason to keep watching; same faceless template as n3 and 40x its account."
+   }
+  },
+  {
+   "username": "sesonewss",
+   "url": "https://www.instagram.com/p/DhSvza2tUm-/",
+   "views": 265687,
+   "_multiple": 25.63,
+   "seconds": 70.8,
+   "analysis": {
+    "hook": {
+     "technique": "visual-shock",
+     "replicable_formula": "MISSING: [market number people check] (poster metaphor) - why it vanished and where it still shows"
+    },
+    "first_frame": "Picture and text: a cartoon 'MISSING' poster reading 'GMP' (IPO grey market premium, 'last seen: IPO websites') pinned to a wall, a cartoon detective dog walking below",
+    "onscreen_hook": "MISSING: GMP / IPO grey market premium",
+    "spoken_first_line": "IPO GMP has suddenly vanished, but one website still shows it.",
+    "why_it_works": "A familiar picture metaphor (missing poster) makes an abstract market change concrete at frame 0, and the letters dissolving at 3 s show the event without words (26x, Hindi/Urdu IPO news)."
+   }
+  },
+  {
+   "username": "wiktrades",
+   "url": "https://www.instagram.com/p/DhPnEp4h1tm/",
+   "views": 95987,
+   "_multiple": 9.26,
+   "seconds": 5.2,
+   "analysis": {
+    "hook": {
+     "technique": "relatable-pain",
+     "replicable_formula": "How it feels [losing $X] to [market or stock], meme caption on a 5 s loop"
+    },
+    "first_frame": "Face and text: a man in a suit at a desk with a laptop, caption 'How it feels donating $500 to a charity called \"Nasdaq\"'",
+    "onscreen_hook": "How it feels donating $500 to a charity called \"Nasdaq\"",
+    "spoken_first_line": "",
+    "why_it_works": "A 5-second relatable-loss joke that loops and gets sent to friends; no news, all identity (9x). Not our format, but proof that the viewer's own loss is the most shareable frame."
+   }
+  },
+  {
+   "username": "pebble_stocks",
+   "url": "https://www.instagram.com/p/DhQbFioTFEW/",
+   "views": 90826,
+   "_multiple": 8.76,
+   "seconds": 129.4,
+   "analysis": {
+    "hook": {
+     "technique": "direct-address",
+     "replicable_formula": "If you put $1,000 into [company] on [date], [what it would be worth now] (dated price in small print, one big object illustration)"
+    },
+    "first_frame": "Text and picture: 'SPCX - WHAT IF?' kicker, headline 'If you put $1,000', a large rocket illustration on a light paper background, small print 'SPCX closing price $151.77, Dec 21, 2026'",
+    "onscreen_hook": "If you put $1,000 into SpaceX today,",
+    "spoken_first_line": "If you put a thousand dollars in SpaceX today, how much could it be worth by the end of 2030?",
+    "why_it_works": "The $1,000 frame turns a stock into the viewer's own money and the dated price in the corner looks trustworthy; ours should look back with real prices rather than project forward (9x)."
+   }
+  },
+  {
+   "username": "faithfilledfutures",
+   "url": "https://www.instagram.com/p/DhdQOMnhvSk/",
+   "views": 8009,
+   "_multiple": 0.77,
+   "seconds": 145.7,
+   "analysis": {
+    "hook": {
+     "technique": "number-shock",
+     "replicable_formula": "[N] trading days left in [year], and [dated event] lands in the middle of them (week-ahead title with dates)"
+    },
+    "first_frame": "Face and text: a woman in Christmas pyjamas by a tree, title 'Stock Market Report December 28, 2026 - Jan 1, 2027'",
+    "onscreen_hook": "Stock Market Report December 28, 2026 - Jan 1, 2027 / FOUR TRADING DAYS LEFT IN 2026",
+    "spoken_first_line": "Four trading days left in 2026 and the Fed's private notes drop in the middle of them.",
+    "why_it_works": "A countdown plus a named dated event gives the week a shape, but the talking-head weekly recap at 0.77x shows the format is the account's floor, not a breakout."
+   }
+  },
+  {
+   "username": "mistrcharts",
+   "url": "https://www.instagram.com/p/Dhd7OcSON-T/",
+   "views": 2318,
+   "_multiple": 0.22,
+   "seconds": 80.2,
+   "analysis": {
+    "hook": {
+     "technique": "contrarian",
+     "replicable_formula": "[Company] has more [backlog/cash] than it's worth: two stacks drawn side by side, then the catch"
+    },
+    "first_frame": "Picture: an illustrated stack of cash next to a server building labelled 'NEBIUS', a bill falling; no hook text yet (words appear one by one from 0.5 s, 'SIGNED DEALS' vs 'WORTH' tags by 3 s)",
+    "onscreen_hook": "YOU / THIS / MORE / WORTH (one word at a time; 'SIGNED DEALS' vs 'WORTH')",
+    "spoken_first_line": "No one tells you this, but [company] has more signed deals than it's worth, and you're ignoring it because the stock crashed.",
+    "why_it_works": "A versus picture of two sizes is a strong idea, but the 'no one tells you' opener and one-word captions hold back the number; 0.22x its account."
+   }
+  },
+  {
+   "username": "itsmrpayday",
+   "url": "https://www.instagram.com/p/Dhd-IjwTsHp/",
+   "views": 331,
+   "_multiple": 0.03,
+   "seconds": 47.2,
+   "analysis": {
+    "hook": {
+     "technique": "direct-address",
+     "replicable_formula": "[Viewer action]? Deadline: [date]. Then the named rule in plain words"
+    },
+    "first_frame": "Text and picture: 'SOLD STOCK?' in big type, red 'DEADLINE: DEC 31', a stick-figure cartoon on lined paper, small 'Not tax advice' line",
+    "onscreen_hook": "SOLD STOCK? DEADLINE: DEC 31",
+    "spoken_first_line": "If you sold stock for a profit this year, you have until December 31st to cut the tax on it.",
+    "why_it_works": "A clear viewer callout with a real date, but a tiny account (0.03x) and an evergreen tax tip; the format is clean, the reach was not there."
+   }
+  },
+  {
+   "username": "thepropfirmkiller",
+   "url": "https://www.instagram.com/p/DhdmHl7xzoq/",
+   "views": 134,
+   "_multiple": 0.01,
+   "seconds": 43.3,
+   "analysis": {
+    "hook": {
+     "technique": "bold-claim",
+     "replicable_formula": "[Index]: my bias is [direction] (prediction card)"
+    },
+    "first_frame": "Text and chart: 'WEEKEND ANALYSIS / NASDAQ / my bias: long', date 'DEC 27', a static candlestick chart",
+    "onscreen_hook": "NASDAQ my bias: long",
+    "spoken_first_line": "Hi guys, welcome to this new episode of the Weekend Analysis on the Nasdaq.",
+    "why_it_works": "A prediction with a greeting as line 1 and a still chart: nothing happens and nothing is learned in 3 s (0.01x). Also predictions, which we never make."
+   }
+  },
+  {
+   "username": "coinlab360",
+   "url": "https://www.instagram.com/p/Dha3y76SVXs/",
+   "views": 131,
+   "_multiple": 0.01,
+   "seconds": 50.2,
+   "analysis": {
+    "hook": {
+     "technique": "question",
+     "replicable_formula": "Imagine [doing the big thing] and then being told [the restriction]"
+    },
+    "first_frame": "Picture: a cartoon presenter at a desk in a studio with a city window and a clock; no text on screen at 0 s",
+    "onscreen_hook": "THE WORLD'S MOST POWERFUL AI CHIPS",
+    "spoken_first_line": "Imagine building the world's most powerful AI chips and then being told you can't sell them to one of the world's biggest markets.",
+    "why_it_works": "'Imagine' delays the news; no number, no date and a blank text area at frame 0 (0.01x)."
+   }
+  }
+ ],
+ "reader": "claude (frames + transcript)"
 }

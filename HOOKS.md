@@ -39,133 +39,90 @@ person's private life beyond what major outlets report. Never say the content is
 <!-- hookmine:start -->
 ## Winning hooks in our niche (auto, weekly)
 
-_Updated 2026-12-20 by `scripts/hookmine.py`: the stock/finance reels that beat their own account's normal views most in the last 14 days (25 reels checked), hooks read by claude (frames + transcript). Adapt the formulas; never copy a line, a claim or a number._
+_Updated 2026-12-27 by `scripts/hookmine.py`: the stock/finance reels that beat their own account's normal views most in the last 14 days (18 reels checked), hooks read by claude (frames + transcript). Adapt the formulas; never copy a line, a claim or a number._
 
-Techniques this week: number-shock x5, list x4, contrarian x2, bold-claim x2, visual-shock x2, story-tease x2, direct-address x1, relatable-pain x1.
+Techniques this week: number-shock x2, direct-address x2, list x1, story-tease x1, curiosity-gap x1, visual-shock x1, relatable-pain x1, contrarian x1, bold-claim x1, question x1.
 
-Frame 0 already shows text or a number in 16 of 19.
+Frame 0 already shows text or a number in 10 of 12.
 
-- **contrarian**, 1,176,867 views (777.32x its account), [@lifegoalinvestments](https://www.instagram.com/p/Dg0S_oYR41p/)
-  - On screen: "Death Cross For S&P 500 / Mathematically Likely"
-  - Said: "Mathematically the S&P is set to face a death cross right around Christmas."
-  - Frame 0: Talking head outdoors (sunglasses, hand on cheek in a shocked pose) under a white title card already up at 0 s: 'Death Cross For S&P 500' in black, 'Mathematically Likely' in red; word captions start at 0.5 s
-  - Formula: [Scary-named market signal] for [index/stock], [due date]. Here's the actual math: [term explained in one line], [the two numbers that cross].
-  - Why: A named, ominous technical term tied to a date everyone knows (Christmas) plus 'mathematically' promises proof rather than opinion; a jargon word the viewer half-knows opens a gap they want closed (777x its account).
-- **number-shock**, 102,233 views (67.53x its account), [@jd_durkin](https://www.instagram.com/p/DhGz-T_uW6n/)
-  - On screen: "S&P 500 gains $3 trillion in 3 days: Everything that happened on Wall Street in 60-ish seconds..."
-  - Said: "What a day, what a week, here's everything that happened today here on Wall Street in 60-ish seconds."
-  - Frame 0: Motion-blurred whip pan across the NYSE floor with an empty white title box; the headline fills in by 0.5 s
-  - Formula: [Index] [gains/loses] [$ amount] in [N days]: everything that happened [today/this week] in [N] seconds. (dated tag on screen)
-  - Why: A dollar total over a short window plus a time-boxed recap promise, with a dated tag and a real place behind it, makes a routine wrap feel like an event (67x its account).
-- **list**, 100,203 views (66.18x its account), [@overkilltrading](https://www.instagram.com/p/Dg1SMvIxLRI/)
-  - On screen: "3 STOCKS READY TO EXPLODE IN 2027!!"
-  - Said: "Alright folks, here are three stocks to watch next week. BlackRock actually just bought the last one."
-  - Frame 0: Phone-filmed TradingView chart with indicators and a big white card 'chart emoji 3 STOCKS READY TO EXPLODE IN 2027!!' already up
-  - Formula: [N] [stocks/events] for [next period]. [Big institution] just [did X] with the last one, I'll get to it.
-  - Why: A numbered list with a held-back last item tied to a famous name (BlackRock) creates an open loop to the end; the 'explode' promise is hype and stock picks are advice, so only the held-back-item structure fits us.
-- **bold-claim**, 42,593 views (28.13x its account), [@stasserfes](https://www.instagram.com/p/DhLgKOSsMrG/)
-  - On screen: "THIS IS HUGE"
-  - Said: "Anthropic just crossed a $2 trillion market cap on Friday and tomorrow Monday, millions of investors are gonna own the stock."
-  - Frame 0: Google Finance page for a just-listed company ($155.07, +74.41% in a month) with a dated tag '12/20/26', a black bar 'THIS IS HUGE' with a rocket emoji, creator holding a mic in the corner
-  - Formula: [Company] just crossed [$ milestone] on [day], and on [next date] [millions of index investors] will own it. Here's why: [index inclusion explained].
-  - Why: The vague caption is weak, but the first spoken line has a milestone, a date and a true viewer stake (index funds must buy it), with the price page as on-screen proof (28x its account).
-- **number-shock**, 6,522 views (4.31x its account), [@rachid_chikhi_](https://www.instagram.com/p/Dg77qEtgeWb/)
-  - On screen: "Nvidia : 7 milliards d'impots. Evites."
-  - Said: "NVIDIA, 7 billion in taxes avoided, we're talking about 23 billion euros, that's what the founder of Nvidia just moved, discreetly..."
-  - Frame 0: Selfie talking head in a lit shopping mall, no text at 0 s; at 0.5 s a green title 'Nvidia : 7 milliards d'impots. Evites. partie 1/2' and a dark card with the Nvidia logo and a counter rolling 3 to 7 Md euros
-  - Formula: [Company]: [$ amount] [money word]. [One-word verdict]. (counter rolls up to the number; 'part 1/2' series tag)
-  - Why: A rolling counter landing on a money figure next to a known logo, with a moral twist (taxes avoided) and a 'part 1/2' tag promising more; French account, 4.3x its account.
-- **list**, 3,468 views (2.29x its account), [@lebrieffr](https://www.instagram.com/p/DhLiyRnIYYj/)
-  - On screen: "Prix d'introduction en bourse vs cours 3 ans plus tard"
-  - Said: "(music only; 13-second reel)"
-  - Frame 0: Person walking in a lounge with a laptop, white title 'IPO price vs stock price 3 years later' (French) already up; a table of tech IPOs fills in row by row from 0.5 s
-  - Formula: [Price then] vs [price N years later] for [N famous companies], a table that fills in row by row.
-  - Why: A comparison table that builds line by line is a reason to keep watching (and to save) in a 13-second loop; the reveal of each row is the hook.
-- **number-shock**, 2,704 views (1.79x its account), [@dailysimplestock](https://www.instagram.com/p/Dg6TmaNx-Ct/)
-  - On screen: "WALL STREET SELL-OFF / DOW -1,587 POINTS"
-  - Said: "Wall Street just had its worst day in weeks. The Dow fell almost 1,600 points. That is down 3.1%."
-  - Frame 0: Faceless news card on an NYSE photo: 'MARKET CLOSE' tag with date, headline 'WALL STREET / SELL-OFF' in red, lower third 'DOW / -1,587 POINTS', caption 'Wall Street just had its worst day in weeks.'
-  - Formula: [Index] just had its [worst/best] day in [period]. [Points or $ move]. That is [%].
-  - Why: A complete, calm news card on frame 0 (closest to our format) and it beat its account only 1.8x: clear, but no gap or picture to make you stay.
-- **direct-address**, 1,967 views (1.3x its account), [@aristotle_investments](https://www.instagram.com/p/DhMCRBkBkpt/)
-  - On screen: "MY PLAYBOOK FOR BUYING THE DIP ON A STOCK"
-  - Said: "When I see revenue increasing year over year and I see net profit increasing, I want to see the stock down."
-  - Frame 0: Talking head on a black letterbox with a branded wall behind, title 'MY PLAYBOOK FOR BUYING THE DIP ON A STOCK' already up
-  - Formula: [Good numbers] up, [stock] down: that's the setup [an investor type] looks for.
-  - Why: The first line inverts expectation (good results, wanting the stock lower) but it is a personal playbook, i.e. advice, and did 1.3x its account.
-- **list**, 1,581 views (1.04x its account), [@tradingzeroseadvance](https://www.instagram.com/p/DhKF13XzoCZ/)
-  - On screen: "Stock Market Kya Hai? (Day 1)"
-  - Said: "Day 1 of the zero-to-advanced stock market series, and many people think it is gambling, but first understand this..."
-  - Frame 0: Full illustrated whiteboard sheet on cream paper (Hindi/Urdu): 'Stock Market Kya Hai? (Day 1)' with 5 numbered rows of icons (company to pizza slices to shares, NSE & BSE buildings); a pen animates over it
-  - Formula: [Topic] explained, day [N] of [30]: a one-page illustrated cheat sheet, then 'many think [myth], but first understand [fact]'.
-  - Why: A full illustrated cheat sheet is on screen at frame 0 (a screenshot/save magnet) and the series tag promises a habit; it only matched its account (1.0x).
-- **number-shock**, 1,514 views (1.0x its account), [@kenshima.trades](https://www.instagram.com/p/DhL43SPxoTF/)
-  - On screen: "$55,000 in 4 trades"
-  - Said: "Here are some of my biggest trades over the past couple months. First off, a short that netted me $20,000."
-  - Frame 0: Talking head over a futures chart with a black bar '$55,000 in 4 trades' already up
-  - Formula: [$ amount] in [N] [events]. First: [biggest one].
-  - Why: A dollar total with a small count is instant intrigue, but it is a personal P&L flex (no proof we could show), and it only matched its account.
-- **visual-shock**, 424 views (0.28x its account), [@pavltrades](https://www.instagram.com/p/DhGaYVTg6R3/)
-  - On screen: "TRADE RECAP 18/12"
-  - Said: "Going into the session, I see the Nasdaq is in a very strong uptrend..."
-  - Frame 0: Black screen with a small Nasdaq futures order-flow chart and title 'TRADE RECAP 18/12'; Spanish word captions under it
-  - Formula: [Chart screen recording] with a dated 'recap' title.
-  - Why: A chart and a date with no claim or number: 0.28x its account, a chart is evidence, not a hook.
-- **bold-claim**, 411 views (0.27x its account), [@stockskaexperts](https://www.instagram.com/p/DhKuynEgTMr/)
-  - On screen: "Only 90 paise ka stock 900 jaayega / Last Date - 21 December 2026"
-  - Said: "Whatever company the Ambani family puts its hand on turns from coal into gold..."
-  - Frame 0: Talking head with a photo of a famous business family cut in below and a black caption 'Only 90 paise stock will go to 900 / Last Date - 21 December 2026' (Hindi) already up
-  - Formula: [Tiny price] stock to [huge price], last date [date].
-  - Why: A 1,000x price promise and a deadline: pure hype and fake urgency, which our rules forbid; it still did only 0.27x its account.
-- **story-tease**, 330 views (0.22x its account), [@lewis.fixmin](https://www.instagram.com/p/DhLIt_BI8VP/)
-  - On screen: "MARTES 15 / BORRO EL ANO"
-  - Said: "On Tuesday the Nasdaq erased everything it had gained this year, and 48 hours later it had its best day in almost a month."
-  - Frame 0: Faceless dark chart card: 'MARTES 15' and red headline 'BORRO EL ANO' (Tuesday 15: it erased the year) over a Nasdaq Composite daily candle chart; a '-5.6% in December' box and the 2025 close line arrive by 2-3 s
-  - Formula: On [day], [index] erased [the year's gains]. [N] hours later, [the opposite record]. Here's what happened in between.
-  - Why: A dated reversal (erased the year, then its best day) is a real story with a gap in the middle; well built and faceless, but 0.22x its account on a Spanish-language feed.
-- **relatable-pain**, 261 views (0.17x its account), [@nqpaw](https://www.instagram.com/p/DhLzq2Kp4vv/)
-  - On screen: "it's so weird working 12hrs to then go on the market and make more than what you make in minutes"
-  - Said: "(music only)"
-  - Frame 0: Selfie in a hard hat at a convenience store, a cat sticker and '1:34 AM', white text 'it's so weird working 12hrs to then go on the market and make more than what you make in minutes'; cuts to a phone chart with +444 USD at 2 s
-  - Formula: [Long hard thing] vs [the market in minutes], then proof on a phone screen.
-  - Why: A relatable day-job contrast, but it sells trading income (advice-adjacent) and did 0.17x its account.
-- **list**, 224 views (0.15x its account), [@panic_drop](https://www.instagram.com/p/DhLtkMgBuqp/)
-  - On screen: "These 5 stocks are on sale heading into 2027."
-  - Said: "(no speech; 7-second reel)"
-  - Frame 0: Walking-path B-roll with Microsoft and Nvidia logos in the top corners and five white pills of text: 'Leave 2026 panic behind. These 5 stocks are on sale heading into 2027. Two are down 19% to 42% with wide moats intact.'
-  - Formula: [N] [companies] [down X% to Y%] from their highs heading into [year], with logos on frame 0.
-  - Why: Logos plus a % range carry it, but too much text on frame 0, no voice and a stock-picking frame: 0.15x its account.
-- **visual-shock**, 149 views (0.1x its account), [@global_startupsinsights](https://www.instagram.com/p/DhAtURIgmZR/)
-  - On screen: "[Breaking headline about the CEO's personal life, 'sources say']"
-  - Said: "(5-second still)"
-  - Frame 0: Static press photo of a tech CEO raising his right hand at a congressional hearing, a 'BREAKING NEWS' tag and a headline about the CEO's personal life attributed to 'sources say'
-  - Formula: [Executive] at [hearing], 'BREAKING' tag and a headline.
-  - Why: A scandal headline on a still photo; a sensitive people story with no market number and no motion, 0.1x its account. Not a format for us (no images of the people involved).
-- **contrarian**, 121 views (0.08x its account), [@mr.money.monkey](https://www.instagram.com/p/DhLNlE8Rwln/)
-  - On screen: "Umsatz mehr als vervierfacht / Aktie 6% im Minus"
-  - Said: "Revenue more than quadrupled, the stock is down 6%. Welcome to the Mr. Money Monkey market recap."
-  - Frame 0: Cartoon monkey in a suit at a desk with coffee and a skyline; top text 'Umsatz mehr als' (revenue more than) and a pill 'Umsatz x 4,66'; by 3 s it flips to 'Aktie 6% im Minus' and a red 'Aktienkurs -6%' pill
-  - Formula: [Good number] [x multiple]. The stock: [-%]. (illustrated mascot, two pills flip from green to red)
-  - Why: Our 'belief break' (great results, stock fell) drawn as a picture-first cartoon with two number pills; strong format, but a weekly German recap at 0.08x its account, so format alone does not travel without reach.
-- **number-shock**, 18 views (0.01x its account), [@tryvaultapp](https://www.instagram.com/p/DhMCG23ub3E/)
-  - On screen: "Anthropic just passed $2 trillion / $2T"
-  - Said: "Anthropic just passed $2 trillion. On Friday it closed at a record $155 a share, more than double its low."
-  - Frame 0: Blank dark grid (nothing at 0 s); at 0.5 s 'BREAKING - ANTHROPIC / Anthropic just passed $2 trillion' and the company wordmark, a huge '$2T' at 1 s and a curved line drawing up by 3 s
-  - Formula: [Company] just passed [$ milestone]. [Record price] on [day], [x] its low [N weeks] ago. On [date] it joins [index].
-  - Why: Same story and nearly our format (faceless, number at 1 s, chart drawing on) did 0.01x its account while the talking-head version did 28x: a near-blank frame 0 and a new account mean the number alone did not stop anyone.
-- **story-tease**, 9 views (0.01x its account), [@breakingbattlegrounds](https://www.instagram.com/p/DhMBkVWBHQt/)
-  - On screen: "[Company name], an alleged [foreign] spy and America's technological future"
-  - Said: "Tell us what you saw in that hearing, because this is one of the more important geopolitical things that's happened recently."
-  - Frame 0: Black-and-white podcast clip of a guest at a desk with a world map, a white title card linking a chip company to an alleged foreign spy, word captions in red/white
-  - Formula: [Company], [allegation] and [big stake]: an interview clip.
-  - Why: Political allegation framing with a slow interview opener: 0.01x its account; no number and no news in the first line.
+- **list**, 1,838,468 views (177.38x its account), [@king_trading_zone](https://www.instagram.com/p/DhExT-eMC1x/)
+  - On screen: "DAY 1 / TRADING SEEKHNA SHURU / 30 DAYS CHALLENGE"
+  - Said: "Day one, today we are starting to learn trading. First of all, what is trading?"
+  - Frame 0: Blank: dark grainy background, nothing else; at 0.5 s a yellow 'DAY 1' badge, by 3 s 'TRADING / SEEKHNA SHURU' and a 30-dot '30 DAYS CHALLENGE' tracker
+  - Formula: Day [N] of [M]: [one basic market idea] in plain words (series badge + progress dots)
+  - Why: A numbered series promises a complete course, so beginners follow to get day 2; the progress tracker makes the reel feel like part of something worth saving (177x its account, Hindi beginner education, not news).
+- **story-tease**, 1,317,945 views (127.16x its account), [@prasoonnnnnnnn](https://www.instagram.com/p/DhCZmMOPxC0/)
+  - On screen: "You might think"
+  - Said: "You might think [the CEO] fell for a normal honeymoon, but it goes way deeper than that."
+  - Frame 0: Near blank: black screen with one small white word 'You'; by 1 s a cut-out press photo of a chip CEO with his name in big type, by 3 s a personal photo with a woman and a huge word overlay
+  - Formula: You might think [obvious read of the event], but it goes way deeper than that. (word-by-word kinetic text, then collage cuts)
+  - Why: A 'you think X, but really Y' gap on a famous name plus fast collage editing; the creator labels it an editing showcase with an AI voice and 'fact check yourself' on a spy rumour, so the reach came from gossip and editing, not news. Not a format for us (allegations, images of people).
+- **curiosity-gap**, 757,003 views (73.04x its account), [@the.investor.perspective](https://www.instagram.com/p/DhSpOyDAv43/)
+  - On screen: "The last time it looked like this..."
+  - Said: "The last time the market looked like this, the dot-com bubble was popping, so is the AI bubble popping?"
+  - Frame 0: Headline text 'The last time it looked like this...' with subtitle 'The dot-com bubble, lined up with today', and a grey dot-com-era S&P 500 line already drawn on a dark chart
+  - Formula: The last time [index/stock] looked like this, [famous past event]. Is [today's version] the same? (old line pre-drawn, today's line draws over it, then the measure that separates them)
+  - Why: A historical overlay makes the viewer wait to see if today's line follows the old one; the caption answers with a measure (prices vs profits), so the reel informs instead of scaring. Faceless data chart, 73x.
+- **number-shock**, 414,439 views (39.99x its account), [@the.investor.perspective](https://www.instagram.com/p/DhDkR0jgbbq/)
+  - On screen: "Nvidia's P/E, since 2012. / 13.2x lowest since Jan 2013"
+  - Said: "The last time Nvidia was trading this cheap, the stock was 28 cents."
+  - Frame 0: Headline text 'Nvidia's P/E, since 2012.' with subtitle 'Price / last 12 months of earnings' over an empty chart; the line starts drawing at 0.5 s and a big '13.2x / LOWEST SINCE JAN 2013' label lands at 2 s
+  - Formula: The last time [stock] was this cheap by [named measure], it traded at [old split-adjusted price]. (measure defined on screen, long-history line draws to a record-low label)
+  - Why: One plain measure explained in the subtitle, a decade of history in 2 s and a 'lowest since' label give a reason to keep watching; same faceless template as n3 and 40x its account.
+- **visual-shock**, 265,687 views (25.63x its account), [@sesonewss](https://www.instagram.com/p/DhSvza2tUm-/)
+  - On screen: "MISSING: GMP / IPO grey market premium"
+  - Said: "IPO GMP has suddenly vanished, but one website still shows it."
+  - Frame 0: Picture and text: a cartoon 'MISSING' poster reading 'GMP' (IPO grey market premium, 'last seen: IPO websites') pinned to a wall, a cartoon detective dog walking below
+  - Formula: MISSING: [market number people check] (poster metaphor) - why it vanished and where it still shows
+  - Why: A familiar picture metaphor (missing poster) makes an abstract market change concrete at frame 0, and the letters dissolving at 3 s show the event without words (26x, Hindi/Urdu IPO news).
+- **relatable-pain**, 95,987 views (9.26x its account), [@wiktrades](https://www.instagram.com/p/DhPnEp4h1tm/)
+  - On screen: "How it feels donating $500 to a charity called "Nasdaq""
+  - Frame 0: Face and text: a man in a suit at a desk with a laptop, caption 'How it feels donating $500 to a charity called "Nasdaq"'
+  - Formula: How it feels [losing $X] to [market or stock], meme caption on a 5 s loop
+  - Why: A 5-second relatable-loss joke that loops and gets sent to friends; no news, all identity (9x). Not our format, but proof that the viewer's own loss is the most shareable frame.
+- **direct-address**, 90,826 views (8.76x its account), [@pebble_stocks](https://www.instagram.com/p/DhQbFioTFEW/)
+  - On screen: "If you put $1,000 into SpaceX today,"
+  - Said: "If you put a thousand dollars in SpaceX today, how much could it be worth by the end of 2030?"
+  - Frame 0: Text and picture: 'SPCX - WHAT IF?' kicker, headline 'If you put $1,000', a large rocket illustration on a light paper background, small print 'SPCX closing price $151.77, Dec 21, 2026'
+  - Formula: If you put $1,000 into [company] on [date], [what it would be worth now] (dated price in small print, one big object illustration)
+  - Why: The $1,000 frame turns a stock into the viewer's own money and the dated price in the corner looks trustworthy; ours should look back with real prices rather than project forward (9x).
+- **number-shock**, 8,009 views (0.77x its account), [@faithfilledfutures](https://www.instagram.com/p/DhdQOMnhvSk/)
+  - On screen: "Stock Market Report December 28, 2026 - Jan 1, 2027 / FOUR TRADING DAYS LEFT IN 2026"
+  - Said: "Four trading days left in 2026 and the Fed's private notes drop in the middle of them."
+  - Frame 0: Face and text: a woman in Christmas pyjamas by a tree, title 'Stock Market Report December 28, 2026 - Jan 1, 2027'
+  - Formula: [N] trading days left in [year], and [dated event] lands in the middle of them (week-ahead title with dates)
+  - Why: A countdown plus a named dated event gives the week a shape, but the talking-head weekly recap at 0.77x shows the format is the account's floor, not a breakout.
+- **contrarian**, 2,318 views (0.22x its account), [@mistrcharts](https://www.instagram.com/p/Dhd7OcSON-T/)
+  - On screen: "YOU / THIS / MORE / WORTH (one word at a time; 'SIGNED DEALS' vs 'WORTH')"
+  - Said: "No one tells you this, but [company] has more signed deals than it's worth, and you're ignoring it because the stock crashed."
+  - Frame 0: Picture: an illustrated stack of cash next to a server building labelled 'NEBIUS', a bill falling; no hook text yet (words appear one by one from 0.5 s, 'SIGNED DEALS' vs 'WORTH' tags by 3 s)
+  - Formula: [Company] has more [backlog/cash] than it's worth: two stacks drawn side by side, then the catch
+  - Why: A versus picture of two sizes is a strong idea, but the 'no one tells you' opener and one-word captions hold back the number; 0.22x its account.
+- **direct-address**, 331 views (0.03x its account), [@itsmrpayday](https://www.instagram.com/p/Dhd-IjwTsHp/)
+  - On screen: "SOLD STOCK? DEADLINE: DEC 31"
+  - Said: "If you sold stock for a profit this year, you have until December 31st to cut the tax on it."
+  - Frame 0: Text and picture: 'SOLD STOCK?' in big type, red 'DEADLINE: DEC 31', a stick-figure cartoon on lined paper, small 'Not tax advice' line
+  - Formula: [Viewer action]? Deadline: [date]. Then the named rule in plain words
+  - Why: A clear viewer callout with a real date, but a tiny account (0.03x) and an evergreen tax tip; the format is clean, the reach was not there.
+- **bold-claim**, 134 views (0.01x its account), [@thepropfirmkiller](https://www.instagram.com/p/DhdmHl7xzoq/)
+  - On screen: "NASDAQ my bias: long"
+  - Said: "Hi guys, welcome to this new episode of the Weekend Analysis on the Nasdaq."
+  - Frame 0: Text and chart: 'WEEKEND ANALYSIS / NASDAQ / my bias: long', date 'DEC 27', a static candlestick chart
+  - Formula: [Index]: my bias is [direction] (prediction card)
+  - Why: A prediction with a greeting as line 1 and a still chart: nothing happens and nothing is learned in 3 s (0.01x). Also predictions, which we never make.
+- **question**, 131 views (0.01x its account), [@coinlab360](https://www.instagram.com/p/Dha3y76SVXs/)
+  - On screen: "THE WORLD'S MOST POWERFUL AI CHIPS"
+  - Said: "Imagine building the world's most powerful AI chips and then being told you can't sell them to one of the world's biggest markets."
+  - Frame 0: Picture: a cartoon presenter at a desk in a studio with a city window and a clock; no text on screen at 0 s
+  - Formula: Imagine [doing the big thing] and then being told [the restriction]
+  - Why: 'Imagine' delays the news; no number, no date and a blank text area at frame 0 (0.01x).
 
 ### This week's takeaways for us
 
-- **Name the mechanism, not just the move.** The 777x winner hangs on a named market term with a date ("death cross ... around Christmas") and promises "the actual math". Ours lead with a % and a cause; theirs lead with a concept the viewer half-knows. When a story has a nameable mechanism (an index inclusion, a lock-up expiry, a buyback ban, a guidance cut), put that term on frame 0 and explain it in plain words in line 2, attributed and with no prediction.
-- **A true viewer stake in line one beats a perfect card.** The same $2T-milestone story ran twice: the version whose first line said "on Monday millions of investors will own it" (index inclusion, true and checkable) did 28x; the faceless version with a near-blank frame 0 and "$2T" at 1 s did 0.01x. Our blank-frame-0 rule (LEARNINGS: 69 vs 47) is about a picture holding frame 0, not an empty one: keep the `open.illustration` metaphor on frame 0 and add the stake ("if you own an index fund, you'll own it Monday") when it is literally true.
-- **Calm, complete news cards are the floor again.** The reel closest to our look (NYSE card, "-1,587 points", "worst day in weeks") did 1.8x; a near-identical faceless Spanish chart card did 0.22x; a cartoon "revenue x4.66 / stock -6%" belief break did 0.08x. Three weeks running, format alone has not carried; our own reels lose people at 2-3.5 s in scene 1 (MIDDLE problem on Dec 11, 12, 14, 15, 18). Scene 1 needs a gap to close, not just number + cause.
-- **Dollar totals over short windows and time-boxed recaps keep winning.** "$3 trillion in 3 days ... in 60-ish seconds" did 67x. For a big index or megacap week, a dollar figure with its window ("$X billion in N days") reads faster than a %, and a Friday/Monday "the week in N seconds" `timeline` is still the format we haven't tried.
-- **Next reel:** if the story has a named event with a date this week (an index rebalance, an earnings date, a ruling), try hook = [named term] + [what it means for an index-fund holder], e.g. the shape "[Company] joins the Nasdaq-100 on [day]: your index fund has to buy it", only with numbers from pages opened that day. A/B it as the 'stake' family, which LEARNINGS lists as under-tested.
+- **"The last time..." is the faceless winner this week.** Two of the top four (73x and 40x, one account) are calm, faceless data charts much like ours: a headline that names one measure ("P/E", "lined up with the dot-com era"), a line that draws through years of history, and a "lowest/highest since [year]" label at 2 s. Ours put a %-move and a cause on frame 0; theirs put a question the chart answers in front of the viewer. When a daily move pushes a measure to a multi-year extreme, try hook = "[measure] is at its [lowest/highest] since [year]" with a `lineMove`/history scene as scene 2, the measure defined in plain words on screen, and the source's real history (no illustrative shapes for this one).
+- **Frame 0: a headline plus an empty stage, not a finished card.** The winners' frame 0 is either near-blank (n1, n2) or a headline over a chart that has not drawn yet (n3, n4): something visibly about to happen. That matches our own data (LEARNINGS: blank frame 0 scores 72 vs 48, hook-on-frame-0 48), so the finished `open.*` card at frame 0 is the thing to test against. A/B trial: frame 0 = headline + empty axis, number lands at about 1.5-2 s, against our usual full card.
+- **Money the viewer can picture beats a % they have to convert.** "$1,000 put in on [date]" (9x) and the 28-cent split-adjusted price (40x) make a move personal without advice. For a stock with a long run behind it, a line like "$1,000 in [stock] on [dated low] was worth [$X] at Friday's close" (real closing prices, our math shown in the caption, never a forecast) is a fit for the callout family, which LEARNINGS lists as under-tested.
+- **What fails, again: greetings, "Imagine", "No one tells you", predictions.** Every reel that opened that way did 0.01-0.22x. Our rule (line 1 says what happened) holds; keep it.
+- **Next reel:** the last trading days of 2026 give a dated frame ("[N] trading days left in 2026"), but the talking-head weekly recap that used it did 0.77x. Better for us: pick the year's biggest big-tech mover and run "the last time [stock] [did this] was [year]" as a `timeline`/history story with the 2026 number at the payoff.
 
 <!-- hookmine:end -->
