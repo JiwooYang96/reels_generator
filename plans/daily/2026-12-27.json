@@ -32,7 +32,7 @@
         "tone": "gold",
         "ticker": "META"
       },
-      "voice": "Instagram cost Facebook just $715 million.",
+      "voice": "Instagram cost Facebook $715 million.",
       "seconds": 3.6
     },
     {
@@ -290,8 +290,8 @@
         ],
         "badge": "45x"
       },
-      "voice": "That $715 million app made an estimated $32 billion from US ads in 2025.",
-      "seconds": 5.8
+      "voice": "Instagram earned an estimated $32 billion from US ads last year.",
+      "seconds": 5.4
     },
     {
       "type": "endCard",
