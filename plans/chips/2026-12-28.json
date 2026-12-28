@@ -1,0 +1,286 @@
+{
+  "id": "chips-2026-12-28",
+  "handle": "@5beforemonday",
+  "title": "The chip law nobody signed",
+  "story": "Trump let the China chip export law pass without signing it; chips fell at the open, then the chip index closed up 0.8%, though Micron still fell before the law starts January 1.",
+  "structure": "versus (the open vs the close: the law, the $75B drop, why, what it bans, the rebound, who led, the memory catch, January 1)",
+  "hookFamily": "versus flip (chips feared the law, then rose the day it was cleared)",
+  "music": "lift",
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Chips +0.8%"
+        },
+        {
+          "t": "on the China law",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a small wooden sailboat riding over a tall breaking wave and sailing on into calmer water, grey morning sky",
+        "big": "+0.8%",
+        "sub": "Chip index, Monday close",
+        "tone": "good"
+      },
+      "voice": "Chips rose 0.8% on a law nobody signed.",
+      "seconds": 3.6
+    },
+    {
+      "type": "stampList",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Trump didn't sign."
+        },
+        {
+          "t": "It's law anyway.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; Fortune, Dec 28 2026",
+      "props": {
+        "windowTitle": "Export Controls Modernization Act",
+        "rows": [
+          {
+            "name": "House",
+            "value": "Passed 331-0",
+            "stamped": false
+          },
+          {
+            "name": "Senate",
+            "value": "Passed",
+            "stamped": false
+          },
+          {
+            "name": "President",
+            "value": "Won't sign or veto",
+            "stamped": true
+          }
+        ],
+        "stamp": "LAW ANYWAY",
+        "footnote": "Takes effect January 1, 2027"
+      },
+      "voice": "Not even Trump.",
+      "seconds": 2.4
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Nvidia at the open:"
+        },
+        {
+          "t": "−$75 billion",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance live blog, Dec 28 2026",
+      "props": {
+        "label": "Nvidia market value lost at the open",
+        "to": 75,
+        "prefix": "$",
+        "suffix": "B",
+        "sign": "−",
+        "tone": "bad",
+        "sub": "about, as reported Monday morning",
+        "logo": "NVDA"
+      },
+      "voice": "At the open, Nvidia lost about seventy-five billion dollars in market value.",
+      "seconds": 5.2
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Why: no veto,"
+        },
+        {
+          "t": "so it's law",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Fortune; Yahoo Finance, Dec 28 2026",
+      "props": {
+        "n": 1,
+        "title": "Why chips opened lower",
+        "steps": [
+          "Trump: won't sign or veto",
+          "Bill becomes law Jan 1",
+          "Chip stocks open lower"
+        ],
+        "stat": {
+          "value": "331-0",
+          "label": "House vote, Dec 21"
+        }
+      },
+      "voice": "They fell because Trump said he won't veto it, so it becomes law.",
+      "seconds": 5.0
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Top AI chips"
+        },
+        {
+          "t": "barred from China",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 28 2026",
+      "props": {
+        "outlet": "Yahoo Finance",
+        "date": "Dec 28, 2026",
+        "text": "Chip stocks fall as Trump lets AI chip export limits on China become law",
+        "highlight": "become law"
+      },
+      "voice": "Yahoo Finance reports it bars licenses to sell top AI chips, like Blackwell, to China.",
+      "seconds": 5.8
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "By the close:"
+        },
+        {
+          "t": "chips up 0.8%",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Company Chronicle; Seoul Economic Daily, Dec 28 2026",
+      "props": {
+        "left": {
+          "name": "Nvidia",
+          "value": "Flat",
+          "caption": "$141.85 at the close",
+          "logo": "NVDA"
+        },
+        "right": {
+          "name": "Chip index",
+          "value": "+0.8%",
+          "caption": "Philadelphia SOX"
+        },
+        "winner": "right"
+      },
+      "voice": "Yet by the close, Nvidia was flat and the chip index rose 0.8% from Thursday.",
+      "seconds": 5.0
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {
+          "t": "Toolmakers led:"
+        },
+        {
+          "t": "ASML +4.3%",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "VLSI Korea close table, Dec 28 2026",
+      "props": {
+        "title": "Monday's close",
+        "bars": [
+          {
+            "label": "ASML",
+            "value": 4.28,
+            "display": "+4.28%",
+            "highlight": true,
+            "logo": "ASML"
+          },
+          {
+            "label": "Lam",
+            "value": 3.84,
+            "display": "+3.84%",
+            "logo": "LRCX"
+          },
+          {
+            "label": "Intel",
+            "value": 2.33,
+            "display": "+2.33%",
+            "logo": "INTC"
+          }
+        ]
+      },
+      "voice": "Bargain hunters returned, led by chip-equipment makers: ASML rose 4.3% from Thursday.",
+      "seconds": 5.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Still, Micron"
+        },
+        {
+          "t": "fell 1.8%",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Seoul Economic Daily; The Company Chronicle, Dec 28 2026",
+      "props": {
+        "label": "Micron, Monday close",
+        "to": 1.8,
+        "decimals": 1,
+        "sign": "−",
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "memory stayed down as the index rose",
+        "logo": "MU"
+      },
+      "voice": "Still, memory maker Micron closed down 1.8%, as Beijing threatened retaliation.",
+      "seconds": 5.2
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "The law starts"
+        },
+        {
+          "t": "January 1",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "FRI",
+        "date": "JAN 1",
+        "event": "China chip export law takes effect",
+        "note": "US-China trade truce runs to July 10",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "The law Trump wouldn't sign takes effect January first.",
+      "seconds": 4.6
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "The chip law nobody signed",
+        "items": [
+          "Nvidia −$75B at the open",
+          "Chip index closed +0.8%",
+          "ASML led, +4.3%",
+          "Law in force Jan 1"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Chip stocks shrugged off the China export law on Monday. Trump said he won't sign or veto the Export Controls Modernization Act, so it becomes law; Nvidia lost about $75 billion in value at the open, then closed flat, and the Philadelphia chip index rose 0.84%.\nToolmakers led (ASML +4.3%), while Micron still fell 1.8% as Beijing threatened retaliation. The law takes effect January 1.\n\nGet this week's five, free every Saturday → link in bio.\n\n#semiconductors #nvda #chipstocks #exportcontrols #asml\n\nSources: Yahoo Finance (Dec 28), Fortune (Dec 28), The Company Chronicle (Dec 28), Seoul Economic Daily (Dec 29), VLSI Korea (Dec 28). Not investment advice."
+  }
+}
