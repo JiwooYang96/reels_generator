@@ -3,7 +3,7 @@
   "title": "Oracle's $300B customer stumbles",
   "story": "Oracle fell about 2.5% Monday after the Financial Times reported OpenAI, about half of Oracle's $638 billion backlog, missed its own targets, leaving Oracle three days from a record fifth losing quarter.",
   "structure": "countdown (the drop, the report, the cash burn, why Oracle feels it, the rebound it dented, the record streak, Thursday's deadline)",
-  "hookFamily": "number + stake (lost 2.5% as its $300 billion client missed)",
+  "hookFamily": "number + stake (its $300 billion client failed its targets)",
   "music": "tense",
   "post": {
     "caption": "Oracle stock fell Monday after a report that OpenAI, its biggest customer, missed its own targets.\nThe Financial Times reported OpenAI missed internal fourth-quarter targets and burned $13.5 billion in cash in a quarter. OpenAI is roughly half of Oracle's $638 billion backlog of signed sales (Benzinga), so Oracle was down 2.5% by the afternoon. Now Oracle needs to close above $137.30 on Thursday to avoid a fifth straight losing quarter, its longest streak since its 1986 IPO.\n\nGet this week's five, free every Saturday → link in bio.\n\n#oracle #oraclestock #openai #aistocks #cloudcomputing\n\nSources: Benzinga (Dec 28), Financial Times via Benzinga and StockAnalysis (Dec 28), Investing.com (Dec 28), GuruFocus (Dec 28). Not investment advice."
@@ -28,7 +28,7 @@
         "tone": "bad",
         "ticker": "ORCL"
       },
-      "voice": "Oracle lost 2.5%: its $300 billion client missed.",
+      "voice": "Oracle's $300 billion client failed its targets.",
       "seconds": 3.8
     },
     {
@@ -101,9 +101,9 @@
         "prefix": "$",
         "suffix": "B",
         "tone": "bad",
-        "sub": "more than Anthropic has lost since 2021"
+        "sub": "more than Anthropic's losses since 2021"
       },
-      "voice": "OpenAI also burned $13.5 billion that quarter, more than Anthropic has lost since 2021.",
+      "voice": "OpenAI burned $13.5 billion that quarter, more than Anthropic's lifetime losses.",
       "seconds": 6.4
     },
     {
@@ -199,7 +199,7 @@
       "type": "calendarCta",
       "caption": [
         {
-          "t": "The deadline:"
+          "t": "Oracle's deadline:"
         },
         {
           "t": "Thursday.",
@@ -213,7 +213,7 @@
         "event": "Oracle must close above $137.30",
         "note": "About 17% above Monday's 2pm price, our math"
       },
-      "voice": "To dodge that record, Oracle must close above $137.30 by Thursday.",
+      "voice": "To dodge that record, Oracle must close above $137.30 Thursday.",
       "seconds": 6.4
     },
     {
