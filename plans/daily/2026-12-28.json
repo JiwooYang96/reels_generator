@@ -1,0 +1,237 @@
+{
+  "id": "2026-12-28",
+  "title": "Oracle's $300B customer stumbles",
+  "story": "Oracle fell about 2.5% Monday after the Financial Times reported OpenAI, about half of Oracle's $638 billion backlog, missed its own targets, leaving Oracle three days from a record fifth losing quarter.",
+  "structure": "countdown (the drop, the report, the cash burn, why Oracle feels it, the rebound it dented, the record streak, Thursday's deadline)",
+  "hookFamily": "number + stake (lost 2.5% as its $300 billion client missed)",
+  "music": "tense",
+  "post": {
+    "caption": "Oracle stock fell Monday after a report that OpenAI, its biggest customer, missed its own targets.\nThe Financial Times reported OpenAI missed internal fourth-quarter targets and burned $13.5 billion in cash in a quarter. OpenAI is roughly half of Oracle's $638 billion backlog of signed sales (Benzinga), so Oracle was down 2.5% by the afternoon. Now Oracle needs to close above $137.30 on Thursday to avoid a fifth straight losing quarter, its longest streak since its 1986 IPO.\n\nGet this week's five, free every Saturday → link in bio.\n\n#oracle #oraclestock #openai #aistocks #cloudcomputing\n\nSources: Benzinga (Dec 28), Financial Times via Benzinga and StockAnalysis (Dec 28), Investing.com (Dec 28), GuruFocus (Dec 28). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Its $300B client"
+        },
+        {
+          "t": "stumbled.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a heavy wooden cargo crate hanging from a crane hook over a harbour dock, one of its ropes fraying and snapping, stormy grey sky",
+        "big": "$300B",
+        "sub": "OpenAI's Oracle cloud deal",
+        "tone": "bad",
+        "ticker": "ORCL"
+      },
+      "voice": "Oracle lost 2.5%: its $300 billion client missed.",
+      "seconds": 3.8
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Biggest drop"
+        },
+        {
+          "t": "among giants.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga, 2:06pm ET; Investing.com, Dec 28 2026",
+      "props": {
+        "label": "Oracle, Monday afternoon",
+        "from": 0,
+        "to": 2.5,
+        "decimals": 1,
+        "sign": "−",
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "worst of the $200B+ stocks at 2pm ET",
+        "logo": "ORCL"
+      },
+      "voice": "By Monday afternoon Oracle was down 2.5%, the worst of the biggest stocks.",
+      "seconds": 5.4
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "OpenAI missed"
+        },
+        {
+          "t": "its own goals.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Financial Times via Benzinga, Dec 28 2026",
+      "props": {
+        "outlet": "Financial Times",
+        "date": "Dec 28, 2026",
+        "text": "OpenAI missed its internal fourth-quarter targets",
+        "highlight": "missed"
+      },
+      "voice": "It fell because the Financial Times reports OpenAI missed its own targets this quarter.",
+      "seconds": 6.2
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Cash burned"
+        },
+        {
+          "t": "in one quarter.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Financial Times via StockAnalysis, Dec 28 2026",
+      "props": {
+        "label": "OpenAI cash burn, last quarter",
+        "from": 0,
+        "to": 13.5,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "bad",
+        "sub": "more than Anthropic has lost since 2021"
+      },
+      "voice": "OpenAI also burned $13.5 billion that quarter, more than Anthropic has lost since 2021.",
+      "seconds": 6.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Half of Oracle's"
+        },
+        {
+          "t": "backlog.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; GuruFocus, Dec 28 2026",
+      "props": {
+        "n": 1,
+        "title": "Why Oracle feels it",
+        "steps": [
+          "OpenAI sales fall short",
+          "Can it pay for compute?",
+          "Oracle's signed sales at risk"
+        ],
+        "stat": {
+          "value": "~50%",
+          "label": "of Oracle's $638B backlog is OpenAI"
+        },
+        "logo": "ORCL"
+      },
+      "voice": "That hits Oracle: OpenAI is about half of its $638 billion in signed future sales.",
+      "seconds": 6.4
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "A rebound,"
+        },
+        {
+          "t": "dented.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga, 2:06pm ET, Dec 28 2026",
+      "props": {
+        "label": "Oracle vs its Dec 7 close",
+        "from": 0,
+        "to": 23,
+        "sign": "+",
+        "suffix": "%",
+        "tone": "good",
+        "sub": "still above, even after Monday's drop",
+        "logo": "ORCL"
+      },
+      "voice": "Still, even after today, Oracle sits 23% above its December 7 close.",
+      "seconds": 5.0
+    },
+    {
+      "type": "stampList",
+      "caption": [
+        {
+          "t": "Five losing"
+        },
+        {
+          "t": "quarters?",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga, Dec 28 2026",
+      "props": {
+        "windowTitle": "Oracle's longest losing streaks",
+        "rows": [
+          {
+            "name": "Ended June 2018",
+            "value": "4 quarters",
+            "stamped": false
+          },
+          {
+            "name": "Now, if Thursday fails",
+            "value": "5 quarters",
+            "stamped": true
+          }
+        ],
+        "stamp": "RECORD",
+        "footnote": "Longest since its 1986 IPO; Q4 so far −14.7%"
+      },
+      "voice": "Oracle now nears five straight losing quarters, its longest streak as a public company.",
+      "seconds": 5.8
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "The deadline:"
+        },
+        {
+          "t": "Thursday.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "THU",
+        "date": "Dec 31",
+        "event": "Oracle must close above $137.30",
+        "note": "About 17% above Monday's 2pm price, our math"
+      },
+      "voice": "To dodge that record, Oracle must close above $137.30 by Thursday.",
+      "seconds": 6.4
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Oracle's $300B customer problem",
+        "items": [
+          "OpenAI missed its targets",
+          "$13.5B burned in 1 quarter",
+          "OpenAI: ~half of backlog",
+          "Thu: $137.30 or a record"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
