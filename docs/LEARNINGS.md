@@ -1,6 +1,6 @@
 # What works on @fivebeforemonday
 
-_Updated 2026-12-27T18:14+00:00 by `scripts/reelanalyze.py` from Instagram insights. The daily task reads this before writing._
+_Updated 2026-12-28T22:59+00:00 by `scripts/reelanalyze.py` from Instagram insights. The daily task reads this before writing._
 
 ## Rules from our own data
 
@@ -44,8 +44,8 @@ _Updated 2026-12-27T18:14+00:00 by `scripts/reelanalyze.py` from Instagram insig
 | B 57 | [2026-11-19](https://www.instagram.com/reel/Df8Uoc6j2Qn/) | 51 | 22% | 5.6s (17%) | 0.0% | Watched but not shared: the payoff or the reason to send it is weak. |
 | B 57 | [2026-12-10](https://www.instagram.com/reel/DgySX5Yh62N/) | 5 | 67% | 3.1s (6%) | 0.0% | MIDDLE problem: hook held (67%) but the average viewer left at 3.1s, scene 1 (open.logo, 0-4s): "Apple lost over $100 billion on inflation.". |
 | C 54 | [2026-11-29](https://www.instagram.com/reel/DgV9lc3obzU/) | 20 | 26% | 3.5s (13%) | 0.0% | middle of the pack |
-| C 53 | [2026-12-26](https://www.instagram.com/reel/DhbfH9ft-qR/) | 16 | 40% | 3.4s (7%) | 0.0% | still settling (<48 h) |
 | C 52 | [2026-11-20](https://www.instagram.com/reel/Df-0gw_Ey0d/) | 10 | 25% | 3.9s (14%) | 0.0% | middle of the pack |
+| C 52 | [2026-12-26](https://www.instagram.com/reel/DhbfH9ft-qR/) | 17 | 38% | 3.3s (7%) | 0.0% | still settling (<48 h) |
 | C 50 | [2026-12-05](https://www.instagram.com/reel/DglagnMMlhS/) | 2 | 50% | 2.0s (6%) | 0.0% | MIDDLE problem: hook held (50%) but the average viewer left at 2.0s, scene 2 (counter, 2-3s): "Not mainly from its outage.". Held well but low reach: distribution (topic, cover, timing), not the hook. |
 | C 50 | [2026-12-14](https://www.instagram.com/reel/Dg8lnyDg7OH/) | 17 | 33% | 3.5s (6%) | 0.0% | MIDDLE problem: hook held (33%) but the average viewer left at 3.5s, scene 1 (open.illustration, 0-4s): "Oracle burned $24 billion but still rose.". |
 | C 50 | [special-2026-11-16-netflix](https://www.instagram.com/reel/Dfza0XTnBBG/) | 6 | 0% | 6.5s (21%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. Watched but not shared: the payoff or the reason to send it is weak. |
@@ -67,3 +67,4 @@ _Updated 2026-12-27T18:14+00:00 by `scripts/reelanalyze.py` from Instagram insig
 | D 21 | [2026-12-23](https://www.instagram.com/reel/DhTwwcepvvb/) | 2 | 0% | 1.5s (4%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
 | D 20 | [2026-12-08](https://www.instagram.com/reel/DgtIwnEOSzo/) | 1 | 0% | 1.2s (4%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
 | D 20 | [2026-12-22](https://www.instagram.com/reel/DhRL9xUsouZ/) | 2 | 0% | 0.7s (2%) | 0.0% | HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
+| D 20 | [2026-12-27](https://www.instagram.com/reel/DheD8LZAUyU/) | 1 | 0% | 2.0s (4%) | 0.0% | still settling (<48 h) HOOK problem: only 0% stayed past 3 s. Check the first frame, the cover and line 1. |
