@@ -1,0 +1,169 @@
+{
+  "id": "chips-2026-12-29",
+  "handle": "@5beforemonday",
+  "title": "Micron's seven-day slide",
+  "story": "Micron fell 4.5% for a seventh straight loss despite record sales, after the Pentagon dropped Chinese rival CXMT from its military list, though that list never stopped private buyers.",
+  "structure": "timeline (record sales, the seven-day slide, the rival cleared, why it matters, its growth, the catch, the contracts, September 2027)",
+  "hookFamily": "belief break (record sales, but Micron lost 4.5%; the Pentagon cleared its Chinese rival)",
+  "music": "tense",
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {"t": "Record sales,"},
+        {"t": "Micron −4.5%", "key": true, "br": true}
+      ],
+      "props": {
+        "subject": "a tall stack of shiny silver coins on a wooden desk, tipping sideways and starting to slide off the edge, warm lamp light",
+        "big": "−4.5%",
+        "sub": "Micron, Tuesday close",
+        "tone": "bad",
+        "ticker": "MU"
+      },
+      "voice": "Record sales, but Micron lost 4.5%.",
+      "seconds": 3.6
+    },
+    {
+      "type": "stampList",
+      "hook": true,
+      "caption": [
+        {"t": "Its Chinese rival"},
+        {"t": "just got cleared", "key": true, "br": true}
+      ],
+      "source": "Benzinga; The Motley Fool, Dec 29 2026",
+      "props": {
+        "windowTitle": "Pentagon list: Chinese military companies",
+        "rows": [
+          {"name": "CXMT", "value": "Memory maker", "stamped": true},
+          {"name": "Notice filed", "value": "Monday, Dec 28", "stamped": false},
+          {"name": "Terms", "value": "Can be relisted", "stamped": false}
+        ],
+        "stamp": "REMOVED",
+        "footnote": "After an appeals court ruling in another case"
+      },
+      "voice": "The Pentagon cleared its Chinese rival.",
+      "seconds": 3.4
+    },
+    {
+      "type": "timeline",
+      "caption": [
+        {"t": "Seven losses"},
+        {"t": "in a row: −17%", "key": true, "br": true}
+      ],
+      "source": "KuCoin; GlobalEye24; StockTitan, Dec 29 2026",
+      "props": {
+        "items": [
+          {"label": "DEC17", "value": "Record quarter"},
+          {"label": "DEC28", "value": "Rival delisted"},
+          {"label": "DEC29", "value": "−4.5%"}
+        ],
+        "note": "7 straight losses, about −17% since the record report",
+        "noteHighlight": "−17%"
+      },
+      "voice": "That made seven losses in a row, about 17% since its record report.",
+      "seconds": 5.4
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {"t": "Why: a rival"},
+        {"t": "with fewer limits", "key": true, "br": true}
+      ],
+      "source": "Invezz; Benzinga citing Reuters, Dec 29 2026",
+      "props": {
+        "n": 1,
+        "title": "Why Micron fell",
+        "steps": [
+          "Pentagon drops CXMT",
+          "A rival looks stronger",
+          "Micron shares fall"
+        ],
+        "stat": {"value": "$8.6B", "label": "CXMT's July IPO"},
+        "logo": "MU"
+      },
+      "voice": "It fell because investors see CXMT, China's largest memory maker, as a growing rival.",
+      "seconds": 6.2
+    },
+    {
+      "type": "compareBars",
+      "caption": [
+        {"t": "CXMT output:"},
+        {"t": "up about a third", "key": true, "br": true}
+      ],
+      "source": "Counterpoint Research via The Motley Fool, Dec 29 2026",
+      "props": {
+        "title": "CXMT wafers a month (estimate)",
+        "bars": [
+          {"label": "July 2026", "value": 320, "display": "320K"},
+          {"label": "2027", "value": 420, "display": "420K", "highlight": true}
+        ]
+      },
+      "voice": "Counterpoint expects CXMT to make about a third more memory wafers in 2027.",
+      "seconds": 5.6
+    },
+    {
+      "type": "illustration",
+      "caption": [
+        {"t": "The list never"},
+        {"t": "stopped buyers", "key": true, "br": true}
+      ],
+      "props": {
+        "subject": "a lone wooden farm gate standing open in a wide green meadow, with no fence on either side of it, soft morning light"
+      },
+      "voice": "But the list only limited Pentagon purchases; companies could already buy CXMT chips.",
+      "seconds": 5.8
+    },
+    {
+      "type": "grid100",
+      "caption": [
+        {"t": "80%+ already"},
+        {"t": "sold ahead", "key": true, "br": true}
+      ],
+      "source": "Micron via The Motley Fool, Dec 29 2026",
+      "props": {
+        "highlight": 80,
+        "label": "of Micron's chips for this fiscal year",
+        "sub": "already under contract, the company says",
+        "tone": "good"
+      },
+      "voice": "And Micron says over 80% of this fiscal year's chips are already under contract.",
+      "seconds": 5.8
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {"t": "The test:"},
+        {"t": "September 2027", "key": true, "br": true}
+      ],
+      "props": {
+        "day": "FY28",
+        "date": "SEP 2027",
+        "event": "Micron's fiscal 2028 begins",
+        "note": "About half of its chips sold ahead, vs 80%+ now",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Micron's real CXMT test comes in September 2027, with only about half sold ahead.",
+      "seconds": 6.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Micron's seven-day slide",
+        "items": [
+          "−4.5% Tue, 7th loss",
+          "−17% since record report",
+          "Rival CXMT off DoD list",
+          "Next test: Sep 2027"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Micron stock fell 4.5% on Tuesday, its seventh straight loss and about 17% since its record quarter on Dec 17. The trigger: the Pentagon took CXMT, China's largest memory-chip maker, off its list of Chinese military companies.\nThe catch: that list mainly limited Pentagon purchases, and Micron says over 80% of this fiscal year's chips are already under contract. The bigger question is CXMT's growth into 2027.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #semiconductors #memorychips #chipstocks\n\nSources: StockTitan (Dec 29), MarketBeat (Dec 29), Benzinga (Dec 29), The Motley Fool (Dec 29), Invezz (Dec 29), KuCoin (Dec 29). Not investment advice."
+  }
+}
