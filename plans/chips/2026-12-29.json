@@ -10,15 +10,22 @@
     {
       "type": "open.illustration",
       "caption": [
-        {"t": "Record sales,"},
-        {"t": "Micron −4.5%", "key": true, "br": true}
+        {
+          "t": "Record sales,"
+        },
+        {
+          "t": "Micron −4.5%",
+          "key": true,
+          "br": true
+        }
       ],
       "props": {
-        "subject": "a tall stack of shiny silver coins on a wooden desk, tipping sideways and starting to slide off the edge, warm lamp light",
+        "subject": "a tall leaning stack of plain silver coins sliding off the edge of a bare wooden table, against a plain dark wall",
         "big": "−4.5%",
         "sub": "Micron, Tuesday close",
         "tone": "bad",
-        "ticker": "MU"
+        "ticker": "MU",
+        "seed": "v2"
       },
       "voice": "Record sales, but Micron lost 4.5%.",
       "seconds": 3.6
@@ -27,16 +34,34 @@
       "type": "stampList",
       "hook": true,
       "caption": [
-        {"t": "Its Chinese rival"},
-        {"t": "just got cleared", "key": true, "br": true}
+        {
+          "t": "Its Chinese rival"
+        },
+        {
+          "t": "just got cleared",
+          "key": true,
+          "br": true
+        }
       ],
       "source": "Benzinga; The Motley Fool, Dec 29 2026",
       "props": {
         "windowTitle": "Pentagon list: Chinese military companies",
         "rows": [
-          {"name": "CXMT", "value": "Memory maker", "stamped": true},
-          {"name": "Notice filed", "value": "Monday, Dec 28", "stamped": false},
-          {"name": "Terms", "value": "Can be relisted", "stamped": false}
+          {
+            "name": "CXMT",
+            "value": "Memory maker",
+            "stamped": true
+          },
+          {
+            "name": "Notice filed",
+            "value": "Monday, Dec 28",
+            "stamped": false
+          },
+          {
+            "name": "Terms",
+            "value": "Can be relisted",
+            "stamped": false
+          }
         ],
         "stamp": "REMOVED",
         "footnote": "After an appeals court ruling in another case"
@@ -47,15 +72,30 @@
     {
       "type": "timeline",
       "caption": [
-        {"t": "Seven losses"},
-        {"t": "in a row: −17%", "key": true, "br": true}
+        {
+          "t": "Seven losses"
+        },
+        {
+          "t": "in a row: −17%",
+          "key": true,
+          "br": true
+        }
       ],
       "source": "KuCoin; GlobalEye24; StockTitan, Dec 29 2026",
       "props": {
         "items": [
-          {"label": "DEC17", "value": "Record quarter"},
-          {"label": "DEC28", "value": "Rival delisted"},
-          {"label": "DEC29", "value": "−4.5%"}
+          {
+            "label": "DEC17",
+            "value": "Record quarter"
+          },
+          {
+            "label": "DEC28",
+            "value": "Rival delisted"
+          },
+          {
+            "label": "DEC29",
+            "value": "−4.5%"
+          }
         ],
         "note": "7 straight losses, about −17% since the record report",
         "noteHighlight": "−17%"
@@ -66,8 +106,14 @@
     {
       "type": "causeChain",
       "caption": [
-        {"t": "Why: a rival"},
-        {"t": "with fewer limits", "key": true, "br": true}
+        {
+          "t": "Why: a rival"
+        },
+        {
+          "t": "with fewer limits",
+          "key": true,
+          "br": true
+        }
       ],
       "source": "Invezz; Benzinga citing Reuters, Dec 29 2026",
       "props": {
@@ -78,7 +124,10 @@
           "A rival looks stronger",
           "Micron shares fall"
         ],
-        "stat": {"value": "$8.6B", "label": "CXMT's July IPO"},
+        "stat": {
+          "value": "$8.6B",
+          "label": "CXMT's July IPO"
+        },
         "logo": "MU"
       },
       "voice": "It fell because investors see CXMT, China's largest memory maker, as a growing rival.",
@@ -87,15 +136,30 @@
     {
       "type": "compareBars",
       "caption": [
-        {"t": "CXMT output:"},
-        {"t": "up about a third", "key": true, "br": true}
+        {
+          "t": "CXMT output:"
+        },
+        {
+          "t": "up about a third",
+          "key": true,
+          "br": true
+        }
       ],
       "source": "Counterpoint Research via The Motley Fool, Dec 29 2026",
       "props": {
         "title": "CXMT wafers a month (estimate)",
         "bars": [
-          {"label": "July 2026", "value": 320, "display": "320K"},
-          {"label": "2027", "value": 420, "display": "420K", "highlight": true}
+          {
+            "label": "July 2026",
+            "value": 320,
+            "display": "320K"
+          },
+          {
+            "label": "2027",
+            "value": 420,
+            "display": "420K",
+            "highlight": true
+          }
         ]
       },
       "voice": "Counterpoint expects CXMT to make about a third more memory wafers in 2027.",
@@ -104,8 +168,14 @@
     {
       "type": "illustration",
       "caption": [
-        {"t": "The list never"},
-        {"t": "stopped buyers", "key": true, "br": true}
+        {
+          "t": "The list never"
+        },
+        {
+          "t": "stopped buyers",
+          "key": true,
+          "br": true
+        }
       ],
       "props": {
         "subject": "a lone wooden farm gate standing open in a wide green meadow, with no fence on either side of it, soft morning light"
@@ -116,8 +186,14 @@
     {
       "type": "grid100",
       "caption": [
-        {"t": "80%+ already"},
-        {"t": "sold ahead", "key": true, "br": true}
+        {
+          "t": "80%+ already"
+        },
+        {
+          "t": "sold ahead",
+          "key": true,
+          "br": true
+        }
       ],
       "source": "Micron via The Motley Fool, Dec 29 2026",
       "props": {
@@ -132,8 +208,14 @@
     {
       "type": "calendarCta",
       "caption": [
-        {"t": "The test:"},
-        {"t": "September 2027", "key": true, "br": true}
+        {
+          "t": "The test:"
+        },
+        {
+          "t": "September 2027",
+          "key": true,
+          "br": true
+        }
       ],
       "props": {
         "day": "FY28",
