@@ -103,7 +103,8 @@
         }
       ],
       "props": {
-        "subject": "a heavy steel vault door standing open in a dim stone corridor, a single brass key left in its lock, a few snowflakes drifting in"
+        "subject": "a heavy round steel vault door standing open in a dim stone corridor, a single brass key left in its lock, a few snowflakes drifting in, plain smooth metal surfaces",
+        "seed": "v2"
       },
       "voice": "The intruder copied code from two Gemini 4 models, called Hydrogen and Carbon.",
       "seconds": 5.8
