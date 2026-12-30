@@ -43,7 +43,8 @@
         }
       ],
       "props": {
-        "subject": "a single wilted sunflower drooping in a cracked clay pot on a frosty windowsill, pale winter light"
+        "subject": "a single drooping sunflower with brown curled petals in a cracked clay pot on a frosty windowsill, pale winter light, plain background",
+        "seed": "v2"
       },
       "voice": "Its worst year since 2022, so far.",
       "seconds": 3.6
