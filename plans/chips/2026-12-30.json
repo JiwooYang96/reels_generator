@@ -1,0 +1,309 @@
+{
+  "id": "chips-2026-12-30",
+  "handle": "@5beforemonday",
+  "title": "Nvidia's rate-hit year",
+  "story": "Nvidia fell 2.5% after Fed minutes pointed to more rate hikes, leaving it down about 27% in 2026, while rival Broadcom is up and even lending a buyer $15.7 billion for its chips.",
+  "structure": "build-up (the rates, the rival, the next test)",
+  "hookFamily": "number + escalation (rate fears cost Nvidia 2.5%; on pace for its worst year since 2022)",
+  "music": "tense",
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Rate fears:"
+        },
+        {
+          "t": "Nvidia −2.5%",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a small striped hot-air balloon being pulled down toward a green field by a heavy iron anchor hanging from a rope, grey sky",
+        "big": "−2.5%",
+        "sub": "Nvidia, Wednesday",
+        "tone": "bad",
+        "ticker": "NVDA"
+      },
+      "voice": "Rate fears cost Nvidia 2.5%.",
+      "seconds": 3.4
+    },
+    {
+      "type": "illustration",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Worst year"
+        },
+        {
+          "t": "since 2022",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a single wilted sunflower drooping in a cracked clay pot on a frosty windowsill, pale winter light"
+      },
+      "voice": "Its worst year since 2022, so far.",
+      "seconds": 3.6
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "Down about 27%"
+        },
+        {
+          "t": "in 2026",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "TheStreet Pro; MarketBeat, Dec 30 2026 (our math)",
+      "props": {
+        "label": "Nvidia in 2026",
+        "from": 0,
+        "to": 27,
+        "sign": "−",
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "−24.9% through Tuesday, then −2.5% Wednesday",
+        "logo": "NVDA"
+      },
+      "voice": "Nvidia now sits about 27% below where it started 2026.",
+      "seconds": 4.8
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "Three parts"
+        },
+        {
+          "t": "to this fall",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "The rates",
+          "The rival",
+          "The next test"
+        ],
+        "unlocked": 0
+      },
+      "voice": "Three parts: the rates, the rival, and the next test.",
+      "seconds": 4.6
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Why: the Fed"
+        },
+        {
+          "t": "backs more hikes",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "TheStreet Pro; 24/7 Wall St., Dec 30 2026",
+      "props": {
+        "n": 1,
+        "title": "The rates",
+        "steps": [
+          "Fed minutes: more hikes",
+          "Pricey chip stocks fall first"
+        ],
+        "stat": {
+          "value": "18 of 62",
+          "label": "S&P 500 points lost came from chips"
+        },
+        "logo": "NVDA"
+      },
+      "voice": "It fell after Fed minutes showed officials expect more rate hikes in 2027.",
+      "seconds": 5.6
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "Second:"
+        },
+        {
+          "t": "the rival",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "The rates",
+          "The rival",
+          "The next test"
+        ],
+        "unlocked": 1
+      },
+      "voice": "Second, the rival.",
+      "seconds": 2.4
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Broadcom +15%"
+        },
+        {
+          "t": "this year",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga Pro; TheStreet Pro, through Dec 29 2026",
+      "props": {
+        "left": {
+          "name": "Nvidia",
+          "value": "−24.9%",
+          "caption": "2026, through Tuesday",
+          "logo": "NVDA"
+        },
+        "right": {
+          "name": "Broadcom",
+          "value": "+15.0%",
+          "caption": "2026, through Tuesday",
+          "logo": "AVGO"
+        },
+        "winner": "right"
+      },
+      "voice": "Through Tuesday, Broadcom, which designs custom AI chips, was up 15% since January.",
+      "seconds": 5.4
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "A $15.7B loan"
+        },
+        {
+          "t": "for rival chips",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The Information via Yahoo Finance, Dec 30 2026",
+      "props": {
+        "outlet": "Yahoo Finance",
+        "date": "Dec 30, 2026",
+        "text": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal",
+        "highlight": "Broadcom, not Nvidia"
+      },
+      "voice": "The Information says it will lend Oracle up to $15.7 billion for OpenAI chips.",
+      "seconds": 5.8
+    },
+    {
+      "type": "chapters",
+      "caption": [
+        {
+          "t": "Last:"
+        },
+        {
+          "t": "the next test",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "items": [
+          "The rates",
+          "The rival",
+          "The next test"
+        ],
+        "unlocked": 2
+      },
+      "voice": "Last, the next test.",
+      "seconds": 2.4
+    },
+    {
+      "type": "stampList",
+      "caption": [
+        {
+          "t": "Borrowed so far:"
+        },
+        {
+          "t": "$0",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Oracle 10-Q via StockAnalysis, Dec 30 2026",
+      "props": {
+        "windowTitle": "Oracle's vendor loan (filing)",
+        "rows": [
+          {
+            "name": "Up to",
+            "value": "$15.7B",
+            "stamped": false
+          },
+          {
+            "name": "Rate",
+            "value": "5.5% fixed",
+            "stamped": false
+          },
+          {
+            "name": "Drawn by Nov 30",
+            "value": "$0",
+            "stamped": true
+          }
+        ],
+        "stamp": "UNUSED",
+        "footnote": "Oracle can draw on it until March 2029"
+      },
+      "voice": "Yet Oracle had borrowed none of that loan by November 30, its filing shows.",
+      "seconds": 5.4
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Nvidia's test:"
+        },
+        {
+          "t": "January 27",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "WED",
+        "date": "JAN 27",
+        "event": "Fed rate decision",
+        "note": "CME FedWatch: 85% odds of a hike",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Nvidia's next test is the Fed's January 27 decision, with 85% odds of a hike.",
+      "seconds": 5.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Nvidia's rate-hit year",
+        "items": [
+          "Nvidia −2.5% Wed",
+          "About −27% in 2026",
+          "Rival lends $15.7B",
+          "Fed decides Jan 27"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Nvidia stock fell 2.5% on Wednesday, leading chip stocks lower after Fed minutes showed officials expect more rate hikes in 2027. That leaves Nvidia about 27% below where it started 2026, on pace for its worst year since 2022.\nMeanwhile Broadcom, up 15% this year through Tuesday, is reportedly lending Oracle up to $15.7 billion to buy OpenAI's custom chips, though Oracle had drawn nothing by Nov 30. Next test: the Fed's Jan 27 decision.\n\nGet this week's five, free every Saturday → link in bio.\n\n#nvidia #nvda #semiconductors #chipstocks #broadcom\n\nSources: TheStreet Pro (Dec 30), Bloomberg via SWI swissinfo.ch (Dec 30), MarketBeat (Dec 30), 24/7 Wall St. (Dec 30), Benzinga (Dec 30), Yahoo Finance citing The Information (Dec 30), StockAnalysis (Dec 30), Stock Titan (Dec 30, CME FedWatch). Not investment advice."
+  }
+}
