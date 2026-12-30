@@ -1,0 +1,273 @@
+{
+  "id": "2026-12-30",
+  "title": "SpaceX, Claude and Grok",
+  "story": "SpaceX fell about 2.5% after the New York Times reported its engineers used Anthropic's Claude to train Grok, a practice Anthropic bans, straining ties with SpaceX's biggest customer.",
+  "structure": "versus (the Times' account vs Musk's, and what the customer is worth)",
+  "hookFamily": "number + cause (lost 2.5% over Grok's banned Claude training)",
+  "music": "tense",
+  "post": {
+    "caption": "SpaceX stock fell Wednesday after a report it used Anthropic's Claude to train Grok.\nThe New York Times reported that SpaceX engineers spent over a year feeding Claude's answers into Grok, which Anthropic's rules ban, until access was cut in November. That matters because Bloomberg says Anthropic is SpaceX's biggest customer. Musk calls the report \"half-truths\" and says he cut Anthropic off. Shares closed down about 2.5%.\n\nThe full why, with charts, lands Sunday for members → link in bio.\n\n#spacex #spcx #anthropic #grok #aistocks\n\nSources: The New York Times via Benzinga, Invezz and Yahoo Finance/Decrypt (Dec 30), The Motley Fool via Yahoo Finance (Dec 30), Quartz (Dec 30), Stocktwits (Dec 30). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Grok's Claude lessons:"
+        },
+        {
+          "t": "−2.5%",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a grey parrot perched on the brass horn of an old gramophone, head tilted, listening closely, in a dim study with a small toy rocket on the shelf behind",
+        "big": "−2.5%",
+        "sub": "SpaceX at Wednesday's close",
+        "tone": "bad",
+        "ticker": "SPCX"
+      },
+      "voice": "SpaceX lost 2.5% over Grok's banned Claude training.",
+      "seconds": 3.8
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "A million"
+        },
+        {
+          "t": "Claude answers.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The New York Times via Invezz, Dec 30 2026",
+      "props": {
+        "label": "Claude coding examples one project aimed to collect",
+        "from": 0,
+        "to": 1000000,
+        "tone": "bad",
+        "sub": "it stopped at about 100,000, Invezz says",
+        "logo": "SPCX"
+      },
+      "voice": "It fell after the Times reported a project to feed Grok a million Claude answers.",
+      "seconds": 5.6
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "Over a year"
+        },
+        {
+          "t": "of Claude.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The New York Times via Benzinga, Dec 30 2026",
+      "props": {
+        "outlet": "The New York Times (via Benzinga)",
+        "date": "Dec 30, 2026",
+        "text": "SpaceX engineers spent over a year using Anthropic's Claude to help train Grok",
+        "highlight": "using Anthropic's Claude"
+      },
+      "voice": "Claude is rival Anthropic's AI; the Times says this lasted over a year.",
+      "seconds": 6.0
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Why it's"
+        },
+        {
+          "t": "banned.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; Yahoo Finance/Decrypt, Dec 30 2026",
+      "props": {
+        "n": 1,
+        "title": "What Anthropic forbids",
+        "steps": [
+          "Claude's answers collected",
+          "Fed into rival Grok",
+          "Breaks Anthropic's terms"
+        ],
+        "stat": {
+          "value": "1 year+",
+          "label": "how long it ran, per the Times"
+        }
+      },
+      "voice": "Anthropic bans that practice, called distillation: training a rival on Claude's answers.",
+      "seconds": 5.8
+    },
+    {
+      "type": "stampList",
+      "caption": [
+        {
+          "t": "Access"
+        },
+        {
+          "t": "cut off.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "The New York Times via Benzinga, Yahoo Finance, Dec 30 2026",
+      "props": {
+        "windowTitle": "SpaceX and Tesla, November",
+        "rows": [
+          {
+            "name": "Claude at SpaceX",
+            "value": "cut off",
+            "stamped": true
+          },
+          {
+            "name": "Grok projects",
+            "value": "ended",
+            "stamped": true
+          },
+          {
+            "name": "Claude at Tesla",
+            "value": "back in days",
+            "stamped": false
+          }
+        ],
+        "stamp": "CUT",
+        "footnote": "Anthropic can now audit SpaceX's use, the Times reports"
+      },
+      "voice": "In November, Claude access was cut and projects involving hundreds of workers shut down.",
+      "seconds": 6.0
+    },
+    {
+      "type": "donut",
+      "caption": [
+        {
+          "t": "Its biggest"
+        },
+        {
+          "t": "customer.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Bloomberg via Quartz, Dec 30 2026",
+      "props": {
+        "title": "SpaceX's third-quarter revenue",
+        "segments": [
+          {
+            "label": "Anthropic",
+            "value": 34,
+            "highlight": true
+          },
+          {
+            "label": "Everyone else",
+            "value": 66
+          }
+        ],
+        "center": "1/3+",
+        "centerSub": "from Anthropic"
+      },
+      "voice": "Bloomberg says Anthropic is SpaceX's biggest customer, over a third of last quarter's revenue.",
+      "seconds": 6.0
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "$3 billion"
+        },
+        {
+          "t": "a month.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; The Motley Fool via Yahoo Finance, Dec 30 2026",
+      "props": {
+        "label": "Anthropic's expected monthly bill for SpaceX computing",
+        "from": 0,
+        "to": 3,
+        "prefix": "$",
+        "suffix": "B",
+        "tone": "gold",
+        "sub": "about $36B a year, once capacity is delivered",
+        "logo": "SPCX"
+      },
+      "voice": "Anthropic expects to pay about three billion dollars a month to rent SpaceX's computers.",
+      "seconds": 5.8
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Musk:"
+        },
+        {
+          "t": "\"I cut them off.\"",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Benzinga; Stocktwits; The Motley Fool via Yahoo Finance, Dec 30 2026",
+      "props": {
+        "left": {
+          "name": "New York Times",
+          "value": "Cut off",
+          "caption": "Anthropic complained, access ended"
+        },
+        "right": {
+          "name": "Elon Musk",
+          "value": "\"Lies\"",
+          "caption": "says he cut Anthropic off"
+        },
+        "winner": "none"
+      },
+      "voice": "Still, Musk calls the report half-truths and says he cut Anthropic off, not the reverse.",
+      "seconds": 6.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "SpaceX's next test:"
+        },
+        {
+          "t": "January.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "JAN",
+        "date": "January 2027",
+        "event": "First Anthropic lease ends",
+        "note": "Then either side can quit on 90 days' notice"
+      },
+      "voice": "SpaceX's next test: the first Anthropic lease ends in January, then either can exit.",
+      "seconds": 5.8
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "SpaceX, Claude and Grok",
+        "items": [
+          "SpaceX −2.5% Wednesday",
+          "Claude used to train Grok",
+          "Anthropic: 1/3 of revenue",
+          "1st lease ends January"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
