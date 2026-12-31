@@ -1,0 +1,264 @@
+{
+  "id": "chips-2026-12-31",
+  "handle": "@5beforemonday",
+  "title": "Micron's nine-day slide",
+  "story": "Micron, 2026's best big chip stock, ended the year with nine straight losses as a new US chip export law nears, yet still finished the year up about 138%.",
+  "structure": "single number (nine: the streak, what it erased, why, what it didn't undo, when it can end)",
+  "hookFamily": "contradiction (2026's chip winner ended it with nine straight losses)",
+  "music": "tense",
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Micron:"
+        },
+        {
+          "t": "9 losses in a row",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a long straight row of nine wooden dominoes toppling one after another across a polished wooden floor, soft window light",
+        "big": "9 in a row",
+        "sub": "Micron, Dec 17 to Dec 31",
+        "tone": "bad",
+        "ticker": "MU"
+      },
+      "voice": "Micron lost nine days straight.",
+      "seconds": 3.0
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "Longest streak"
+        },
+        {
+          "t": "since 2015",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "GuruFocus, Dec 31 2026",
+      "props": {
+        "outlet": "GuruFocus",
+        "date": "Dec 31, 2026",
+        "text": "MU Stock Eyes Longest Losing Streak Since 2015",
+        "highlight": "Longest Losing Streak Since 2015"
+      },
+      "voice": "Its longest losing streak since 2015.",
+      "seconds": 3.2
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "About 21% gone"
+        },
+        {
+          "t": "since Dec 17",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "KuCoin; Stock Titan; Alpha Spread, Dec 31 2026 (our math)",
+      "props": {
+        "label": "Micron since its Dec 17 report",
+        "from": 0,
+        "to": 21,
+        "sign": "−",
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "$859.81 close Dec 17 to about $680 Dec 31",
+        "logo": "MU"
+      },
+      "voice": "The nine drops erased about 21% since its record sales report on December 17.",
+      "seconds": 6.0
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Why: an export law"
+        },
+        {
+          "t": "starts Friday",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Stock Titan; TLDR Daily News; KuCoin, Dec 31 2026",
+      "props": {
+        "n": 1,
+        "title": "The export law",
+        "steps": [
+          "US chip law starts Jan 1",
+          "China threatens retaliation",
+          "Memory stocks sold off"
+        ],
+        "stat": {
+          "value": "−2.6%",
+          "label": "Micron on Thursday"
+        },
+        "logo": "MU"
+      },
+      "voice": "The slide came as a new US chip export law nears its Friday start.",
+      "seconds": 6.0
+    },
+    {
+      "type": "stampList",
+      "caption": [
+        {
+          "t": "What the law"
+        },
+        {
+          "t": "requires",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "TLDR Daily News; KuCoin, Dec 30-31 2026",
+      "props": {
+        "windowTitle": "Export Controls Modernization Act",
+        "rows": [
+          {
+            "name": "Takes effect",
+            "value": "Jan 1, 2027",
+            "stamped": false
+          },
+          {
+            "name": "Chip tracking",
+            "value": "Required",
+            "stamped": true
+          },
+          {
+            "name": "Allies",
+            "value": "Curb China tool sales",
+            "stamped": false
+          }
+        ],
+        "stamp": "REQUIRED",
+        "footnote": "China's Commerce Ministry has threatened retaliation"
+      },
+      "voice": "The law makes chipmakers track their chips and presses allies on China tool sales.",
+      "seconds": 6.4
+    },
+    {
+      "type": "counter",
+      "caption": [
+        {
+          "t": "44% below"
+        },
+        {
+          "t": "its June record",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "GuruFocus; Stock Titan, Dec 31 2026 (our math)",
+      "props": {
+        "label": "Micron vs its record close",
+        "from": 0,
+        "to": 44,
+        "sign": "−",
+        "suffix": "%",
+        "tone": "bad",
+        "sub": "Record $1,213.56 on June 25; about $680 now",
+        "logo": "MU"
+      },
+      "voice": "That leaves Micron 44% below its record close of June 25.",
+      "seconds": 5.2
+    },
+    {
+      "type": "barRank",
+      "caption": [
+        {
+          "t": "Still up 138%"
+        },
+        {
+          "t": "in 2026",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "FourWeekMBA; Stock Titan; Motley Fool, Dec 31 2026 (our math)",
+      "props": {
+        "title": "2026 change, price only",
+        "bars": [
+          {
+            "label": "Micron",
+            "value": 138,
+            "display": "+138%",
+            "highlight": true,
+            "logo": "MU"
+          },
+          {
+            "label": "AMD",
+            "value": 118,
+            "display": "+118%",
+            "logo": "AMD"
+          },
+          {
+            "label": "Intel",
+            "value": 50,
+            "display": "+50%",
+            "logo": "INTC"
+          },
+          {
+            "label": "Nvidia",
+            "value": -28,
+            "display": "−28%",
+            "logo": "NVDA"
+          }
+        ]
+      },
+      "voice": "Still, Micron finished 2026 up about 138%, ahead of AMD, Intel and Nvidia.",
+      "seconds": 6.0
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next chance:"
+        },
+        {
+          "t": "Monday, Jan 4",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "MON",
+        "date": "JAN 4",
+        "event": "First session under the new law",
+        "note": "Markets are closed Friday for New Year's Day",
+        "cta": "Follow @5beforemonday →"
+      },
+      "voice": "Its first chance to snap the streak: Monday, January 4, under the new law.",
+      "seconds": 6.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Micron's nine-day slide",
+        "items": [
+          "9 losses in a row",
+          "−21% since Dec 17",
+          "Still +138% in 2026",
+          "Next test: Mon, Jan 4"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ],
+  "post": {
+    "caption": "Micron stock ended 2026 with nine straight losses, its longest losing streak since 2015, falling 2.6% on Thursday as a new US chip export law takes effect January 1. The slide erased about 21% since its record sales report on Dec 17.\nStill, Micron finished the year up about 138%, ahead of AMD, Intel and Nvidia. Its next chance to snap the streak: Monday, Jan 4.\n\nGet this week's five, free every Saturday → link in bio.\n\n#micron #mu #semiconductors #memorychips #chipstocks\n\nSources: Stock Titan (Dec 31), GuruFocus (Dec 31), Alpha Spread (Dec 31), TLDR Daily News (Dec 31), KuCoin News (Dec 30), FourWeekMBA (Dec 25), The Motley Fool (Dec 31). Year and streak math ours from reported closes. Not investment advice."
+  }
+}
