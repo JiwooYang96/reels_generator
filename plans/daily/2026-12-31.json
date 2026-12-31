@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-31",
+  "title": "Anthropic: security vs speed",
+  "story": "Anthropic fell 5.7% after its CEO, reacting to hackers stealing Google's AI code, said security work would slow new models, a month after a similar safety delay lifted it 7%.",
+  "structure": "escalation -> rehook -> open loop (the drop, the trigger, the pledge, the rival, the privacy claim; rehook: November's opposite reaction; open loop: Jan 5 unlock)",
+  "hookFamily": "number + stake (lost 5.7% for putting security before speed)",
+  "music": "tense",
+  "post": {
+    "caption": "Anthropic stock fell 5.7% Thursday after its CEO put security ahead of speed.\nAfter Google said hackers stole code from two of its AI models, Dario Amodei said Anthropic will move more researchers to security in January, \"even if it slows down model development,\" Yahoo Finance reports. The same night Musk opened Grok 5 to select users, and a researcher's privacy claims about Claude's desktop app added pressure. In November, a similar safety delay lifted the stock about 7%.\n\nGet this week's five, free every Saturday → link in bio.\n\n#anthropic #ant #aistocks #claude #nasdaq100\n\nSources: Yahoo Finance (Dec 31), Investing.com (Dec 31), Blockonomi (Dec 31), Kiplinger (Dec 31), Fortune (Nov 30). Not investment advice."
+  },
+  "scenes": [
+    {
+      "type": "open.illustration",
+      "caption": [
+        {
+          "t": "Security first:"
+        },
+        {
+          "t": "−5.7%",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "subject": "a small sailboat with lowered plain white sails tied to a stone dock with thick iron chains and a heavy padlock, while other sailboats race away toward the horizon",
+        "big": "−5.7%",
+        "sub": "Anthropic at Thursday's close",
+        "tone": "bad"
+      },
+      "voice": "Anthropic lost 5.7% putting security first.",
+      "seconds": 3.8
+    },
+    {
+      "type": "headline",
+      "hook": true,
+      "caption": [
+        {
+          "t": "The trigger:"
+        },
+        {
+          "t": "stolen code.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 31 2026",
+      "props": {
+        "outlet": "Yahoo Finance",
+        "date": "Dec 31, 2026",
+        "text": "Google disclosed that hackers had stolen code from two of its AI models",
+        "highlight": "stolen code"
+      },
+      "voice": "Hackers had stolen Google's AI code.",
+      "seconds": 3.6
+    },
+    {
+      "type": "versus",
+      "caption": [
+        {
+          "t": "Not the"
+        },
+        {
+          "t": "market.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; Kiplinger, Dec 31 2026",
+      "props": {
+        "left": {
+          "name": "Anthropic",
+          "value": "−5.7%",
+          "caption": "closed at $144.70"
+        },
+        "right": {
+          "name": "S&P 500",
+          "value": "−0.9%",
+          "caption": "oil and yields rose"
+        },
+        "winner": "none"
+      },
+      "voice": "The S&P 500 fell only 0.9%, so most of this drop was Anthropic's own.",
+      "seconds": 6.2
+    },
+    {
+      "type": "causeChain",
+      "caption": [
+        {
+          "t": "Security"
+        },
+        {
+          "t": "over speed.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance; Blockonomi, Dec 31 2026",
+      "props": {
+        "n": 1,
+        "title": "The CEO's pledge",
+        "steps": [
+          "Rival's AI code stolen",
+          "More staff on security",
+          "New models come slower"
+        ],
+        "stat": {
+          "value": "January",
+          "label": "when the shift starts"
+        }
+      },
+      "voice": "It fell as its CEO vowed more security work, even if models slow, Yahoo reports.",
+      "seconds": 6.4
+    },
+    {
+      "type": "headline",
+      "caption": [
+        {
+          "t": "A rival"
+        },
+        {
+          "t": "speeds up.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 31 2026",
+      "props": {
+        "outlet": "Yahoo Finance",
+        "date": "Dec 31, 2026",
+        "text": "Musk said Wednesday night that SpaceX had opened its Grok 5 beta to select users",
+        "highlight": "Grok 5 beta"
+      },
+      "voice": "That night, Musk opened rival Grok 5 to some users, claiming it beats top models.",
+      "seconds": 6.4
+    },
+    {
+      "type": "stampList",
+      "caption": [
+        {
+          "t": "A privacy"
+        },
+        {
+          "t": "claim too.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Yahoo Finance, Dec 31 2026",
+      "props": {
+        "windowTitle": "Claude desktop app, per a researcher",
+        "rows": [
+          {
+            "name": "Chat titles",
+            "value": "sent to Sift",
+            "stamped": true
+          },
+          {
+            "name": "Message contents",
+            "value": "not included",
+            "stamped": false
+          },
+          {
+            "name": "Newer versions",
+            "value": "appear stopped",
+            "stamped": false
+          }
+        ],
+        "stamp": "CLAIMED",
+        "footnote": "Sift is a fraud-detection firm Anthropic lists"
+      },
+      "voice": "A researcher also says Claude's desktop app shared chat titles with a fraud-check firm.",
+      "seconds": 6.4
+    },
+    {
+      "type": "scoreboard",
+      "caption": [
+        {
+          "t": "November:"
+        },
+        {
+          "t": "the opposite.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "source": "Fortune, Nov 30 2026; Yahoo Finance, Dec 31 2026",
+      "props": {
+        "title": "Anthropic's reaction to safety news",
+        "rows": [
+          {
+            "name": "Nov 30: safety delay",
+            "value": "+7%",
+            "up": true
+          },
+          {
+            "name": "Dec 31: security first",
+            "value": "−5.7%",
+            "up": false,
+            "hero": true
+          }
+        ],
+        "footnote": "Nov 30 move at the open, per Fortune"
+      },
+      "voice": "Yet in November, a similar safety delay lifted shares about 7%, the opposite of today.",
+      "seconds": 6.2
+    },
+    {
+      "type": "calendarCta",
+      "caption": [
+        {
+          "t": "Next test:"
+        },
+        {
+          "t": "January 5.",
+          "key": true,
+          "br": true
+        }
+      ],
+      "props": {
+        "day": "JAN",
+        "date": "Jan 5, 2027",
+        "event": "Up to 303M more shares can be sold",
+        "note": "More unlocks follow on Jan 19 and Feb 2"
+      },
+      "voice": "Anthropic's next test: up to 303 million more shares can be sold January 5.",
+      "seconds": 6.0
+    },
+    {
+      "type": "endCard",
+      "theme": "light",
+      "caption": [],
+      "props": {
+        "variant": "save",
+        "title": "Anthropic: security vs speed",
+        "items": [
+          "ANT −5.7% vs S&P −0.9%",
+          "CEO: security over speed",
+          "Nov: safety delay, +7%",
+          "Jan 5: 303M shares unlock"
+        ]
+      },
+      "voice": "Save this one. All five numbers, free every Saturday.",
+      "seconds": 6
+    }
+  ]
+}
